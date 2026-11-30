@@ -25,7 +25,7 @@
 \usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric}
 \usepackage{flowfram}  % colonne vere dalla pagina 3: i riquadri si spezzano a fine colonna
 
-\newcommand{\fatte}{28}   % ultima fermata percorsa: 28 = L27 (27/11)
+\newcommand{\fatte}{29}   % ultima fermata percorsa: 29 = L28 (30/11)
 
 % ---------------------------------------------------------------- caratteri
 \newcommand{\hf}{\fontfamily{Montserrat-LF}\selectfont}          % titoli
@@ -141,7 +141,7 @@
   21/L21/inchiostro/9/11/{Esercitazione},
   23/L22/deri/16/11/{Rolle, Lagrange,\\monotonia},24/L23/deri/18/11/{De l'Hôpital,\\studio di funzione},25/L24/deri/20/11/{$o$ piccoli,\\Taylor},
   26/L25/inte/23/11/{Integrale e\\teorema fond.},27/L26/inte/25/11/{Sostituzione,\\per parti},
-  28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotto\\scalare},30/L29/line/2/12/{Rette e piani\\nello spazio},
+  28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotti\\scalare e vettoriale},30/L29/line/2/12/{Rette e piani\\nello spazio},
   31/L30/line/4/12/{Matrici},32/L31/line/9/12/{Sistemi\\lineari},33/L32/prob/10/12/{Probabilità\\(online)},
   34/L33/prob/11/12/{Condizionata,\\Bayes},35/L34/prob/14/12/{Variabili\\aleatorie},36/L35/prob/16/12/{Statistica},
   37/L36/inchiostro/18/12/{Esercitazione}}
@@ -275,12 +275,12 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \fatta{Teorema fondamentale del calcolo}{L25}
 \fatta{$\int_a^bf=F(b)-F(a)$}{L25}
 \fatta{Le due formule di sostituzione; per parti}{L26}
+\fatta{$u\cdot v=|u|\,|v|\cos\theta$; proprietà del prodotto vettoriale}{L28}
 \end{enumerate}
 \end{tcolorbox}
 \begin{tcolorbox}[colframe=succ!75!black,colbacktitle=succ!75!black,title={\faStar\enspace Le dimostrazioni: in programma}]
 \colorlet{bcol}{succ}
-\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=22]
-\prog{$u\cdot v=|u|\,|v|\cos\theta$}{L28}
+\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=23]
 \prog{$|\det|$ = area del parallelogramma}{L30}
 \prog{Le mosse di Gauss non cambiano le soluzioni}{L31}
 \prog{$P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$}{L32}
@@ -300,7 +300,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \begin{tabular}{@{}>{\hfb}r@{\enspace}l@{\qquad}>{\hfb}r@{\enspace}l@{\qquad}>{\hfb}r@{\enspace}l@{}}
 \textcolor{fond}{1} & Insiemi e linguaggio & \textcolor{succ}{11} & Limiti di successioni & \textcolor{inte}{20} & Primitive e metodi\\
 \textcolor{fond}{2} & Induzione, combinatoria & \textcolor{succ}{12} & Limiti di funzioni & \textcolor{inte}{21} & Razionali e aree\\
-\textcolor{fond}{3} & I numeri reali & \textcolor{cont}{13} & Continuità & \textcolor{line}{22} & \bp{Vettori \clessidra}\\
+\textcolor{fond}{3} & I numeri reali & \textcolor{cont}{13} & Continuità & \textcolor{line}{22} & Vettori\\
 \textcolor{alge}{4} & Equazioni, disequazioni & \textcolor{deri}{14} & La derivata & \textcolor{line}{23} & \bp{Rette e piani \clessidra}\\
 \textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & \bp{Matrici \clessidra}\\
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & \bp{Sistemi lineari \clessidra}\\
@@ -895,7 +895,7 @@ $\displaystyle\int\frac{dx}{(x-\alpha)^2+\beta^2}=\frac1\beta\arctan\frac{x-\alp
 \end{blocco}
 
 %----------------------------------------------------------------------- 22
-\begin{bloccop}{line}{22}{Vettori}{L28 \textperiodcentered\ 30/11}
+\begin{blocco}{line}{22}{Vettori}{L28}
 \voce{Vettore}{direzione, verso, modulo; non dipende dal punto di applicazione \textperiodcentered\ componenti $v=(v_1,v_2,v_3)$ \textperiodcentered\ base canonica $e_1,e_2,e_3$}
 \voce{Operazioni}{somma (parallelogramma) e prodotto per un numero, componente per componente \textperiodcentered\ \kw{combinazione lineare} $\lambda u+\mu v$}
 \begin{center}
@@ -919,9 +919,13 @@ $\displaystyle\int\frac{dx}{(x-\alpha)^2+\beta^2}=\frac1\beta\arctan\frac{x-\alp
 $u\cdot v=|u|\,|v|\cos\theta$ \dimo\ \ (teorema del coseno)\\[2pt]
 $u\perp v\iff u\cdot v=0$}
 \voce{Proiezione}{di $v$ sulla direzione di $u$: \ $\dfrac{u\cdot v}{|u|^2}\,u$ \textperiodcentered\ angolo: $\cos\theta=\dfrac{u\cdot v}{|u|\,|v|}$}
-\voce{Retta}{per $P_0$ con direzione $v$: \ $P=P_0+t\,v$, \ $t\in\R$ (equazione vettoriale e parametrica)}
-\occhio{$u\cdot v=0$ non vuol dire $u=0$ o $v=0$: i vettori possono essere ortogonali. Il prodotto scalare è un \emph{numero}, non un vettore.}
-\end{bloccop}
+\formula{\kw{prodotto vettoriale}\\[2pt]
+$u\times v=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\u_1&u_2&u_3\\v_1&v_2&v_3\end{vmatrix}=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$\\[3pt]
+$v\times u=-u\times v$ \textperiodcentered\ distributivo \textperiodcentered\ $u\times v\perp u,v$\\[2pt]
+$|u\times v|=|u|\,|v|\sin\theta$ = area del parallelogramma}
+\voce{Retta}{per $P_0$ con direzione $v$: \ $P=P_0+t\,v$, \ $t\in\R$ (equazione vettoriale e parametrica) \textperiodcentered\ per due punti: $v=B-A$}
+\occhio{$u\cdot v=0$ non vuol dire $u=0$ o $v=0$: i vettori possono essere ortogonali. Il prodotto scalare è un \emph{numero}; il prodotto vettoriale è un \emph{vettore}, e $u\times v\ne v\times u$.}
+\end{blocco}
 
 %----------------------------------------------------------------------- 23
 \begin{bloccop}{line}{23}{Rette e piani}{L29 \textperiodcentered\ 2/12}
