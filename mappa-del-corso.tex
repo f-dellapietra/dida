@@ -275,7 +275,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \fatta{Teorema fondamentale del calcolo}{L25}
 \fatta{$\int_a^bf=F(b)-F(a)$}{L25}
 \fatta{Le due formule di sostituzione; per parti}{L26}
-\fatta{$u\cdot v=|u|\,|v|\cos\theta$; proprietà del prodotto vettoriale}{L28}
+\fatta{$u\cdot v=|u|\,|v|\cos\theta$; $u\times v$ in componenti}{L28}
 \end{enumerate}
 \end{tcolorbox}
 \begin{tcolorbox}[colframe=succ!75!black,colbacktitle=succ!75!black,title={\faStar\enspace Le dimostrazioni: in programma}]
@@ -920,10 +920,12 @@ $u\cdot v=|u|\,|v|\cos\theta$ \dimo\ \ (teorema del coseno)\\[2pt]
 $u\perp v\iff u\cdot v=0$}
 \voce{Proiezione}{di $v$ sulla direzione di $u$: \ $\dfrac{u\cdot v}{|u|^2}\,u$ \textperiodcentered\ angolo: $\cos\theta=\dfrac{u\cdot v}{|u|\,|v|}$}
 \formula{\kw{prodotto vettoriale}\\[2pt]
-$u\times v=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\u_1&u_2&u_3\\v_1&v_2&v_3\end{vmatrix}=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$\\[3pt]
-$v\times u=-u\times v$ \textperiodcentered\ distributivo \textperiodcentered\ $u\times v\perp u,v$\\[2pt]
-$|u\times v|=|u|\,|v|\sin\theta$ = area del parallelogramma}
-\voce{Retta}{per $P_0$ con direzione $v$: \ $P=P_0+t\,v$, \ $t\in\R$ (equazione vettoriale e parametrica) \textperiodcentered\ per due punti: $v=B-A$}
+$u\times v\perp u,v$ \textperiodcentered\ $(u,v,u\times v)$ destrorsa\\[2pt]
+$|u\times v|=|u|\,|v|\sin\theta$ = area del parallelogramma\\[2pt]
+$v\times u=-u\times v$ \textperiodcentered\ distributivo \sd\\[2pt]
+$\vec\imath\times\vec\jmath=\vec k$, \ $\vec\jmath\times\vec k=\vec\imath$, \ $\vec k\times\vec\imath=\vec\jmath$\\[2pt]
+$u\times v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$ \dimo}
+\voce{Retta}{per $P_0$ con direzione $v$: \ $P=P_0+t\,v$, \ $t\in\R$ (equazione vettoriale e parametrica) \textperiodcentered\ per due punti: $v=B-A$ \textperiodcentered\ cartesiane: $\frac{x-x_0}a=\frac{y-y_0}b=\frac{z-z_0}c$, con $v=(a,b,c)$}
 \occhio{$u\cdot v=0$ non vuol dire $u=0$ o $v=0$: i vettori possono essere ortogonali. Il prodotto scalare è un \emph{numero}; il prodotto vettoriale è un \emph{vettore}, e $u\times v\ne v\times u$.}
 \end{blocco}
 
