@@ -282,7 +282,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \colorlet{bcol}{succ}
 \begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=23]
 \prog{Matrice $2\times2$ invertibile $\iff ad\ne bc$}{L30}
-\prog{Le mosse di Gauss non cambiano le soluzioni}{L31}
+\prog{Gauss non cambia le soluzioni; omogeneo con $m>n$: soluzioni $\ne0$}{L31}
 \prog{$P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$}{L32}
 \prog{Probabilità totale e formula di Bayes}{L33}
 \prog{$\mathrm{Perm}(n)=n!$; $\sigma^2=\langle X^2\rangle-\langle X\rangle^2$}{L34}
@@ -944,7 +944,7 @@ piano-piano: due equazioni in tre incognite: una retta, oppure piani paralleli (
 \end{bloccop}
 
 %----------------------------------------------------------------------- 24
-\begin{bloccop}{line}{24}{Matrici e determinante}{L30 \textperiodcentered\ 4/12}
+\begin{bloccop}{line}{24}{Matrici e determinante}{L29, L30 \textperiodcentered\ 2--4/12}
 \voce{$\R^n$}{$n$-uple; operazioni componente per componente, prodotto scalare, norma \textperiodcentered\ base canonica $e_1,\dots,e_n$}
 \voce{Matrici}{tabella $m\times n$ \textperiodcentered\ quadrata, nulla, diagonale, identità $I_n$, trasposta $A^T$ \textperiodcentered\ somma e prodotto per un numero, elemento per elemento}
 \formula{prodotto \kw{righe per colonne}\\[2pt]
@@ -958,17 +958,18 @@ $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\dfrac1{ad-bc}\begin{pmatrix}d&-b\\-c
 \end{bloccop}
 
 %----------------------------------------------------------------------- 25
-\begin{bloccop}{line}{25}{Sistemi lineari}{L31 \textperiodcentered\ 9/12}
+\begin{bloccop}{line}{25}{Sistemi lineari}{L29--L31 \textperiodcentered\ 2--9/12}
 \voce{Scrittura}{$A\,x=b$ \textperiodcentered\ matrice dei coefficienti $A$, matrice completa $(A\,|\,b)$}
 \voce{Gauss}{mosse sulle righe: scambiarle, moltiplicarne una per un numero $\ne0$, sommarle un multiplo di un'altra; \ non cambiano le soluzioni \dimo\ \textperiodcentered\ si arriva alla \kw{forma a scala}}
 \begin{center}\small
 $\left(\begin{array}{ccc|c}1&2&-1&3\\0&1&4&2\\0&0&0&c\end{array}\right)$\qquad
-\begin{tabular}{@{}l@{}}$c\ne0$: \kw{impossibile}\\$c=0$: \kw{infinite} (un parametro)\end{tabular}
+\begin{tabular}{@{}l@{}}$c\ne0$: \kw{inconsistente}\\$c=0$: \kw{infinite} (un parametro)\end{tabular}
 \end{center}
-\voce{Esiti}{\kw{determinato} (una soluzione), \kw{indeterminato} (infinite, con parametri), \kw{impossibile}}
-\voce{Quadrati}{$\det A\ne0$ $\iff$ una sola soluzione, $x=A^{-1}b$}
-\voce{Geometria}{due equazioni in $x,y$: due rette (incidenti, parallele, coincidenti) \textperiodcentered\ in $x,y,z$: piani che si intersecano}
-\voce{Modelli}{miscele, bilanci di massa, flussi fra compartimenti: si controllano segno e unità delle soluzioni}
+\voce{Omogenei}{$A\,x=0$ \textperiodcentered\ più incognite che equazioni: soluzioni non banali \dimo\ \textperiodcentered\ meno equazioni che incognite: nessuna o infinite}
+\formula{\kw{Cramer}: \ $n$ equazioni, $n$ incognite: una sola soluzione $\iff\det A\ne0$ \sd\\[2pt]
+$x_i=\dfrac{\det A_i}{\det A}$ \ ($A_i$: colonna $i$ sostituita da $b$)}
+\voce{Parametro}{$\det A$; dove $\det A\ne0$ una soluzione; i valori con $\det A=0$ si sostituiscono e si studiano a parte}
+\voce{Rango}{il più grande minore quadrato con determinante $\ne0$ \textperiodcentered\ = numero dei pivot \sd}
 \occhio{$\det A=0$ non vuol dire sistema impossibile: può essere indeterminato. Una soluzione negativa può essere matematicamente giusta e fisicamente inaccettabile.}
 \end{bloccop}
 
