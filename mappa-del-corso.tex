@@ -25,7 +25,7 @@
 \usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric}
 \usepackage{flowfram}  % colonne vere dalla pagina 3: i riquadri si spezzano a fine colonna
 
-\newcommand{\fatte}{29}   % ultima fermata percorsa: 29 = L28 (30/11)
+\newcommand{\fatte}{30}   % ultima fermata percorsa: 30 = L29 (2/12)
 
 % ---------------------------------------------------------------- caratteri
 \newcommand{\hf}{\fontfamily{Montserrat-LF}\selectfont}          % titoli
@@ -141,7 +141,7 @@
   21/L21/inchiostro/9/11/{Esercitazione},
   23/L22/deri/16/11/{Rolle, Lagrange,\\monotonia},24/L23/deri/18/11/{De l'Hôpital,\\studio di funzione},25/L24/deri/20/11/{$o$ piccoli,\\Taylor},
   26/L25/inte/23/11/{Integrale e\\teorema fond.},27/L26/inte/25/11/{Sostituzione,\\per parti},
-  28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotti\\scalare e vettoriale},30/L29/line/2/12/{Rette e piani\\nello spazio},
+  28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotti\\scalare e vettoriale},30/L29/line/2/12/{Piani,\\matrici},
   31/L30/line/4/12/{Matrici,\\determinante},32/L31/line/9/12/{Sistemi\\lineari},33/L32/prob/10/12/{Probabilità\\(online)},
   34/L33/prob/11/12/{Condizionata,\\Bayes},35/L34/prob/14/12/{Variabili\\aleatorie},36/L35/prob/16/12/{Statistica},
   37/L36/inchiostro/18/12/{Esercitazione}}
@@ -229,7 +229,7 @@
 \item So calcolare integrali (immediati, per sostituzione, per parti, razionali) e aree.
 \end{itemize}
 \begin{itemize}[label={\textcolor{alge!55}{\faSquare[regular]}},leftmargin=1.4em,itemsep=0.5pt]
-\item \textcolor{inchiostro!70}{So usare il prodotto scalare e scrivere rette e piani.} \textcolor{line!70}{\clessidra}
+\item So usare il prodotto scalare e scrivere rette e piani.
 \item \textcolor{inchiostro!70}{So calcolare un determinante e risolvere un sistema con Gauss.} \textcolor{line!70}{\clessidra}
 \item \textcolor{inchiostro!70}{So calcolare una probabilità condizionata e usare Bayes.} \textcolor{prob!70}{\clessidra}
 \item \textcolor{inchiostro!70}{So calcolare media e varianza: binomiale e dati.} \textcolor{prob!70}{\clessidra}
@@ -301,7 +301,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \textcolor{fond}{1} & Insiemi e linguaggio & \textcolor{succ}{11} & Limiti di successioni & \textcolor{inte}{20} & Primitive e metodi\\
 \textcolor{fond}{2} & Induzione, combinatoria & \textcolor{succ}{12} & Limiti di funzioni & \textcolor{inte}{21} & Razionali e aree\\
 \textcolor{fond}{3} & I numeri reali & \textcolor{cont}{13} & Continuità & \textcolor{line}{22} & Vettori\\
-\textcolor{alge}{4} & Equazioni, disequazioni & \textcolor{deri}{14} & La derivata & \textcolor{line}{23} & \bp{Rette e piani \clessidra}\\
+\textcolor{alge}{4} & Equazioni, disequazioni & \textcolor{deri}{14} & La derivata & \textcolor{line}{23} & Rette e piani\\
 \textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & \bp{Matrici \clessidra}\\
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & \bp{Sistemi lineari \clessidra}\\
 \textcolor{funz}{7} & Funzioni & \textcolor{deri}{17} & Studio di funzione & \textcolor{prob}{26} & \bp{Probabilità \clessidra}\\
@@ -930,7 +930,7 @@ $u\times v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$ \dimo}
 \end{blocco}
 
 %----------------------------------------------------------------------- 23
-\begin{bloccop}{line}{23}{Rette e piani}{L29 \textperiodcentered\ 2/12}
+\begin{blocco}{line}{23}{Rette e piani}{L29}
 \voce{Retta}{$P=P_0+t\,v$: \ $x=x_0+tv_1$, \ $y=y_0+tv_2$, \ $z=z_0+tv_3$; \ $v$ \kw{vettore direttore}}
 \formula{\kw{piano}: \ $ax+by+cz+d=0$, \quad normale $n=(a,b,c)$\\[2pt]
 per $P_0$ con normale $n$: \ $n\cdot(P-P_0)=0$}
@@ -941,7 +941,7 @@ rette: incidenti, parallele, \kw{sghembe}}
 piano-piano: due equazioni in tre incognite: una retta, oppure piani paralleli (inconsistente)}
 \formula{distanza di $P_0$ dal piano: \ $\dfrac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}$}
 \occhio{Nello spazio due rette possono non incontrarsi senza essere parallele (sghembe). Una sola equazione cartesiana nello spazio è un piano, non una retta.}
-\end{bloccop}
+\end{blocco}
 
 %----------------------------------------------------------------------- 24
 \begin{bloccop}{line}{24}{Matrici e determinante}{L29, L30 \textperiodcentered\ 2--4/12}
