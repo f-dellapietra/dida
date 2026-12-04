@@ -25,7 +25,7 @@
 \usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric}
 \usepackage{flowfram}  % colonne vere dalla pagina 3: i riquadri si spezzano a fine colonna
 
-\newcommand{\fatte}{30}   % ultima fermata percorsa: 30 = L29 (2/12)
+\newcommand{\fatte}{31}   % ultima fermata percorsa: 31 = L30 (4/12)
 
 % ---------------------------------------------------------------- caratteri
 \newcommand{\hf}{\fontfamily{Montserrat-LF}\selectfont}          % titoli
@@ -142,7 +142,7 @@
   23/L22/deri/16/11/{Rolle, Lagrange,\\monotonia},24/L23/deri/18/11/{De l'Hôpital,\\studio di funzione},25/L24/deri/20/11/{$o$ piccoli,\\Taylor},
   26/L25/inte/23/11/{Integrale e\\teorema fond.},27/L26/inte/25/11/{Sostituzione,\\per parti},
   28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotti\\scalare e vettoriale},30/L29/line/2/12/{Piani,\\matrici},
-  31/L30/line/4/12/{Matrici,\\determinante},32/L31/line/9/12/{Sistemi\\lineari},33/L32/prob/10/12/{Probabilità\\(online)},
+  31/L30/line/4/12/{Determinante,\\Cramer},32/L31/line/9/12/{Sistemi\\lineari},33/L32/prob/10/12/{Probabilità\\(online)},
   34/L33/prob/11/12/{Condizionata,\\Bayes},35/L34/prob/14/12/{Variabili\\aleatorie},36/L35/prob/16/12/{Statistica},
   37/L36/inchiostro/18/12/{Esercitazione}}
 % colori delle fermate (per i tratti di linea)
@@ -302,7 +302,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \textcolor{fond}{2} & Induzione, combinatoria & \textcolor{succ}{12} & Limiti di funzioni & \textcolor{inte}{21} & Razionali e aree\\
 \textcolor{fond}{3} & I numeri reali & \textcolor{cont}{13} & Continuità & \textcolor{line}{22} & Vettori\\
 \textcolor{alge}{4} & Equazioni, disequazioni & \textcolor{deri}{14} & La derivata & \textcolor{line}{23} & Rette e piani\\
-\textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & \bp{Matrici \clessidra}\\
+\textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & Matrici\\
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & \bp{Sistemi lineari \clessidra}\\
 \textcolor{funz}{7} & Funzioni & \textcolor{deri}{17} & Studio di funzione & \textcolor{prob}{26} & \bp{Probabilità \clessidra}\\
 \textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & \bp{Variabili aleatorie \clessidra}\\
@@ -944,19 +944,18 @@ piano-piano: due equazioni in tre incognite: una retta, oppure piani paralleli (
 \end{blocco}
 
 %----------------------------------------------------------------------- 24
-\begin{bloccop}{line}{24}{Matrici e determinante}{L29, L30 \textperiodcentered\ 2--4/12}
-\voce{$\R^n$}{$n$-uple; operazioni componente per componente, prodotto scalare, norma \textperiodcentered\ base canonica $e_1,\dots,e_n$}
+\begin{blocco}{line}{24}{Matrici e determinante}{L29, L30}
+\voce{$\R^n$}{$n$-uple: operazioni, prodotto scalare, norma, base canonica}
 \voce{Matrici}{tabella $m\times n$ \textperiodcentered\ quadrata, nulla, diagonale, identità $I_n$, trasposta $A^T$ \textperiodcentered\ somma e prodotto per un numero, elemento per elemento}
 \formula{prodotto \kw{righe per colonne}\\[2pt]
 $(m\times n)\cdot(n\times k)=m\times k$ \qquad $c_{ij}=$ riga $i$ $\cdot$ colonna $j$\\[2pt]
-$(AB)C=A(BC)$ \sd \qquad in generale $AB\ne BA$\\[2pt]
-sistema: \ $A\,x=b$}
+$(AB)C=A(BC)$ \sd \qquad in generale $AB\ne BA$}
 \formula{\kw{inversa}: \ $AA^{-1}=A^{-1}A=I_n$\\[2pt]
 $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\dfrac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$, \ se $ad\ne bc$ \dimo}
 \voce{Determin.}{$2\times2$: $ad-bc$ \textperiodcentered\ $3\times3$: \kw{sviluppo} secondo una riga o colonna, segni a scacchiera $\begin{smallmatrix}+&-&+\\-&+&-\\+&-&+\end{smallmatrix}$ \textperiodcentered\ $A$ invertibile $\iff\det A\ne0$ \sd}
 \voce{Nel piano}{colonne di $A$ = immagini di $e_1,e_2$ \textperiodcentered\ comporre = moltiplicare \textperiodcentered\ $|\det A|$ = area \dimo \textperiodcentered\ \kw{rotazione}: $R_\theta=\left(\begin{smallmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{smallmatrix}\right)$ \dimo, $R_\alpha R_\beta=R_{\alpha+\beta}$}
 \occhio{Il prodotto di matrici non è commutativo: $(A+B)^2\ne A^2+2AB+B^2$.}
-\end{bloccop}
+\end{blocco}
 
 %----------------------------------------------------------------------- 25
 \begin{bloccop}{line}{25}{Sistemi lineari}{L29--L31 \textperiodcentered\ 2--9/12}
