@@ -1,0 +1,150 @@
+% !TEX root =esercizi.tex
+% ---------------------------------------------------------------------
+% Scheda 10: Lezioni 28--30 (vettori, prodotto scalare e vettoriale,
+% rette nello spazio; piani, matrici e trasformazioni del piano;
+% determinante, inversa, sistemi e teorema di Cramer). Esercizi nuovi,
+% diversi da quelli degli appunti; tutti i risultati sono verificati
+% con sympy.
+% ---------------------------------------------------------------------
+\chapter{Lezioni 28--30 (30 novembre -- 4 dicembre 2026)}
+
+\begin{vuoto}[Argomenti svolti]{}
+\begin{itemize}
+\item[\bul] \textbf{Lezione 28 --- Vettori, prodotto scalare e vettoriale}. Vettori nel piano e nello spazio, componenti, somma e prodotto per un numero; modulo, distanza, punto medio; prodotto scalare e angolo fra due vettori ($u\cdot v=|u|\,|v|\cos\theta$), ortogonalità, proiezione; prodotto vettoriale (definizione geometrica, proprietà, formula in componenti). Rette nello spazio: per un punto con un vettore direttore, per due punti; equazioni parametriche e cartesiane.
+\item[\bul] \textbf{Lezione 29 --- Piani, matrici, trasformazioni del piano}. Piano per un punto con un vettore normale, piano per tre punti; retta intersezione di due piani. Matrici: somma, prodotto, trasposta, matrici diagonali e identità; le matrici come trasformazioni del piano.
+\item[\bul] \textbf{Lezione 30 --- Determinante, inversa, Cramer}. Determinante (sviluppo secondo una riga o una colonna); inversa di una matrice $2\times2$; sistemi $n\times n$ e teorema di Cramer, casi in cui si applica e in cui no; la riduzione a scala come metodo alternativo.
+\end{itemize}
+\end{vuoto}
+
+Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (esercizio standard), \liv{3} (esercizio più impegnativo).
+
+\begin{vuoto}[Promemoria]{}
+\textbf{Prodotto scalare}: $u\cdot v=u_1v_1+u_2v_2+u_3v_3=|u|\,|v|\cos\theta$; \ $u\perp v\iff u\cdot v=0$; proiezione di $v$ su $u$: $\frac{u\cdot v}{|u|^2}\,u$.\\[2pt]
+\textbf{Prodotto vettoriale}: $u\times v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$, perpendicolare a $u$ e a $v$; $|u\times v|$ = area del parallelogramma.\\[2pt]
+\textbf{Retta}: $P=P_0+t\,v$; cartesiane $\frac{x-x_0}a=\frac{y-y_0}b=\frac{z-z_0}c$ con $v=(a,b,c)$. \textbf{Piano}: $ax+by+cz=d$, normale $n=(a,b,c)$.\\[2pt]
+\textbf{Matrici}: prodotto righe per colonne, $(m\times n)(n\times k)=m\times k$, e in generale $AB\ne BA$. Le colonne di una matrice $2\times2$ sono le immagini di $e_1$ ed $e_2$.\\[2pt]
+\textbf{Determinante}: $\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc$; $3\times3$: sviluppo secondo una riga o colonna, segni a scacchiera. \ $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ se $ad-bc\ne0$.\\[2pt]
+\textbf{Cramer}: $n$ equazioni in $n$ incognite: una sola soluzione $\iff\det A\ne0$, e $x_i=\frac{\det A_i}{\det A}$ ($A_i$: la colonna $i$ sostituita dai termini noti). Se $\det A=0$ il sistema può essere impossibile o avere infinite soluzioni.
+\end{vuoto}
+
+%-------------------------------------------------------------------
+\section{Vettori, prodotto scalare e vettoriale, rette (L28)}
+
+\begin{esercizio}[\liv{1}]
+Siano $u=(1,-2,2)$ e $v=(3,0,-4)$. Calcolare $u+v$, $2u-v$, $|u|$, $|v|$, $u\cdot v$ e l'angolo fra $u$ e $v$.
+\end{esercizio}
+\risp{$u+v=(4,-2,-2)$; $2u-v=(-1,-4,8)$; $|u|=3$, $|v|=5$; $u\cdot v=3-8=-5$; $\cos\theta=-\frac5{15}=-\frac13$, $\theta\approx109{,}5^\circ$ (angolo ottuso).}
+
+\begin{esercizio}[\liv{1}]
+Dati $A=(1,2,-1)$ e $B=(3,-2,3)$, trovare $\overrightarrow{AB}$, la distanza $d(A,B)$, il punto medio di $AB$ e il versore di $\overrightarrow{AB}$.
+\end{esercizio}
+\risp{$\overrightarrow{AB}=(2,-4,4)$; $d=\sqrt{4+16+16}=6$; punto medio $(2,0,1)$; versore $\frac16(2,-4,4)=\bigl(\frac13,-\frac23,\frac23\bigr)$.}
+
+\begin{esercizio}[\liv{1}]
+(a) Per quale $k$ i vettori $(k,1,2)$ e $(3,k,-1)$ sono ortogonali? \ (b) Per quali $k$ e $h$ i vettori $(2,k,4)$ e $(1,3,h)$ sono paralleli?
+\end{esercizio}
+\risp{(a) $3k+k-2=0$: $k=\frac12$. (b) Il primo deve essere il doppio del secondo: $k=6$, $h=2$.}
+
+\begin{esercizio}[\liv{2}]
+Scrivere $v=(2,3,1)$ come somma di un vettore parallelo a $u=(1,1,0)$ e di uno perpendicolare a $u$.
+\end{esercizio}
+\risp{La proiezione è $\frac{u\cdot v}{|u|^2}u=\frac52(1,1,0)=\bigl(\frac52,\frac52,0\bigr)$; il resto $v-\bigl(\frac52,\frac52,0\bigr)=\bigl(-\frac12,\frac12,1\bigr)$ è perpendicolare a $u$ (prodotto scalare $-\frac12+\frac12+0=0$).}
+
+\begin{esercizio}[\liv{2}]
+Una forza $F=(3,-1,2)$ N sposta un corpo dal punto $A=(1,0,0)$ al punto $B=(3,2,1)$ (in metri). Calcolare il lavoro e l'angolo fra la forza e lo spostamento.
+\end{esercizio}
+\risp{$s=B-A=(2,2,1)$; $W=F\cdot s=6-2+2=6$ J; $\cos\theta=\frac6{\sqrt{14}\cdot3}\approx0{,}53$, $\theta\approx57{,}7^\circ$.}
+
+\begin{esercizio}[\liv{1}]
+Calcolare $(1,0,2)\times(2,-1,1)$ e verificare che il risultato è perpendicolare ai due fattori. Quanto vale $(3,1,-2)\times(-6,-2,4)$, e perché?
+\end{esercizio}
+\risp{$(0\cdot1-2\cdot(-1),\ 2\cdot2-1\cdot1,\ 1\cdot(-1)-0\cdot2)=(2,3,-1)$; $(2,3,-1)\cdot(1,0,2)=0$ e $(2,3,-1)\cdot(2,-1,1)=0$. Il secondo è il vettore nullo: $(-6,-2,4)=-2(3,1,-2)$, i vettori sono paralleli.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare l'area del triangolo di vertici $A=(1,1,0)$, $B=(2,3,1)$, $C=(0,2,2)$.
+\end{esercizio}
+\risp{$B-A=(1,2,1)$, $C-A=(-1,1,2)$, $(B-A)\times(C-A)=(3,-3,3)$, di modulo $3\sqrt3$; l'area è $\frac{3\sqrt3}2\approx2{,}60$.}
+
+\begin{esercizio}[\liv{2}]
+(a) Scrivere le equazioni parametriche e cartesiane della retta per $A=(1,-1,2)$ e $B=(3,1,1)$, e dire se $P=(5,3,0)$ le appartiene. \ (b) Scrivere le equazioni cartesiane della retta per $Q=(2,0,1)$ con vettore direttore $(0,1,3)$.
+\end{esercizio}
+\risp{(a) $v=(2,2,-1)$: $x=1+2t$, $y=-1+2t$, $z=2-t$; $\frac{x-1}2=\frac{y+1}2=\frac{z-2}{-1}$. Per $P$ le tre frazioni valgono $2$: appartiene ($t=2$). (b) La prima componente è nulla: $x=2$, $y=\frac{z-1}3$.}
+
+%-------------------------------------------------------------------
+\section{Piani, matrici, trasformazioni del piano (L29)}
+
+\begin{esercizio}[\liv{1}]
+Scrivere l'equazione del piano per $P=(1,2,-1)$ perpendicolare al vettore $(2,-1,3)$.
+\end{esercizio}
+\risp{$2(x-1)-(y-2)+3(z+1)=0$, cioè $2x-y+3z=-3$.}
+
+\begin{esercizio}[\liv{2}]
+Scrivere l'equazione del piano per $A=(1,0,1)$, $B=(2,1,0)$, $C=(0,2,3)$, e controllare che contenga i tre punti.
+\end{esercizio}
+\risp{$B-A=(1,1,-1)$, $C-A=(-1,2,2)$, normale $(B-A)\times(C-A)=(4,-1,3)$: $4x-y+3z=7$. Controllo: $4+3=7$, $8-1=7$, $-2+9=7$.}
+
+\begin{esercizio}[\liv{2}]
+Trovare la retta intersezione dei piani $x+y+z=3$ e $2x-y+z=0$, in forma parametrica.
+\end{esercizio}
+\risp{Direzione: $(1,1,1)\times(2,-1,1)=(2,1,-3)$. Un punto: con $z=0$ si ha $x+y=3$, $2x-y=0$, cioè $(1,2,0)$. Retta: $x=1+2t$, $y=2+t$, $z=-3t$.}
+
+\begin{esercizio}[\liv{2}]
+(a) I piani $2x-y+z=1$ e $-4x+2y-2z=3$ sono paralleli? Hanno punti in comune? \ (b) I piani $x+y-z=0$ e $2x-y+z=4$ sono perpendicolari?
+\end{esercizio}
+\risp{(a) Sì, le normali sono parallele ($(-4,2,-2)=-2(2,-1,1)$), e sono distinti: moltiplicando la prima equazione per $-2$ si ottiene $-4x+2y-2z=-2\ne3$. Nessun punto comune. (b) Sì: $(1,1,-1)\cdot(2,-1,1)=2-1-1=0$.}
+
+\begin{esercizio}[\liv{1}]
+Siano $A=\begin{pmatrix}1&2&0\\-1&3&1\end{pmatrix}$, $B=\begin{pmatrix}2&-1&1\\0&1&4\end{pmatrix}$, $C=\begin{pmatrix}1&0\\2&-1\\0&3\end{pmatrix}$. Calcolare $A+B$, $3A-B$, $A^T$, $AC$ e $CA$. Si può calcolare $AB$?
+\end{esercizio}
+\risp{$A+B=\begin{pmatrix}3&1&1\\-1&4&5\end{pmatrix}$; $3A-B=\begin{pmatrix}1&7&-1\\-3&8&-1\end{pmatrix}$; $A^T=\begin{pmatrix}1&-1\\2&3\\0&1\end{pmatrix}$; $AC=\begin{pmatrix}5&-2\\5&0\end{pmatrix}$ ($2\times2$); $CA=\begin{pmatrix}1&2&0\\3&1&-1\\-3&9&3\end{pmatrix}$ ($3\times3$). $AB$ no: $A$ ha $3$ colonne e $B$ ha $2$ righe.}
+
+\begin{esercizio}[\liv{2}]
+Con $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ e $B=\begin{pmatrix}1&0\\1&1\end{pmatrix}$, calcolare $AB$ e $BA$. Sono uguali?
+\end{esercizio}
+\risp{$AB=\begin{pmatrix}2&1\\1&1\end{pmatrix}$, $BA=\begin{pmatrix}1&1\\1&2\end{pmatrix}$: diverse, il prodotto non è commutativo.}
+
+\begin{esercizio}[\liv{2}]
+(a) Trovare la matrice della trasformazione del piano che porta $e_1$ in $(2,1)$ ed $e_2$ in $(-1,1)$, e l'immagine del punto $(1,2)$. \ (b) Scrivere la matrice della simmetria rispetto all'asse $y$ e quella della rotazione di $\frac\pi2$; dove va il punto $(3,1)$ con ciascuna delle due?
+\end{esercizio}
+\risp{(a) Le immagini sono le colonne: $\begin{pmatrix}2&-1\\1&1\end{pmatrix}$, e $(1,2)\mapsto(2-2,\ 1+2)=(0,3)$. (b) Simmetria: $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$, $(3,1)\mapsto(-3,1)$; rotazione: $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, $(3,1)\mapsto(-1,3)$.}
+
+\begin{esercizio}[\liv{3}]
+La rotazione di un angolo $\theta$ ha matrice $R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}$. (a) Ruotare il punto $(2,0)$ di $\frac\pi6$ e controllare che la distanza dall'origine non cambi. (b) Verificare con il prodotto che $R_{\pi/3}R_{\pi/6}=R_{\pi/2}$.
+\end{esercizio}
+\risp{(a) $R_{\pi/6}(2,0)=(2\cos\frac\pi6,\ 2\sin\frac\pi6)=(\sqrt3,1)$, di modulo $\sqrt{3+1}=2$.\\ (b) $\begin{pmatrix}\frac12&-\frac{\sqrt3}2\\[2pt]\frac{\sqrt3}2&\frac12\end{pmatrix}\begin{pmatrix}\frac{\sqrt3}2&-\frac12\\[2pt]\frac12&\frac{\sqrt3}2\end{pmatrix}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}=R_{\pi/2}$.}
+
+%-------------------------------------------------------------------
+\section{Determinante, inversa, sistemi e Cramer (L30)}
+
+\begin{esercizio}[\liv{1}]
+Calcolare i determinanti:
+$\begin{pmatrix}3&-2\\4&1\end{pmatrix}$, \quad $\begin{pmatrix}2&0&1\\1&3&-1\\0&1&2\end{pmatrix}$, \quad $\begin{pmatrix}1&2&3\\4&5&6\\7&8&9\end{pmatrix}$.
+\end{esercizio}
+\risp{$3+8=11$. Sviluppando secondo la prima riga: $2(6+1)-0+1(1-0)=15$. Il terzo vale $0$ (la terza riga meno la seconda è uguale alla seconda meno la prima).}
+
+\begin{esercizio}[\liv{2}]
+Per quali $k$ la matrice è invertibile? \ (a) $\begin{pmatrix}k&1\\4&k\end{pmatrix}$; \ (b) $\begin{pmatrix}1&k&0\\0&1&k\\k&0&1\end{pmatrix}$.
+\end{esercizio}
+\risp{(a) $\det=k^2-4$: invertibile per $k\ne\pm2$. (b) Sviluppando secondo la prima colonna: $1\cdot(1-0)+k\cdot(k^2-0)=1+k^3$: invertibile per $k\ne-1$.}
+
+\begin{esercizio}[\liv{1}]
+Calcolare l'inversa, se esiste, e verificarla con il prodotto: \ (a) $\begin{pmatrix}2&1\\5&3\end{pmatrix}$; \ (b) $\begin{pmatrix}4&2\\2&1\end{pmatrix}$; \ (c) $\begin{pmatrix}1&-2\\3&4\end{pmatrix}$.
+\end{esercizio}
+\risp{(a) $\det=1$: $\begin{pmatrix}3&-1\\-5&2\end{pmatrix}$. (b) $\det=0$: non è invertibile. (c) $\det=10$: $\frac1{10}\begin{pmatrix}4&2\\-3&1\end{pmatrix}$.}
+
+\begin{esercizio}[\liv{2}]
+Risolvere con le formule di Cramer: \ (a) $2x+3y=7$, $x-y=1$; \ (b) $x+y+z=2$, $2x-y+z=5$, $x+2y-z=-3$.
+\end{esercizio}
+\risp{(a) $\det A=-2-3=-5$; $x=\frac{-7-3}{-5}=2$, $y=\frac{2-7}{-5}=1$. (b) $\det A=7$; $\det A_1=7$, $\det A_2=-7$, $\det A_3=14$: $x=1$, $y=-1$, $z=2$.}
+
+\begin{esercizio}[\liv{2}]
+Dire se si può applicare il teorema di Cramer e, se non si può, risolvere il sistema in un altro modo: \ (a) $x+y-z=1$, $2x+2y-2z=3$, $x-y=0$; \ (b) $x+y-z=1$, $2x+2y-2z=2$, $x-y=0$.
+\end{esercizio}
+\risp{In entrambi i casi $\det A=0$ (la seconda riga è il doppio della prima): Cramer non si applica. (a) Il doppio della prima equazione dà $2x+2y-2z=2\ne3$: sistema impossibile. (b) La seconda equazione è il doppio della prima e si cancella; restano $x+y-z=1$ e $x=y$: con $z$ libero, $x=y=\frac{1+z}2$. Infinite soluzioni.}
+
+\begin{esercizio}[\liv{3}]
+Risolvere con la riduzione a scala: \ $x+y+2z=4$, \ $2x+3y+3z=9$, \ $x+2y+z=5$. Si poteva usare Cramer?
+\end{esercizio}
+\risp{Sottraendo il doppio della prima alla seconda e la prima alla terza: $y-z=1$ e $y-z=1$; la terza riga diventa nulla. Restano due equazioni in tre incognite: $z$ libero, $y=1+z$, $x=4-y-2z=3-3z$. Infinite soluzioni (una retta). Cramer no: $\det A=0$.}
+
+\stampasoluzioni

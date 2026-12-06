@@ -1,0 +1,167 @@
+% !TEX root =esercizi.tex
+% ---------------------------------------------------------------------
+% Scheda 9: Lezioni 25--27 (l'integrale e il teorema fondamentale del
+% calcolo; primitive, sostituzione e integrazione per parti; funzioni
+% razionali, integrali riconducibili, aree). Esercizi nuovi, diversi da
+% quelli degli appunti; tutti i risultati sono verificati con sympy.
+% ---------------------------------------------------------------------
+\chapter{Lezioni 25--27 (23 -- 27 novembre 2026)}
+
+\begin{vuoto}[Argomenti svolti]{}
+\begin{itemize}
+\item[\bul] \textbf{Lezione 25 --- L'integrale e il teorema fondamentale del calcolo}. Somme inferiori e superiori, integrale di una funzione continua; proprietà dell'integrale (linearità, additività, confronto). Teorema della media integrale, funzione integrale, teorema fondamentale del calcolo e formula fondamentale $\int_a^bf=F(b)-F(a)$.
+\item[\bul] \textbf{Lezione 26 --- Primitive e metodi di integrazione}. Integrali immediati; integrali quasi immediati e prima formula di sostituzione, $\int F'(f(x))f'(x)\,dx=F(f(x))+c$; seconda formula di sostituzione, $x=f^{-1}(t)$; integrazione per parti.
+\item[\bul] \textbf{Lezione 27 --- Funzioni razionali, integrali riconducibili, aree}. Divisione fra polinomi; fratti semplici con denominatore di secondo grado ($\Delta>0$, $\Delta=0$, $\Delta<0$); integrali riconducibili a funzioni razionali con una sostituzione; aree di regioni del piano.
+\end{itemize}
+\end{vuoto}
+
+Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (esercizio standard), \liv{3} (esercizio più impegnativo).
+
+\begin{vuoto}[Promemoria]{}
+\textbf{Formula fondamentale}: se $F'=f$ su $[a,b]$, allora $\int_a^bf(x)\,dx=F(b)-F(a)$. \textbf{Teorema fondamentale}: $\frac{d}{dx}\int_a^xf(t)\,dt=f(x)$.\\[2pt]
+\textbf{Media integrale}: $\frac1{b-a}\int_a^bf(x)\,dx=f(c)$ per qualche $c\in[a,b]$, se $f$ è continua.\\[2pt]
+\textbf{Sostituzione}: $t=f(x)$, $dt=f'(x)\,dx$; negli integrali definiti si cambiano anche gli estremi.\\[2pt]
+\textbf{Per parti}: $\int f(x)g'(x)\,dx=f(x)g(x)-\int f'(x)g(x)\,dx$; si deriva il fattore che si semplifica.\\[2pt]
+\textbf{Razionali}: se il grado del numeratore è $\ge$ di quello del denominatore, prima si divide; poi, per il denominatore $ax^2+bx+c$: con $\Delta>0$ due fratti $\frac A{x-x_1}+\frac B{x-x_2}$; con $\Delta=0$ i fratti $\frac A{x-x_0}+\frac B{(x-x_0)^2}$; con $\Delta<0$ si completa il quadrato e si arriva all'arcotangente.\\[2pt]
+\textbf{Aree}: l'area fra i grafici di $f\ge g$ su $[a,b]$ è $\int_a^b\bigl(f(x)-g(x)\bigr)\,dx$; prima il disegno e le intersezioni.
+\end{vuoto}
+
+%-------------------------------------------------------------------
+\section{L'integrale e il teorema fondamentale (L25)}
+
+\begin{esercizio}[\liv{1}]
+Sia $f(x)=x^2$ su $[0,1]$. Con la partizione in quattro parti uguali, calcolare la somma inferiore $s$ e la somma superiore $S$, e verificare che $s\le\frac13\le S$.
+\end{esercizio}
+\risp{$f$ è crescente: in ogni intervallo il minimo è a sinistra e il massimo a destra. $s=\frac14\bigl(0+\frac1{16}+\frac4{16}+\frac9{16}\bigr)=\frac7{32}\approx0{,}219$; $S=\frac14\bigl(\frac1{16}+\frac4{16}+\frac9{16}+1\bigr)=\frac{15}{32}\approx0{,}469$; e $\frac13\approx0{,}333$ sta in mezzo.}
+
+\begin{esercizio}[\liv{1}]
+Calcolare con la formula fondamentale:\\
+(a) $\displaystyle\int_0^2(3x^2-2x+1)\,dx$; \ (b) $\displaystyle\int_1^e\frac{dx}x$; \ (c) $\displaystyle\int_0^\pi\sin x\,dx$; \ (d) $\displaystyle\int_0^1e^x\,dx$; \ (e) $\displaystyle\int_1^4\sqrt x\,dx$.
+\end{esercizio}
+\risp{(a) $[x^3-x^2+x]_0^2=6$. (b) $[\log x]_1^e=1$. (c) $[-\cos x]_0^\pi=2$. (d) $e-1$. (e) $\bigl[\frac23x^{3/2}\bigr]_1^4=\frac23(8-1)=\frac{14}3$.}
+
+\begin{esercizio}[\liv{1}]
+Calcolare il valor medio della funzione sull'intervallo e trovare i punti $c$ in cui la funzione lo assume:\\
+(a) $x^2$ su $[0,3]$; \ (b) $\sin x$ su $[0,\pi]$.
+\end{esercizio}
+\risp{(a) $\frac13\int_0^3x^2\,dx=3$, e $c^2=3$ per $c=\sqrt3$. (b) $\frac1\pi\cdot2=\frac2\pi\approx0{,}64$, e $\sin c=\frac2\pi$ per $c=\arcsin\frac2\pi\approx0{,}69$ e per $c=\pi-0{,}69\approx2{,}45$.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare la derivata delle funzioni integrali:\\
+(a) $F(x)=\displaystyle\int_0^xe^{-t^2}dt$; \ (b) $G(x)=\displaystyle\int_1^{x^2}\log t\,dt$ \ ($x>0$); \ (c) $H(x)=\displaystyle\int_x^{2x}\frac{dt}t$ \ ($x>0$). Che cosa si osserva in (c)?
+\end{esercizio}
+\risp{(a) $F'(x)=e^{-x^2}$ (teorema fondamentale; una primitiva elementare non c'è). (b) Con la derivata della composta: $G'(x)=\log(x^2)\cdot2x=4x\log x$. (c) $H(x)=\log(2x)-\log x=\log2$ è costante: $H'=0$.}
+
+\begin{esercizio}[\liv{2}]
+Senza calcolare primitive, dire quanto valgono o quale è maggiore:\\
+(a) $\displaystyle\int_{-1}^1x^3e^{x^2}dx$; \ (b) $\displaystyle\int_0^{2\pi}\sin x\,dx$; \ (c) $\displaystyle\int_0^1x^2\,dx$ e $\displaystyle\int_0^1x^3\,dx$.
+\end{esercizio}
+\risp{(a) $0$: la funzione è dispari e l'intervallo è simmetrico. (b) $0$: le due metà si compensano. (c) Su $[0,1]$ si ha $x^3\le x^2$, quindi il primo è maggiore (per confronto): $\frac13>\frac14$.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare (dividendo l'intervallo dove cambia il segno): \ (a) $\displaystyle\int_{-1}^2|x|\,dx$; \ (b) $\displaystyle\int_0^{2\pi}|\sin x|\,dx$.
+\end{esercizio}
+\risp{(a) $\int_{-1}^0(-x)\,dx+\int_0^2x\,dx=\frac12+2=\frac52$. (b) $2\int_0^\pi\sin x\,dx=4$.}
+
+\begin{esercizio}[\liv{3}]
+Sia $F(x)=\displaystyle\int_0^x(t^2-1)\,e^{-t}\,dt$. Trovare i punti critici di $F$ e dire se sono di massimo o di minimo locale, senza calcolare l'integrale.
+\end{esercizio}
+\risp{$F'(x)=(x^2-1)e^{-x}$, nulla in $x=\pm1$. $F'>0$ per $|x|>1$ e $F'<0$ per $|x|<1$: $F$ cresce, decresce, cresce. Massimo locale in $-1$, minimo locale in $1$.}
+
+%-------------------------------------------------------------------
+\section{Primitive, sostituzione, integrazione per parti (L26)}
+
+\begin{esercizio}[\liv{1}]
+Integrali immediati:\\
+(a) $\displaystyle\int\Bigl(x^3-\frac2x+e^x\Bigr)dx$; \ (b) $\displaystyle\int(3\cos x-2\sin x)\,dx$; \ (c) $\displaystyle\int\frac{dx}{1+x^2}$; \ (d) $\displaystyle\int\Bigl(\sqrt x+\frac1{\sqrt x}\Bigr)dx$; \ (e) $\displaystyle\int\frac{dx}{\cos^2x}$.
+\end{esercizio}
+\risp{(a) $\frac{x^4}4-2\log|x|+e^x+c$. (b) $3\sin x+2\cos x+c$. (c) $\arctan x+c$. (d) $\frac23x^{3/2}+2\sqrt x+c$. (e) $\tan x+c$.}
+
+\begin{esercizio}[\liv{1}]
+Integrali quasi immediati (prima formula di sostituzione):\\
+(a) $\displaystyle\int2x\,e^{x^2}dx$; \ (b) $\displaystyle\int\cos x\,\sin^3x\,dx$; \ (c) $\displaystyle\int\frac x{x^2+1}\,dx$; \ (d) $\displaystyle\int\frac{\log x}x\,dx$; \ (e) $\displaystyle\int e^{3x}dx$; \ (f) $\displaystyle\int\tan x\,dx$.
+\end{esercizio}
+\risp{(a) $e^{x^2}+c$. (b) $\frac{\sin^4x}4+c$. (c) $\frac12\log(x^2+1)+c$. (d) $\frac{\log^2x}2+c$. (e) $\frac{e^{3x}}3+c$. (f) $\tan x=\frac{\sin x}{\cos x}=-\frac{(\cos x)'}{\cos x}$: $-\log|\cos x|+c$.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare, cambiando anche gli estremi di integrazione:\\
+(a) $\displaystyle\int_0^1x(1+x^2)^3dx$; \ (b) $\displaystyle\int_0^{\pi/2}\sin x\cos^2x\,dx$; \ (c) $\displaystyle\int_1^e\frac{\log^2x}x\,dx$.
+\end{esercizio}
+\risp{(a) $t=1+x^2$, $dt=2x\,dx$, $t$ da $1$ a $2$: $\frac12\int_1^2t^3dt=\frac{16-1}8=\frac{15}8$. (b) $t=\cos x$, $dt=-\sin x\,dx$, $t$ da $1$ a $0$: $\int_0^1t^2dt=\frac13$. (c) $t=\log x$, da $0$ a $1$: $\int_0^1t^2dt=\frac13$.}
+
+\begin{esercizio}[\liv{2}]
+Con la seconda formula di sostituzione, ponendo $x=t^2$ (cioè $t=\sqrt x$):\\
+(a) $\displaystyle\int_0^4\frac{dx}{1+\sqrt x}$; \ (b) $\displaystyle\int_1^9\frac{dx}{x+\sqrt x}$.
+\end{esercizio}
+\risp{(a) $dx=2t\,dt$, $t$ da $0$ a $2$: $\int_0^2\frac{2t}{1+t}\,dt=2\int_0^2\Bigl(1-\frac1{1+t}\Bigr)dt=2\bigl[t-\log(1+t)\bigr]_0^2=4-2\log3\approx1{,}80$. (b) $t$ da $1$ a $3$: $\int_1^3\frac{2t}{t^2+t}\,dt=2\int_1^3\frac{dt}{t+1}=2\log\frac42=2\log2$.}
+
+\begin{esercizio}[\liv{2}]
+Per parti:\\
+(a) $\displaystyle\int x\cos x\,dx$; \ (b) $\displaystyle\int x\,e^{-x}dx$; \ (c) $\displaystyle\int\arctan x\,dx$; \ (d) $\displaystyle\int x^2\sin x\,dx$; \ (e) $\displaystyle\int\log^2x\,dx$.
+\end{esercizio}
+\risp{(a) $x\sin x+\cos x+c$. (b) $-(x+1)e^{-x}+c$. (c) Con $g'=1$: $x\arctan x-\int\frac x{1+x^2}dx=x\arctan x-\frac12\log(1+x^2)+c$. (d) Due volte: $-x^2\cos x+2x\sin x+2\cos x+c$. (e) Con $g'=1$: $x\log^2x-2\int\log x\,dx=x\log^2x-2x\log x+2x+c$.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare: \ (a) $\displaystyle\int_0^1x\,e^{2x}dx$; \ (b) $\displaystyle\int_1^ex\log x\,dx$.
+\end{esercizio}
+\risp{(a) $\bigl[\frac x2e^{2x}\bigr]_0^1-\frac12\int_0^1e^{2x}dx=\frac{e^2}2-\frac{e^2-1}4=\frac{e^2+1}4$. (b) $\bigl[\frac{x^2}2\log x\bigr]_1^e-\int_1^e\frac x2\,dx=\frac{e^2}2-\frac{e^2-1}4=\frac{e^2+1}4$. (Lo stesso numero!)}
+
+\begin{esercizio}[\liv{3}]
+(a) Calcolare $\displaystyle\int e^x\cos x\,dx$ integrando due volte per parti. \ (b) Dedurre, in modo analogo, $\displaystyle\int_0^\pi e^x\sin x\,dx$.
+\end{esercizio}
+\risp{(a) Detto $I$ l'integrale: $I=e^x\cos x+\int e^x\sin x\,dx=e^x\cos x+e^x\sin x-I$, quindi $I=\frac{e^x(\sin x+\cos x)}2+c$. (b) Allo stesso modo $\int e^x\sin x\,dx=\frac{e^x(\sin x-\cos x)}2+c$, e fra $0$ e $\pi$: $\frac{e^\pi+1}2$.}
+
+\begin{esercizio}[\liv{3}]
+Scegliere il metodo e calcolare: \ (a) $\displaystyle\int\frac x{1+x^4}\,dx$; \ (b) $\displaystyle\int\frac{\sin(\log x)}x\,dx$; \ (c) $\displaystyle\int x\sqrt{x+1}\,dx$.
+\end{esercizio}
+\risp{(a) $t=x^2$: $\frac12\int\frac{dt}{1+t^2}=\frac12\arctan x^2+c$. (b) $t=\log x$: $-\cos(\log x)+c$. (c) $t=\sqrt{x+1}$, $x=t^2-1$, $dx=2t\,dt$: $\int(t^2-1)t\cdot2t\,dt=\frac25t^5-\frac23t^3+c=\frac25(x+1)^{5/2}-\frac23(x+1)^{3/2}+c$.}
+
+%-------------------------------------------------------------------
+\section{Funzioni razionali, integrali riconducibili, aree (L27)}
+
+\begin{esercizio}[\liv{1}]
+Calcolare: \ (a) $\displaystyle\int\frac{2x+3}{x^2+3x+5}\,dx$; \ (b) $\displaystyle\int\frac{dx}{(x-2)^2}$; \ (c) $\displaystyle\int\frac{x^2}{x^2+1}\,dx$.
+\end{esercizio}
+\risp{(a) Il numeratore è la derivata del denominatore: $\log(x^2+3x+5)+c$ (il denominatore è sempre positivo). (b) $-\frac1{x-2}+c$. (c) $\frac{x^2}{x^2+1}=1-\frac1{x^2+1}$: $x-\arctan x+c$.}
+
+\begin{esercizio}[\liv{2}]
+Denominatore con $\Delta>0$: \ (a) $\displaystyle\int\frac{x+5}{x^2+x-2}\,dx$; \ (b) $\displaystyle\int_2^3\frac{x+5}{x^2+x-2}\,dx$.
+\end{esercizio}
+\risp{(a) $x^2+x-2=(x-1)(x+2)$ e $\frac{x+5}{(x-1)(x+2)}=\frac2{x-1}-\frac1{x+2}$: $2\log|x-1|-\log|x+2|+c$. (b) $\bigl[2\log(x-1)-\log(x+2)\bigr]_2^3=2\log2-\log5+\log4=\log\frac{16}5\approx1{,}16$.}
+
+\begin{esercizio}[\liv{2}]
+Denominatore con $\Delta=0$ e con $\Delta<0$: \ (a) $\displaystyle\int\frac x{x^2-4x+4}\,dx$; \ (b) $\displaystyle\int\frac{dx}{x^2+2x+5}$; \ (c) $\displaystyle\int\frac{x+1}{x^2+4}\,dx$.
+\end{esercizio}
+\risp{(a) $\frac x{(x-2)^2}=\frac1{x-2}+\frac2{(x-2)^2}$: $\log|x-2|-\frac2{x-2}+c$. (b) $x^2+2x+5=(x+1)^2+4$: $\frac12\arctan\frac{x+1}2+c$. (c) $\frac12\log(x^2+4)+\frac12\arctan\frac x2+c$.}
+
+\begin{esercizio}[\liv{2}]
+Numeratore di grado maggiore: calcolare $\displaystyle\int\frac{x^3+1}{x-2}\,dx$.
+\end{esercizio}
+\risp{Dividendo: $x^3+1=(x-2)(x^2+2x+4)+9$, quindi l'integrale è $\frac{x^3}3+x^2+4x+9\log|x-2|+c$.}
+
+\begin{esercizio}[\liv{3}]
+Integrali riconducibili, con $t=e^x$: \ (a) $\displaystyle\int\frac{e^x}{e^{2x}-1}\,dx$; \ (b) $\displaystyle\int_0^{\log2}\frac{dx}{1+e^x}$.
+\end{esercizio}
+\risp{(a) $dt=e^x\,dx$: $\int\frac{dt}{t^2-1}=\frac12\log\Bigl|\frac{t-1}{t+1}\Bigr|+c=\frac12\log\Bigl|\frac{e^x-1}{e^x+1}\Bigr|+c$. (b) $dx=\frac{dt}t$, $t$ da $1$ a $2$: $\int_1^2\frac{dt}{t(1+t)}=\Bigl[\log\frac t{1+t}\Bigr]_1^2=\log\frac23-\log\frac12=\log\frac43\approx0{,}29$.}
+
+\begin{esercizio}[\liv{1}]
+Calcolare l'area della regione: \ (a) fra il grafico di $y=x^2$ e l'asse $x$, per $0\le x\le2$; \ (b) compresa fra la parabola $y=x^2$ e la retta $y=x+2$.
+\end{esercizio}
+\risp{(a) $\int_0^2x^2dx=\frac83$. (b) Intersezioni: $x^2=x+2$ per $x=-1$ e $x=2$; nel mezzo la retta sta sopra: $\int_{-1}^2(x+2-x^2)\,dx=\frac92$.}
+
+\begin{esercizio}[\liv{2}]
+Calcolare l'area della regione: \ (a) compresa fra i grafici di $\sin x$ e $\cos x$ per $0\le x\le\frac\pi2$; \ (b) compresa fra i grafici di $e^x$ ed $e^{-x}$ e la retta $x=1$; \ (c) compresa fra il grafico di $\log x$, l'asse $x$ e la retta $x=e$.
+\end{esercizio}
+\risp{(a) Le curve si incontrano in $\frac\pi4$: $\int_0^{\pi/4}(\cos x-\sin x)\,dx+\int_{\pi/4}^{\pi/2}(\sin x-\cos x)\,dx=2(\sqrt2-1)\approx0{,}83$. (b) Si incontrano in $0$; per $x>0$ sta sopra $e^x$: $\int_0^1(e^x-e^{-x})\,dx=e+\frac1e-2\approx1{,}09$. (c) $\int_1^e\log x\,dx=[x\log x-x]_1^e=1$.}
+
+\begin{esercizio}[\liv{3}]
+Calcolare l'area della regione limitata dal grafico di $f(x)=x^3-x$ e dall'asse $x$. Perché non basta calcolare $\int_{-1}^1f(x)\,dx$?
+\end{esercizio}
+\risp{Gli zeri sono $-1$, $0$, $1$; $f\ge0$ su $[-1,0]$ e $f\le0$ su $[0,1]$. Area $=\int_{-1}^0f-\int_0^1f=\frac14+\frac14=\frac12$. L'integrale su $[-1,1]$ vale $0$ (funzione dispari): le due parti si compensano, mentre le aree si sommano.}
+
+\begin{esercizio}[\liv{2}]
+Una popolazione di insetti cresce con velocità $r(t)=200\,e^{t/10}$ individui all'anno ($t$ in anni). Di quanto aumenta la popolazione nei primi $5$ anni?
+\end{esercizio}
+\risp{L'aumento è l'integrale della velocità: $\int_0^5200\,e^{t/10}dt=2000\,(e^{1/2}-1)\approx1297$ individui.}
+
+\stampasoluzioni
