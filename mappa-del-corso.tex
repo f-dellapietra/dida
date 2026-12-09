@@ -276,13 +276,15 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \fatta{$\int_a^bf=F(b)-F(a)$}{L25}
 \fatta{Le due formule di sostituzione; per parti}{L26}
 \fatta{$u\cdot v=|u|\,|v|\cos\theta$; $u\times v$ in componenti}{L28}
+\fatta{Matrice di rotazione $R_\theta$}{L29}
 \fatta{Matrice $2\times2$ invertibile $\iff ad\ne bc$}{L30}
 \end{enumerate}
 \end{tcolorbox}
 \begin{tcolorbox}[colframe=succ!75!black,colbacktitle=succ!75!black,title={\faStar\enspace Le dimostrazioni: in programma}]
 \colorlet{bcol}{succ}
-\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=24]
+\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=25]
 \prog{Gauss non cambia le soluzioni; omogeneo con $m>n$: soluzioni $\ne0$}{L31}
+\prog{Teorema di Rouché--Capelli}{L31}
 \prog{$P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$}{L32}
 \prog{Probabilità totale e formula di Bayes}{L33}
 \prog{$\mathrm{Perm}(n)=n!$; $\sigma^2=\langle X^2\rangle-\langle X\rangle^2$}{L34}
@@ -959,18 +961,18 @@ $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\dfrac1{ad-bc}\begin{pmatrix}d&-b\\-c
 
 %----------------------------------------------------------------------- 25
 \begin{bloccop}{line}{25}{Sistemi lineari}{L29--L31 \textperiodcentered\ 2--9/12}
-\voce{Scrittura}{$A\,x=b$ \textperiodcentered\ matrice dei coefficienti $A$, matrice completa $(A\,|\,b)$}
+\voce{Scrittura}{$A\,x=b$; matrice completa $(A\,|\,b)$}
 \voce{Gauss}{scambiare righe, moltiplicarne una per un numero $\ne0$, sommarle un multiplo di un'altra: soluzioni invariate \dimo; \kw{forma a scala}}
 \begin{center}\small
 $\left(\begin{array}{ccc|c}1&2&-1&3\\0&1&4&2\\0&0&0&c\end{array}\right)$\qquad
 \begin{tabular}{@{}l@{}}$c\ne0$: \kw{inconsistente}\\$c=0$: \kw{infinite} (un parametro)\end{tabular}
 \end{center}
 \voce{Omogenei}{$A\,x=0$, più incognite che equazioni: soluzioni non banali \dimo}
-\formula{\kw{Cramer}: \ $n$ equazioni, $n$ incognite: una sola soluzione $\iff\det A\ne0$ \sd\\[2pt]
-$x_i=\dfrac{\det A_i}{\det A}$ \ ($A_i$: colonna $i$ sostituita da $b$)}
+\formula{\kw{Cramer} ($n\times n$): una sola soluzione $\iff\det A\ne0$ \sd\\[2pt]
+$x_i=\det A_i/\det A$ \ ($A_i$: colonna $i$ sostituita da $b$)}
 \voce{Parametro}{$\det A\ne0$: una soluzione; i valori con $\det A=0$ si studiano a parte}
-\voce{Rango}{massimo ordine di un minore con $\det\ne0$ = numero dei pivot \sd}
-\occhio{$\det A=0$ non vuol dire sistema impossibile: può essere indeterminato.}
+\voce{Rango}{max ordine di un minore con $\det\ne0$ \textperiodcentered\ \kw{Rouché--Capelli}: soluzioni $\iff\mathrm{rk}A=\mathrm{rk}(A|b)$ \dimo}
+\occhio{$\det A=0$ non vuol dire impossibile: può essere indeterminato.}
 \end{bloccop}
 
 %----------------------------------------------------------------------- 26
