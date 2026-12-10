@@ -8,7 +8,40 @@ capitolo("10", [
 "<p>$u+v=(4,-2,-2)$; $2u-v=(-1,-4,8)$; $|u|=3$, $|v|=5$; $u\\cdot v=3-8=-5$; $\\cos\\theta=-\\frac5{15}=-\\frac13$, $\\theta\\approx109{,}5^\\circ$ (angolo ottuso).</p>"
 ],
 "sec": 1,
-"id": "10-1"
+"id": "10-1",
+"q": [
+{
+"t": "tup",
+"r": "(4,-2,-2)",
+"p": "$u+v=$"
+},
+{
+"t": "tup",
+"r": "(-1,-4,8)",
+"p": "$2u-v=$"
+},
+{
+"t": "num",
+"r": "3",
+"p": "$|u|=$"
+},
+{
+"t": "num",
+"r": "5",
+"p": "$|v|=$"
+},
+{
+"t": "num",
+"r": "-5",
+"p": "$u\\cdot v=$"
+},
+{
+"t": "num",
+"r": "-1/3",
+"p": "$\\cos\\theta=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 2,
@@ -18,7 +51,54 @@ capitolo("10", [
 "<p>$\\overrightarrow{AB}=(2,-4,4)$; $d=\\sqrt{4+16+16}=6$; punto medio $(2,0,1)$; versore $\\frac16(2,-4,4)=\\bigl(\\frac13,-\\frac23,\\frac23\\bigr)$.</p>"
 ],
 "sec": 1,
-"id": "10-2"
+"id": "10-2",
+"q": [
+{
+"t": "mc",
+"p": "$\\overrightarrow{AB}=$",
+"o": [
+"$(2,-4,4)$",
+"$(-2,4,-4)$",
+"$(4,0,2)$",
+"$(2,4,4)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$d(A,B)=$",
+"o": [
+"$6$",
+"$36$",
+"$2\\sqrt3$",
+"$\\sqrt{12}+2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "punto medio di $AB$:",
+"o": [
+"$(2,0,1)$",
+"$(1,-2,2)$",
+"$(4,0,2)$",
+"$(1,2,-1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "versore di $\\overrightarrow{AB}$:",
+"o": [
+"$\\bigl(\\frac13,-\\frac23,\\frac23\\bigr)$",
+"$(2,-4,4)$",
+"$\\bigl(\\frac12,-1,1\\bigr)$",
+"$\\bigl(\\frac16,-\\frac46,\\frac46\\bigr)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 3,
@@ -29,7 +109,20 @@ capitolo("10", [
 "<p>(b) Il primo deve essere il doppio del secondo: $k=6$, $h=2$.</p>"
 ],
 "sec": 1,
-"id": "10-3"
+"id": "10-3",
+"q": [
+{
+"t": "num",
+"r": "1/2",
+"p": "(a) $k=$"
+},
+{
+"t": "tup",
+"r": "(6,2)",
+"p": "(b) $(k,h)=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 4,
@@ -39,7 +132,20 @@ capitolo("10", [
 "<p>La proiezione è $\\frac{u\\cdot v}{|u|^2}u=\\frac52(1,1,0)=\\bigl(\\frac52,\\frac52,0\\bigr)$; il resto $v-\\bigl(\\frac52,\\frac52,0\\bigr)=\\bigl(-\\frac12,\\frac12,1\\bigr)$ è perpendicolare a $u$ (prodotto scalare $-\\frac12+\\frac12+0=0$).</p>"
 ],
 "sec": 1,
-"id": "10-4"
+"id": "10-4",
+"q": [
+{
+"t": "mc",
+"o": [
+"$\\bigl(\\frac52,\\frac52,0\\bigr)+\\bigl(-\\frac12,\\frac12,1\\bigr)$",
+"$(2,2,0)+(0,1,1)$",
+"$\\bigl(\\frac32,\\frac32,0\\bigr)+\\bigl(\\frac12,\\frac32,1\\bigr)$",
+"$(5,5,0)+(-3,-2,1)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 5,
@@ -49,7 +155,26 @@ capitolo("10", [
 "<p>$s=B-A=(2,2,1)$; $W=F\\cdot s=6-2+2=6$ J; $\\cos\\theta=\\frac6{\\sqrt{14}\\cdot3}\\approx0{,}53$, $\\theta\\approx57{,}7^\\circ$.</p>"
 ],
 "sec": 1,
-"id": "10-5"
+"id": "10-5",
+"q": [
+{
+"t": "num",
+"r": "6",
+"p": "lavoro $W$ (in J) $=$"
+},
+{
+"t": "num",
+"r": "2/sqrt(14)",
+"p": "$\\cos\\theta=$"
+},
+{
+"t": "num",
+"r": "57.7",
+"p": "$\\theta$ in gradi, con una cifra decimale:",
+"tol": 0.06
+}
+],
+"mode": "scritta"
 },
 {
 "n": 6,
@@ -59,7 +184,32 @@ capitolo("10", [
 "<p>$(0\\cdot1-2\\cdot(-1),\\ 2\\cdot2-1\\cdot1,\\ 1\\cdot(-1)-0\\cdot2)=(2,3,-1)$; $(2,3,-1)\\cdot(1,0,2)=0$ e $(2,3,-1)\\cdot(2,-1,1)=0$. Il secondo è il vettore nullo: $(-6,-2,4)=-2(3,1,-2)$, i vettori sono paralleli.</p>"
 ],
 "sec": 1,
-"id": "10-6"
+"id": "10-6",
+"q": [
+{
+"t": "mc",
+"p": "$(1,0,2)\\times(2,-1,1)=$",
+"o": [
+"$(2,3,-1)$",
+"$(-2,-3,1)$",
+"$(2,-3,-1)$",
+"$(2,5,-1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$(3,1,-2)\\times(-6,-2,4)$:",
+"o": [
+"$(0,0,0)$: i due vettori sono paralleli",
+"$(-18,-2,-8)$: il prodotto componente per componente",
+"$-28$: il prodotto scalare",
+"un vettore non nullo perpendicolare a tutti e due"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 7,
@@ -69,7 +219,15 @@ capitolo("10", [
 "<p>$B-A=(1,2,1)$, $C-A=(-1,1,2)$, $(B-A)\\times(C-A)=(3,-3,3)$, di modulo $3\\sqrt3$; l'area è $\\frac{3\\sqrt3}2\\approx2{,}60$.</p>"
 ],
 "sec": 1,
-"id": "10-7"
+"id": "10-7",
+"q": [
+{
+"t": "num",
+"r": "3*sqrt(3)/2",
+"p": "area $=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 8,
@@ -80,7 +238,43 @@ capitolo("10", [
 "<p>(b) La prima componente è nulla: $x=2$, $y=\\frac{z-1}3$.</p>"
 ],
 "sec": 1,
-"id": "10-8"
+"id": "10-8",
+"q": [
+{
+"t": "mc",
+"p": "(a) equazioni cartesiane della retta $AB$:",
+"o": [
+"$\\frac{x-1}2=\\frac{y+1}2=\\frac{z-2}{-1}$",
+"$\\frac{x-3}2=\\frac{y-1}2=\\frac{z-1}{1}$",
+"$\\frac{x-1}3=\\frac{y+1}1=\\frac{z-2}1$",
+"$\\frac{x+1}2=\\frac{y-1}2=\\frac{z+2}{-1}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(a) $P=(5,3,0)$ appartiene alla retta?",
+"o": [
+"sì, con $t=2$",
+"sì, con $t=1$",
+"no: le tre frazioni non sono uguali",
+"no: $P$ non ha $z=2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) equazioni cartesiane della retta per $Q$:",
+"o": [
+"$x=2,\\ \\ y=\\frac{z-1}3$",
+"$\\frac{x-2}0=y=\\frac{z-1}3$, senza altro",
+"$y=2,\\ \\ x=\\frac{z-1}3$",
+"$x=0,\\ \\ y=\\frac{z+1}3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 9,
@@ -90,7 +284,15 @@ capitolo("10", [
 "<p>$2(x-1)-(y-2)+3(z+1)=0$, cioè $2x-y+3z=-3$.</p>"
 ],
 "sec": 2,
-"id": "10-9"
+"id": "10-9",
+"q": [
+{
+"t": "tup",
+"r": "(2,-1,3,-3)",
+"p": "Scrivete il piano come $ax+by+cz=d$ con $a=2$: $(a,b,c,d)=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 10,
@@ -100,7 +302,20 @@ capitolo("10", [
 "<p>$B-A=(1,1,-1)$, $C-A=(-1,2,2)$, normale $(B-A)\\times(C-A)=(4,-1,3)$: $4x-y+3z=7$. Controllo: $4+3=7$, $8-1=7$, $-2+9=7$.</p>"
 ],
 "sec": 2,
-"id": "10-10"
+"id": "10-10",
+"q": [
+{
+"t": "mc",
+"o": [
+"$4x-y+3z=7$",
+"$4x+y+3z=7$",
+"$x+y-z=1$",
+"$4x-y+3z=0$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 11,
@@ -110,7 +325,20 @@ capitolo("10", [
 "<p>Direzione: $(1,1,1)\\times(2,-1,1)=(2,1,-3)$. Un punto: con $z=0$ si ha $x+y=3$, $2x-y=0$, cioè $(1,2,0)$. Retta: $x=1+2t$, $y=2+t$, $z=-3t$.</p>"
 ],
 "sec": 2,
-"id": "10-11"
+"id": "10-11",
+"q": [
+{
+"t": "tup",
+"r": "(1,2,0)",
+"p": "il punto della retta con $z=0$:"
+},
+{
+"t": "tup",
+"r": "(2,1,-3)",
+"p": "il vettore direttore con prima componente $2$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -121,7 +349,32 @@ capitolo("10", [
 "<p>(b) Sì: $(1,1,-1)\\cdot(2,-1,1)=2-1-1=0$.</p>"
 ],
 "sec": 2,
-"id": "10-12"
+"id": "10-12",
+"q": [
+{
+"t": "mc",
+"p": "(a) I piani $2x-y+z=1$ e $-4x+2y-2z=3$ sono",
+"o": [
+"paralleli e distinti: nessun punto comune",
+"paralleli e coincidenti",
+"incidenti in una retta",
+"perpendicolari"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) I piani $x+y-z=0$ e $2x-y+z=4$ sono perpendicolari?",
+"o": [
+"sì, perché il prodotto scalare delle normali è $0$",
+"no, perché le normali non sono parallele",
+"no, perché hanno il punto $(0,0,0)$ in comune",
+"sì, perché le normali sono parallele"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -131,7 +384,35 @@ capitolo("10", [
 "<p>$A+B=\\begin{pmatrix}3&amp;1&amp;1\\\\-1&amp;4&amp;5\\end{pmatrix}$; $3A-B=\\begin{pmatrix}1&amp;7&amp;-1\\\\-3&amp;8&amp;-1\\end{pmatrix}$; $A^T=\\begin{pmatrix}1&amp;-1\\\\2&amp;3\\\\0&amp;1\\end{pmatrix}$; $AC=\\begin{pmatrix}5&amp;-2\\\\5&amp;0\\end{pmatrix}$ ($2\\times2$); $CA=\\begin{pmatrix}1&amp;2&amp;0\\\\3&amp;1&amp;-1\\\\-3&amp;9&amp;3\\end{pmatrix}$ ($3\\times3$). $AB$ no: $A$ ha $3$ colonne e $B$ ha $2$ righe.</p>"
 ],
 "sec": 2,
-"id": "10-13"
+"id": "10-13",
+"q": [
+{
+"t": "mat",
+"r": "[3,1,1;-1,4,5]",
+"p": "$A+B=$"
+},
+{
+"t": "mat",
+"r": "[1,7,-1;-3,8,-1]",
+"p": "$3A-B=$"
+},
+{
+"t": "mat",
+"r": "[1,-1;2,3;0,1]",
+"p": "$A^T=$"
+},
+{
+"t": "mat",
+"r": "[5,-2;5,0]",
+"p": "$AC=$"
+},
+{
+"t": "mat",
+"r": "[1,2,0;3,1,-1;-3,9,3]",
+"p": "$CA=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 14,
@@ -141,7 +422,20 @@ capitolo("10", [
 "<p>$AB=\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$, $BA=\\begin{pmatrix}1&amp;1\\\\1&amp;2\\end{pmatrix}$: diverse, il prodotto non è commutativo.</p>"
 ],
 "sec": 2,
-"id": "10-14"
+"id": "10-14",
+"q": [
+{
+"t": "mc",
+"o": [
+"$AB=\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$, $BA=\\begin{pmatrix}1&amp;1\\\\1&amp;2\\end{pmatrix}$: diverse",
+"$AB=BA=\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$",
+"$AB=\\begin{pmatrix}1&amp;1\\\\1&amp;2\\end{pmatrix}$, $BA=\\begin{pmatrix}2&amp;1\\\\1&amp;1\\end{pmatrix}$: diverse",
+"$AB=BA=\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 15,
@@ -152,7 +446,40 @@ capitolo("10", [
 "<p>(b) Simmetria: $\\begin{pmatrix}-1&amp;0\\\\0&amp;1\\end{pmatrix}$, $(3,1)\\mapsto(-3,1)$; rotazione: $\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix}$, $(3,1)\\mapsto(-1,3)$.</p>"
 ],
 "sec": 2,
-"id": "10-15"
+"id": "10-15",
+"q": [
+{
+"t": "mat",
+"r": "[2,-1;1,1]",
+"p": "(a) la matrice:"
+},
+{
+"t": "tup",
+"r": "(0,3)",
+"p": "(a) l'immagine di $(1,2)$:"
+},
+{
+"t": "mat",
+"r": "[-1,0;0,1]",
+"p": "(b) la simmetria rispetto all'asse $y$:"
+},
+{
+"t": "tup",
+"r": "(-3,1)",
+"p": "(b) l'immagine di $(3,1)$ con la simmetria:"
+},
+{
+"t": "mat",
+"r": "[0,-1;1,0]",
+"p": "(b) la rotazione di $\\frac\\pi2$:"
+},
+{
+"t": "tup",
+"r": "(-1,3)",
+"p": "(b) l'immagine di $(3,1)$ con la rotazione:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 16,
@@ -163,7 +490,32 @@ capitolo("10", [
 "<p>(b) $\\begin{pmatrix}\\frac12&amp;-\\frac{\\sqrt3}2\\\\[2pt]\\frac{\\sqrt3}2&amp;\\frac12\\end{pmatrix}\\begin{pmatrix}\\frac{\\sqrt3}2&amp;-\\frac12\\\\[2pt]\\frac12&amp;\\frac{\\sqrt3}2\\end{pmatrix}=\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix}=R_{\\pi/2}$.</p>"
 ],
 "sec": 2,
-"id": "10-16"
+"id": "10-16",
+"q": [
+{
+"t": "mc",
+"p": "(a) $R_{\\pi/6}(2,0)=$",
+"o": [
+"$(\\sqrt3,1)$",
+"$(1,\\sqrt3)$",
+"$(2,1)$",
+"$(\\sqrt3,-1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $R_{\\pi/3}R_{\\pi/6}=$",
+"o": [
+"$\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix}$",
+"$\\begin{pmatrix}0&amp;1\\\\-1&amp;0\\end{pmatrix}$",
+"$\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}$",
+"$\\begin{pmatrix}\\frac{\\sqrt3}4&amp;-\\frac14\\\\[2pt]\\frac14&amp;\\frac{\\sqrt3}4\\end{pmatrix}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 17,
@@ -173,7 +525,25 @@ capitolo("10", [
 "<p>$3+8=11$. Sviluppando secondo la prima riga: $2(6+1)-0+1(1-0)=15$. Il terzo vale $0$ (la terza riga meno la seconda è uguale alla seconda meno la prima).</p>"
 ],
 "sec": 3,
-"id": "10-17"
+"id": "10-17",
+"q": [
+{
+"t": "num",
+"r": "11",
+"p": "primo determinante:"
+},
+{
+"t": "num",
+"r": "15",
+"p": "secondo:"
+},
+{
+"t": "num",
+"r": "0",
+"p": "terzo:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 18,
@@ -184,7 +554,32 @@ capitolo("10", [
 "<p>(b) Sviluppando secondo la prima colonna: $1\\cdot(1-0)+k\\cdot(k^2-0)=1+k^3$: invertibile per $k\\ne-1$.</p>"
 ],
 "sec": 3,
-"id": "10-18"
+"id": "10-18",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$k\\ne2$ e $k\\ne-2$",
+"$k\\ne2$",
+"$k\\ne4$",
+"per ogni $k$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$k\\ne-1$",
+"$k\\ne1$",
+"$k\\ne0$",
+"per ogni $k$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 19,
@@ -196,7 +591,31 @@ capitolo("10", [
 "<p>(c) $\\det=10$: $\\frac1{10}\\begin{pmatrix}4&amp;2\\\\-3&amp;1\\end{pmatrix}$.</p>"
 ],
 "sec": 3,
-"id": "10-19"
+"id": "10-19",
+"q": [
+{
+"t": "mat",
+"r": "[3,-1;-5,2]",
+"p": "(a) l'inversa:"
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"non è invertibile: il determinante è $0$",
+"$\\begin{pmatrix}1&amp;-2\\\\-2&amp;4\\end{pmatrix}$",
+"$\\begin{pmatrix}\\frac14&amp;\\frac12\\\\[2pt]\\frac12&amp;1\\end{pmatrix}$",
+"$\\begin{pmatrix}1&amp;2\\\\2&amp;4\\end{pmatrix}$"
+],
+"k": 0
+},
+{
+"t": "mat",
+"r": "[2/5,1/5;-3/10,1/10]",
+"p": "(c) l'inversa:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 20,
@@ -207,7 +626,32 @@ capitolo("10", [
 "<p>(b) $\\det A=7$; $\\det A_1=7$, $\\det A_2=-7$, $\\det A_3=14$: $x=1$, $y=-1$, $z=2$.</p>"
 ],
 "sec": 3,
-"id": "10-20"
+"id": "10-20",
+"q": [
+{
+"t": "mc",
+"p": "(a) $(x,y)=$",
+"o": [
+"$(2,1)$",
+"$(1,2)$",
+"$(-2,-1)$",
+"$\\bigl(\\frac85,\\frac35\\bigr)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $(x,y,z)=$",
+"o": [
+"$(1,-1,2)$",
+"$(1,1,0)$",
+"$(2,-1,1)$",
+"$(-1,1,2)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 21,
@@ -218,7 +662,32 @@ capitolo("10", [
 "<p>(b) La seconda equazione è il doppio della prima e si cancella; restano $x+y-z=1$ e $x=y$: con $z$ libero, $x=y=\\frac{1+z}2$. Infinite soluzioni.</p>"
 ],
 "sec": 3,
-"id": "10-21"
+"id": "10-21",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"Cramer non si applica e il sistema è impossibile",
+"Cramer si applica: una sola soluzione",
+"Cramer non si applica e ci sono infinite soluzioni",
+"Cramer si applica e il sistema è impossibile"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"infinite soluzioni: $x=y=\\frac{1+z}2$ con $z$ libero",
+"una sola soluzione: $x=y=z=1$",
+"impossibile",
+"infinite soluzioni: $x=y=1+z$ con $z$ libero"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 22,
@@ -228,7 +697,33 @@ capitolo("10", [
 "<p>Sottraendo il doppio della prima alla seconda e la prima alla terza: $y-z=1$ e $y-z=1$; la terza riga diventa nulla. Restano due equazioni in tre incognite: $z$ libero, $y=1+z$, $x=4-y-2z=3-3z$. Infinite soluzioni (una retta). Cramer no: $\\det A=0$.</p>"
 ],
 "sec": 3,
-"id": "10-22"
+"id": "10-22",
+"q": [
+{
+"t": "expr",
+"r": "1+z",
+"p": "Con $z$ libero: $y=$",
+"var": "z"
+},
+{
+"t": "expr",
+"r": "3-3z",
+"p": "$x=$",
+"var": "z"
+},
+{
+"t": "mc",
+"p": "Si poteva usare Cramer?",
+"o": [
+"no: $\\det A=0$",
+"sì: $\\det A\\ne0$",
+"no: il sistema non è quadrato",
+"sì, ma solo per $z=0$"
+],
+"k": 0
+}
+],
+"mode": "scritta"
 },
 {
 "n": 23,
@@ -238,7 +733,15 @@ capitolo("10", [
 "<p>Il minore $(1)$ è non nullo. Fra i suoi orlati con le righe $1$, $2$: colonne $1,2$: $-2+2=0$; colonne $1,3$: $4-4=0$; colonne $1,4$: $\\begin{vmatrix}1&amp;0\\\\2&amp;1\\end{vmatrix}=1\\ne0$. Gli orlati di questo minore (riga $3$ e colonna $2$ o $3$) sono $\\begin{vmatrix}1&amp;-1&amp;0\\\\2&amp;-2&amp;1\\\\1&amp;-1&amp;1\\end{vmatrix}=0$ e $\\begin{vmatrix}1&amp;2&amp;0\\\\2&amp;4&amp;1\\\\1&amp;2&amp;1\\end{vmatrix}=0$ (due colonne proporzionali): il rango è $2$. (La terza riga è la seconda meno la prima.)</p>"
 ],
 "sec": 4,
-"id": "10-23"
+"id": "10-23",
+"q": [
+{
+"t": "num",
+"r": "2",
+"p": "rango $=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 24,
@@ -248,7 +751,20 @@ capitolo("10", [
 "<p>$\\det=-(k-1)^2(k+2)$. Per $k\\ne1,-2$ il rango è $3$. Per $k=1$ tutti gli elementi valgono $1$: rango $1$. Per $k=-2$ il minore $\\begin{vmatrix}1&amp;-2\\\\-2&amp;1\\end{vmatrix}=-3\\ne0$: rango $2$.</p>"
 ],
 "sec": 4,
-"id": "10-24"
+"id": "10-24",
+"q": [
+{
+"t": "mc",
+"o": [
+"$3$ per $k\\ne1,-2$; $1$ per $k=1$; $2$ per $k=-2$",
+"$3$ per $k\\ne1,-2$; $2$ per $k=1$ e per $k=-2$",
+"$3$ per $k\\ne1$; $1$ per $k=1$",
+"$3$ per ogni $k$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 25,
@@ -258,7 +774,42 @@ capitolo("10", [
 "<p>Le prime due righe di $A$ sono proporzionali, e anche in $(A|b)$ ($2=2\\cdot1$). Un minore non nullo di ordine $2$ è $\\begin{vmatrix}1&amp;1\\\\1&amp;-1\\end{vmatrix}=-2$, con le righe $1$ e $3$ e le colonne di $x$, $y$; gli orlati ($\\det A$ e quello con i termini noti) sono nulli perché contengono due righe proporzionali. Quindi $\\operatorname{rk}A=\\operatorname{rk}(A|b)=2$, un parametro. Si tengono la prima e la <em>terza</em> equazione e si cancella la seconda; $z$ è il parametro: $x+y=1-z$, $x-y=3-z$, cioè $x=2-z$, $y=-1$.</p>"
 ],
 "sec": 4,
-"id": "10-25"
+"id": "10-25",
+"q": [
+{
+"t": "num",
+"r": "2",
+"p": "$\\operatorname{rk}A=\\operatorname{rk}(A|b)=$"
+},
+{
+"t": "num",
+"r": "1",
+"p": "numero di parametri:"
+},
+{
+"t": "mc",
+"p": "si tengono le equazioni",
+"o": [
+"la prima e la terza",
+"la prima e la seconda",
+"la seconda e la terza",
+"tutte e tre"
+],
+"k": 0
+},
+{
+"t": "expr",
+"r": "2-z",
+"p": "con $z$ parametro: $x=$",
+"var": "z"
+},
+{
+"t": "num",
+"r": "-1",
+"p": "$y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 26,
@@ -268,7 +819,32 @@ capitolo("10", [
 "<p>Cramer no: il sistema non è quadrato. $\\operatorname{rk}A=2$ (il minore delle prime due righe vale $-2$). L'unico orlato in $(A|b)$ è $\\begin{vmatrix}1&amp;1&amp;2\\\\1&amp;-1&amp;0\\\\2&amp;1&amp;k\\end{vmatrix}=6-2k$: per $k\\ne3$ il rango di $(A|b)$ è $3$ e il sistema è impossibile; per $k=3$ i ranghi sono $2=m$, una sola soluzione: si tengono le prime due equazioni, $x=y=1$.</p>"
 ],
 "sec": 4,
-"id": "10-26"
+"id": "10-26",
+"q": [
+{
+"t": "mc",
+"p": "Il sistema ha soluzioni",
+"o": [
+"solo per $k=3$",
+"per ogni $k$",
+"per $k\\ne3$",
+"per nessun $k$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Si può usare Cramer?",
+"o": [
+"no: il sistema non è quadrato",
+"sì, per $k=3$",
+"sì, per ogni $k$",
+"no: il determinante è nullo"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 27,
@@ -278,6 +854,25 @@ capitolo("10", [
 "<p>$\\det A=-(k-1)^2(k+2)$. Per $k\\ne1,-2$: una sola soluzione (Cramer), per simmetria $x=y=z=\\frac1{k+2}$. Per $k=1$: le tre equazioni coincidono, $\\operatorname{rk}A=\\operatorname{rk}(A|b)=1$, due parametri: $x=1-y-z$. Per $k=-2$: $\\operatorname{rk}A=2$; sommando le tre equazioni si ottiene $0=3$, quindi $\\operatorname{rk}(A|b)=3$ e il sistema è impossibile.</p>"
 ],
 "sec": 4,
-"id": "10-27"
+"id": "10-27",
+"q": [
+{
+"t": "expr",
+"r": "1/(k+2)",
+"p": "per $k\\ne1,-2$ la soluzione ha $x=y=z=$",
+"var": "k"
+},
+{
+"t": "fin",
+"r": "{-2}",
+"p": "i valori di $k$ per cui il sistema è impossibile:"
+},
+{
+"t": "num",
+"r": "2",
+"p": "per $k=1$, il numero di parametri:"
+}
+],
+"mode": "scritta"
 }
 ]);

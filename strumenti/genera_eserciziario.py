@@ -17,6 +17,8 @@ import sys
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USCITA = os.path.join(RADICE, "eserciziario", "data")
+RISPOSTE = os.path.join(RADICE, "strumenti", "risposte")
+sys.path.insert(0, os.path.join(RADICE, "strumenti"))
 
 # ----------------------------------------------------------------------------
 # Lettura a parentesi bilanciate
@@ -386,6 +388,60 @@ def leggi_scheda(nome):
 
 
 # ----------------------------------------------------------------------------
+# Risposte per la correzione automatica (strumenti/risposte/<scheda>.py)
+# ----------------------------------------------------------------------------
+
+def etichetta_html(t):
+    return latex_a_html(t).replace("<p>", "").replace("</p>", "")
+
+
+def aggiungi_risposte(nome, cap, esercizi):
+    """Aggiunge a ogni esercizio le domande q, verificate con sympy. Restituisce le statistiche."""
+    f = os.path.join(RISPOSTE, nome + ".py")
+    if not os.path.exists(f):
+        return None
+    import verifica as V
+    amb = dict(V.NOMI)        # sympy, i simboli reali x, y, z, t, k, ... e le funzioni sol, dominio
+    amb.update({k: getattr(V, k) for k in ("num", "expr", "ins", "fin", "tup", "mat", "mc")})
+    exec(compile(open(f, encoding="utf-8").read(), f, "exec"), amb)
+    R = amb["R"]
+    V.AMBIENTE = amb
+    errori = []
+    non_verificate = []
+    for n, parti in sorted(R.items()):
+        if not 1 <= n <= len(esercizi):
+            errori.append("esercizio %d inesistente" % n)
+            continue
+        if isinstance(parti, dict):
+            parti = [parti]
+        for j, d in enumerate(parti):
+            try:
+                if not V.verifica_parte(d):
+                    non_verificate.append("%s.%d/%d" % (cap["key"], n, j + 1))
+            except Exception as ex:  # noqa: BLE001
+                errori.append("Esercizio %s.%d, parte %d: %s" % (cap["key"], n, j + 1, ex))
+        e = esercizi[n - 1]
+        e["q"] = [V.per_il_sito(d, etichetta_html) for d in parti]
+        e["mode"] = "mc" if all(d["t"] == "mc" for d in parti) else "scritta"
+    if errori:
+        raise SystemExit("Risposte sbagliate o illeggibili in %s:\n  " % f + "\n  ".join(errori))
+    return non_verificate
+
+
+def statistiche_risposte(cap, esercizi):
+    """Conta per sezione gli esercizi a scelta multipla, a risposta scritta e senza correzione."""
+    righe = []
+    for si in range(0, len(cap["sections"]) + 1):
+        lista = [e for e in esercizi if e["sec"] == si]
+        if not lista:
+            continue
+        nm = sum(1 for e in lista if e.get("mode") == "mc")
+        ns = sum(1 for e in lista if e.get("mode") == "scritta")
+        righe.append((si, len(lista), nm, ns))
+    return righe
+
+
+# ----------------------------------------------------------------------------
 # Simulazioni: per ogni posto, l'insieme delle sezioni da cui pescare
 # ----------------------------------------------------------------------------
 
@@ -479,6 +535,12 @@ def main():
             cap["topics"] = ["Gli argomenti della prima prova, con l'errore da evitare"]
         for e in esercizi:
             e["id"] = "%s-%d" % (cap["key"], e["n"])
+        nv = aggiungi_risposte(nome, cap, esercizi)
+        if nv is not None:
+            cap["stat"] = statistiche_risposte(cap, esercizi)
+            cap["nonverificate"] = nv
+        cap["auto"] = sum(1 for e in esercizi if "q" in e)
+        cap["mc"] = sum(1 for e in esercizi if e.get("mode") == "mc")
         capitoli.append(cap)
         totale += len(esercizi)
         dati = "capitolo(%s, %s);\n" % (json.dumps(cap["key"]), json.dumps(esercizi, ensure_ascii=False, indent=0))
@@ -487,7 +549,7 @@ def main():
             f.write(dati)
     sims = simulazioni(capitoli)
     indice = {
-        "capitoli": [{k: c[k] for k in ("key", "label", "title", "topics", "file", "count", "levels", "intro", "sections")} for c in capitoli],
+        "capitoli": [{k: c[k] for k in ("key", "label", "title", "topics", "file", "count", "levels", "auto", "mc", "intro", "sections")} for c in capitoli],
         "simulazioni": sims,
         "totale": totale,
     }
@@ -497,7 +559,13 @@ def main():
         f.write("window.FILE_DATI = " + json.dumps([c["file"] for c in capitoli]) + ";\n")
     print("Schede: %d, esercizi: %d" % (len(capitoli), totale))
     for c in capitoli:
-        print("  %-22s %3d esercizi  %s" % (c["label"], c["count"], c["levels"]))
+        print("  %-22s %3d esercizi  %s   con correzione: %3d (scelta multipla %d, risposta scritta %d)" % (
+            c["label"], c["count"], c["levels"], c["auto"], c["mc"], c["auto"] - c["mc"]))
+        for si, tot, nm, ns in c.get("stat", []):
+            print("      sezione %2d: %2d esercizi, %2d a scelta multipla, %2d a risposta scritta, %2d senza correzione" % (
+                si, tot, nm, ns, tot - nm - ns))
+        if c.get("nonverificate"):
+            print("      parti senza verifica sympy:", " ".join(c["nonverificate"]))
     if AVVISI:
         print("Comandi LaTeX rimasti nel testo (da controllare):")
         for a in sorted(AVVISI):
