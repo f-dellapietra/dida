@@ -359,8 +359,8 @@ window.INDICE = {
 21,
 5
 ],
-"auto": 0,
-"mc": 0,
+"auto": 58,
+"mc": 28,
 "intro": [
 {
 "k": "box",
