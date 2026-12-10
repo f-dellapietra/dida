@@ -1,6 +1,6 @@
 % !TEX root =esercizi.tex
 % ---------------------------------------------------------------------
-% Scheda 10: Lezioni 28--31 (la prima ora di L31: rango, Rouche'-Capelli) (vettori, prodotto scalare e vettoriale,
+% Scheda 10: Lezioni 28--31 (e la prima ora di L32: orlati, esempi di Rouche'-Capelli) (vettori, prodotto scalare e vettoriale,
 % rette nello spazio; piani, matrici e trasformazioni del piano;
 % determinante, inversa, sistemi e teorema di Cramer). Esercizi nuovi,
 % diversi da quelli degli appunti; tutti i risultati sono verificati
@@ -13,7 +13,7 @@
 \item[\bul] \textbf{Lezione 28 --- Vettori, prodotto scalare e vettoriale}. Vettori nel piano e nello spazio, componenti, somma e prodotto per un numero; modulo, distanza, punto medio; prodotto scalare e angolo fra due vettori ($u\cdot v=|u|\,|v|\cos\theta$), ortogonalità, proiezione; prodotto vettoriale (definizione geometrica, proprietà, formula in componenti). Rette nello spazio: per un punto con un vettore direttore, per due punti; equazioni parametriche e cartesiane.
 \item[\bul] \textbf{Lezione 29 --- Piani, matrici, trasformazioni del piano}. Piano per un punto con un vettore normale, piano per tre punti; retta intersezione di due piani. Matrici: somma, prodotto, trasposta, matrici diagonali e identità; le matrici come trasformazioni del piano.
 \item[\bul] \textbf{Lezione 30 --- Determinante, inversa, Cramer}. Determinante (sviluppo secondo una riga o una colonna); inversa di una matrice $2\times2$; sistemi $n\times n$ e teorema di Cramer, casi in cui si applica e in cui no; la riduzione a scala come metodo alternativo.
-\item[\bul] \textbf{Lezione 31 (prima ora) --- Rango e teorema di Rouché--Capelli}. Rango di una matrice con i minori; teorema degli orlati (enunciato); teorema di Rouché--Capelli, con esempi: si tengono le equazioni delle righe di un minore non nullo di ordine massimo e si cancellano le altre.
+\item[\bul] \textbf{Lezione 31 e prima ora della Lezione 32 --- Gauss, rango e teorema di Rouché--Capelli}. Il metodo di Gauss: operazioni elementari, forma a scala e pivot, lettura dei tre casi; sistemi con parametro. Rango di una matrice con i minori; teorema degli orlati (enunciato); teorema di Rouché--Capelli (enunciato), con esempi: si tengono le equazioni delle righe di un minore non nullo di ordine massimo e si cancellano le altre. Un sistema omogeneo non è mai impossibile.
 \end{itemize}
 \end{vuoto}
 
@@ -151,7 +151,7 @@ Risolvere con la riduzione a scala: \ $x+y+2z=4$, \ $2x+3y+3z=9$, \ $x+2y+z=5$. 
 \risp{Sottraendo il doppio della prima alla seconda e la prima alla terza: $y-z=1$ e $y-z=1$; la terza riga diventa nulla. Restano due equazioni in tre incognite: $z$ libero, $y=1+z$, $x=4-y-2z=3-3z$. Infinite soluzioni (una retta). Cramer no: $\det A=0$.}
 
 %-------------------------------------------------------------------
-\section{Rango e teorema di Rouché--Capelli (L31)}
+\section{Rango e teorema di Rouché--Capelli (L31--L32)}
 
 \begin{esercizio}[\liv{1}]
 Calcolare il rango con il teorema degli orlati: $\begin{pmatrix}1&-1&2&0\\2&-2&4&1\\1&-1&2&1\end{pmatrix}$.
