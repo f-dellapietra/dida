@@ -2,7 +2,10 @@
 
 Corso di laurea in Scienze per la Natura e per l'Ambiente, a.a. 2026/27 — prof. Francesco Della Pietra.
 
+- [Eserciziario interattivo](https://f-dellapietra.github.io/dida/eserciziario/): tutti gli esercizi delle schede, con la soluzione passo passo, i filtri per livello, la ricerca, le simulazioni d'esame a tempo e i progressi salvati nel browser.
 - [Schede di esercizi (PDF)](esercizi.pdf): una scheda ogni tre lezioni, con le soluzioni in fondo a ciascuna; in coda le schede di recupero.
 - [Mappa del corso (PDF)](mappa-del-corso.pdf): il percorso delle 36 lezioni, i blocchi di argomenti e le dimostrazioni da sapere. Si aggiorna dopo ogni lezione.
 
 I file `.tex` sono i sorgenti LaTeX dei due PDF.
+
+L'eserciziario (cartella `eserciziario/`) si genera dalle schede con `python3 strumenti/genera_eserciziario.py`.
