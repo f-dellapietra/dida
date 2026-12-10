@@ -1454,8 +1454,8 @@ window.INDICE = {
 11,
 2
 ],
-"auto": 0,
-"mc": 0,
+"auto": 21,
+"mc": 12,
 "intro": [
 {
 "k": "box",

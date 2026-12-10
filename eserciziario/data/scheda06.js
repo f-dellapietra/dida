@@ -20,7 +20,21 @@ capitolo("6", [
 "<p>$|(4x-3)-1|=4|x-1|&lt;0{,}01$ se $|x-1|&lt;0{,}0025$: va bene $\\delta=0{,}0025$.</p>"
 ],
 "sec": 1,
-"id": "6-2"
+"id": "6-2",
+"q": [
+{
+"t": "mc",
+"p": "il $\\delta$ più grande che va bene:",
+"o": [
+"$\\delta=0{,}0025$",
+"$\\delta=0{,}01$",
+"$\\delta=0{,}04$",
+"$\\delta=0{,}25$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 3,
@@ -31,7 +45,32 @@ capitolo("6", [
 "<p>(b) Con $x_n=\\frac1{2n}$ si ha $\\cos(2n\\pi)=1$; con $y_n=\\frac1{2n+1}$ si ha $\\cos\\bigl((2n+1)\\pi\\bigr)=-1$.</p>"
 ],
 "sec": 1,
-"id": "6-3"
+"id": "6-3",
+"q": [
+{
+"t": "mc",
+"p": "(a) due successioni adatte:",
+"o": [
+"$x_n=n\\pi$ e $y_n=\\frac\\pi2+2n\\pi$",
+"$x_n=n$ e $y_n=2n$",
+"$x_n=n\\pi$ e $y_n=2n\\pi$",
+"$x_n=\\frac1n$ e $y_n=\\frac2n$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) due successioni adatte:",
+"o": [
+"$x_n=\\frac1{2n}$ e $y_n=\\frac1{2n+1}$",
+"$x_n=\\frac1n$ e $y_n=\\frac2n$",
+"$x_n=\\frac1{2n}$ e $y_n=\\frac1{4n}$",
+"$x_n=n$ e $y_n=n+1$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 4,
@@ -46,7 +85,40 @@ capitolo("6", [
 "<p>(f) $\\frac{3x}{\\sqrt{x^2+3x}+x}=\\frac3{\\sqrt{1+3/x}+1}\\to\\frac32$.</p>"
 ],
 "sec": 2,
-"id": "6-4"
+"id": "6-4",
+"q": [
+{
+"t": "num",
+"r": "2",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "-inf",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "6",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "3",
+"p": "(d)"
+},
+{
+"t": "num",
+"r": "1/4",
+"p": "(e)"
+},
+{
+"t": "num",
+"r": "3/2",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 5,
@@ -60,7 +132,65 @@ capitolo("6", [
 "<p>(e) $x^{1/\\log x}=e^{\\log x/\\log x}=e$ per ogni $x&gt;1$.</p>"
 ],
 "sec": 2,
-"id": "6-5"
+"id": "6-5",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$1$",
+"$0$",
+"$\\frac12$",
+"$2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$3$",
+"$0$",
+"$1$",
+"$\\frac12$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$0$",
+"$1$",
+"$\\frac12$",
+"$2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$0$",
+"$1$",
+"$\\frac12$",
+"$2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$e$",
+"$0$",
+"$1$",
+"$\\frac12$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 6,
@@ -77,7 +207,50 @@ capitolo("6", [
 "<p>(h) $\\Bigl[\\bigl(1+\\frac1{2x}\\bigr)^{2x}\\Bigr]^{1/2}\\to\\sqrt e$.</p>"
 ],
 "sec": 3,
-"id": "6-6"
+"id": "6-6",
+"q": [
+{
+"t": "num",
+"r": "4/3",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "5",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "4",
+"p": "(d)"
+},
+{
+"t": "num",
+"r": "2/3",
+"p": "(e)"
+},
+{
+"t": "num",
+"r": "1/2",
+"p": "(f)"
+},
+{
+"t": "num",
+"r": "e^(-3)",
+"p": "(g)"
+},
+{
+"t": "num",
+"r": "sqrt(e)",
+"p": "(h)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 7,
@@ -92,7 +265,76 @@ capitolo("6", [
 "<p>(f) $t=\\frac1x\\to0^+$: $\\frac{2^t-1}t\\to\\log2$.</p>"
 ],
 "sec": 3,
-"id": "6-7"
+"id": "6-7",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$1$",
+"$0$",
+"$+\\infty$",
+"$\\frac\\pi4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$-\\frac12$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$3$",
+"$0$",
+"$1$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$0$",
+"$+\\infty$",
+"$1$",
+"$-\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$4\\log2$",
+"$\\log2$",
+"$4$",
+"$2\\log2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f)",
+"o": [
+"$\\log2$",
+"$1$",
+"$0$",
+"$2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 8,
@@ -105,7 +347,30 @@ capitolo("6", [
 "<p>(d) Con $t=\\frac1x\\to0^+$ diventa (c): $e^{-1/2}$.</p>"
 ],
 "sec": 3,
-"id": "6-8"
+"id": "6-8",
+"q": [
+{
+"t": "num",
+"r": "3",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "1",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "e^(-1/2)",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "e^(-1/2)",
+"p": "(d)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 9,
@@ -118,7 +383,54 @@ capitolo("6", [
 "<p>(d) $\\frac\\pi2$ e $-\\frac\\pi2$: no.</p>"
 ],
 "sec": 4,
-"id": "6-9"
+"id": "6-9",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"destro $+\\infty$, sinistro $-\\infty$: non esiste",
+"$+\\infty$",
+"destro $-\\infty$, sinistro $+\\infty$: non esiste",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"destro $0$, sinistro $+\\infty$: non esiste",
+"destro $+\\infty$, sinistro $0$: non esiste",
+"$0$",
+"$1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"destro $1$, sinistro $-1$: non esiste",
+"$1$",
+"$0$",
+"destro $-1$, sinistro $1$: non esiste"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"destro $\\frac\\pi2$, sinistro $-\\frac\\pi2$: non esiste",
+"$\\frac\\pi2$",
+"$0$",
+"destro $+\\infty$, sinistro $-\\infty$: non esiste"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 10,
@@ -133,7 +445,45 @@ capitolo("6", [
 "<p>(f) Verticali $x=\\pm2$; obliquo $y=x$ ($\\frac{x^3}{x^2-4}-x=\\frac{4x}{x^2-4}\\to0$).</p>"
 ],
 "sec": 4,
-"id": "6-10"
+"id": "6-10",
+"q": [
+{
+"t": "expr",
+"r": "x+2",
+"p": "(a) l'asintoto obliquo: $y=$"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b) l'asintoto orizzontale: $y=$"
+},
+{
+"t": "expr",
+"r": "x",
+"p": "(c) l'asintoto per $x\\to+\\infty$: $y=$"
+},
+{
+"t": "expr",
+"r": "-x",
+"p": "(c) l'asintoto per $x\\to-\\infty$: $y=$"
+},
+{
+"t": "expr",
+"r": "x+1",
+"p": "(d) l'asintoto obliquo: $y=$"
+},
+{
+"t": "fin",
+"r": "{-2, 2}",
+"p": "(e) gli asintoti verticali sono $x=a$ con $a$ in"
+},
+{
+"t": "expr",
+"r": "x",
+"p": "(f) l'asintoto obliquo: $y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 11,
@@ -146,7 +496,30 @@ capitolo("6", [
 "<p>(d) $k=e$.</p>"
 ],
 "sec": 5,
-"id": "6-11"
+"id": "6-11",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) $a=$"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b) $b=$"
+},
+{
+"t": "num",
+"r": "1",
+"p": "(c) $c=$"
+},
+{
+"t": "num",
+"r": "e",
+"p": "(d) $k=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -163,7 +536,90 @@ capitolo("6", [
 "<p>(h) La funzione vale $0$ negli interi e $-1$ altrove: ogni intero è una discontinuità eliminabile (il limite è $-1$, il valore è $0$).</p>"
 ],
 "sec": 5,
-"id": "6-12"
+"id": "6-12",
+"q": [
+{
+"t": "mc",
+"p": "(a) in $2$:",
+"o": [
+"eliminabile",
+"di salto",
+"di seconda specie"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) in $0$:",
+"o": [
+"di salto",
+"eliminabile",
+"di seconda specie"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) in $0$:",
+"o": [
+"di seconda specie",
+"eliminabile",
+"di salto"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) in $0$:",
+"o": [
+"eliminabile",
+"di salto",
+"di seconda specie"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e) in $\\pm1$:",
+"o": [
+"di seconda specie",
+"eliminabile",
+"di salto"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f) in $0$:",
+"o": [
+"eliminabile",
+"di salto",
+"di seconda specie"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(g) in $0$:",
+"o": [
+"di seconda specie",
+"eliminabile",
+"di salto"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(h) negli interi:",
+"o": [
+"eliminabile",
+"di salto",
+"di seconda specie"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -175,7 +631,43 @@ capitolo("6", [
 "<p>(c) $h(x)=2^x-3x$: $h(0)=1$, $h(1)=-1$.</p>"
 ],
 "sec": 6,
-"id": "6-13"
+"id": "6-13",
+"q": [
+{
+"t": "mc",
+"p": "(a) i segni agli estremi:",
+"o": [
+"$f(1)=-2&lt;0$ e $f(2)=7&gt;0$",
+"$f(1)=2&gt;0$ e $f(2)=7&gt;0$",
+"$f(1)=-2&lt;0$ e $f(2)=-1&lt;0$",
+"$f(1)=0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) con $g(x)=\\log x+x-2$:",
+"o": [
+"$g(1)=-1&lt;0$ e $g(2)=\\log2&gt;0$",
+"$g(1)=1&gt;0$ e $g(2)=-\\log2&lt;0$",
+"$g(1)=0$",
+"$g(1)=-1$ e $g(2)=-\\log2$, quindi non si può dire"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) con $h(x)=2^x-3x$:",
+"o": [
+"$h(0)=1&gt;0$ e $h(1)=-1&lt;0$",
+"$h(0)=-1&lt;0$ e $h(1)=1&gt;0$",
+"$h(0)=0$",
+"$h(0)=1$ e $h(1)=2$, quindi non si può dire"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 14,
@@ -185,7 +677,25 @@ capitolo("6", [
 "<p>Punti medi e segni di $f$: $1{,}5$ ($+$), $1{,}25$ ($-$), $1{,}375$ ($+$), $1{,}3125$ ($-$): lo zero sta in $[1{,}3125;\\,1{,}375]$, di lunghezza $\\frac1{16}$; il punto medio $1{,}34375$ dista al più $\\frac1{32}\\approx0{,}031$ dallo zero (che è $1{,}3283\\dots$). Dopo $n$ passi il punto medio dista al più $\\frac1{2^{n+1}}$: serve $2^{n+1}&gt;1000$, cioè $n\\ge9$.</p>"
 ],
 "sec": 6,
-"id": "6-14"
+"id": "6-14",
+"q": [
+{
+"t": "num",
+"r": "1.34375",
+"p": "il punto medio dell'ultimo intervallo:"
+},
+{
+"t": "num",
+"r": "1/32",
+"p": "la distanza massima dallo zero:"
+},
+{
+"t": "num",
+"r": "9",
+"p": "i passi necessari per un errore minore di $10^{-3}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 15,
@@ -196,7 +706,65 @@ capitolo("6", [
 "<p>(b) $x^2-2x$ su $[0,3]$: minimo $-1$ in $1$, massimo $3$ in $3$ (Weierstrass si applica). $\\frac1x$ su $[1,2]$: massimo $1$, minimo $\\frac12$ (si applica). $\\frac1x$ su $]0,1]$: minimo $1$, nessun massimo (intervallo non chiuso). $e^{-x^2}$ su $\\R$: massimo $1$ in $0$, nessun minimo ($\\inf=0$; $\\R$ non è limitato). $\\arctan x$ su $\\R$: né massimo né minimo ($\\sup=\\frac\\pi2$, $\\inf=-\\frac\\pi2$).</p>"
 ],
 "sec": 6,
-"id": "6-15"
+"id": "6-15",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"perché $f(1)=-1$, $f(2)=27$ e $f$ è continua: teorema dei valori intermedi",
+"perché $f$ è crescente",
+"per il teorema di Weierstrass",
+"perché $f(2)&gt;10$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $x^2-2x$ su $[0,3]$:",
+"o": [
+"sì, e Weierstrass si applica",
+"solo il massimo",
+"solo il minimo",
+"né massimo né minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\frac1x$ su $]0,1]$:",
+"o": [
+"solo il minimo: l'intervallo non è chiuso",
+"sì, e Weierstrass si applica",
+"solo il massimo",
+"né massimo né minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $e^{-x^2}$ su $\\mathbb R$:",
+"o": [
+"solo il massimo, $1$ in $0$",
+"sì, e Weierstrass si applica",
+"solo il minimo",
+"né massimo né minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\arctan x$ su $\\mathbb R$:",
+"o": [
+"né massimo né minimo",
+"sì: $\\pm\\frac\\pi2$",
+"solo il massimo",
+"sì, e Weierstrass si applica"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 16,
@@ -208,7 +776,25 @@ capitolo("6", [
 "<p>(c) razionalizzando, $\\frac{\\sqrt{9+h}-3}h=\\frac1{\\sqrt{9+h}+3}\\to\\frac16$.</p>"
 ],
 "sec": 7,
-"id": "6-16"
+"id": "6-16",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) $f'(1)=$"
+},
+{
+"t": "num",
+"r": "-1/4",
+"p": "(b) $f'(0)=$"
+},
+{
+"t": "num",
+"r": "1/6",
+"p": "(c) $f'(9)=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 17,
@@ -221,7 +807,54 @@ capitolo("6", [
 "<p>(d) $f(1)=1$, ma il limite destro è $2$: non è continua, quindi non è derivabile.</p>"
 ],
 "sec": 7,
-"id": "6-17"
+"id": "6-17",
+"q": [
+{
+"t": "mc",
+"p": "(a) in $1$:",
+"o": [
+"no: punto angoloso (derivate $2$ e $-2$)",
+"sì, con derivata $0$",
+"no: non è continua",
+"sì, con derivata $2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"sì, $f'(0)=0$",
+"no: derivate destra e sinistra diverse",
+"no: non è continua",
+"sì, $f'(0)=1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"sì, $f'(0)=1$",
+"no: derivate destra e sinistra diverse",
+"no: non è continua",
+"sì, $f'(0)=0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"no: non è continua in $1$",
+"sì, $f'(1)=2$",
+"no: punto angoloso, ma è continua",
+"sì, $f'(1)=1$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 18,
@@ -242,7 +875,78 @@ capitolo("6", [
 "<p>(l) $\\frac{\\sin x-x\\cos x}{\\sin^2x}$.</p>"
 ],
 "sec": 7,
-"id": "6-18"
+"id": "6-18",
+"q": [
+{
+"t": "expr",
+"r": "20x^3-6x+2",
+"p": "(a)"
+},
+{
+"t": "expr",
+"r": "(x^3+3x^2)e^x",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "2x log(x)+x",
+"p": "(c)"
+},
+{
+"t": "expr",
+"r": "(1-2x-x^2)/(x^2+1)^2",
+"p": "(d)"
+},
+{
+"t": "expr",
+"r": "cos(x)^2-sin(x)^2",
+"p": "(e)"
+},
+{
+"t": "expr",
+"r": "e^x/(1+e^x)^2",
+"p": "(f)"
+},
+{
+"t": "expr",
+"r": "(log(x)+2)/(2sqrt(x))",
+"p": "(g)"
+},
+{
+"t": "expr",
+"r": "2/3 x^(-1/3)",
+"p": "(h)",
+"punti": [
+0.3,
+0.8,
+1.4,
+2.2,
+3.7,
+5.1
+]
+},
+{
+"t": "expr",
+"r": "3^x(1+x log(3))",
+"p": "(i)"
+},
+{
+"t": "expr",
+"r": "tan(x)^2",
+"p": "(j)"
+},
+{
+"t": "expr",
+"r": "(1-2log(x))/x^3",
+"p": "(k)"
+},
+{
+"t": "expr",
+"r": "(sin(x)-x cos(x))/sin(x)^2",
+"p": "(l)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 19,
@@ -253,7 +957,54 @@ capitolo("6", [
 "<p>(b) $3x^2-3=0$: $x=\\pm1$;  $(1+x)e^x=0$: $x=-1$;  $\\frac{1-\\log x}{x^2}=0$: $x=e$;  $(x^2+2x)e^x=0$: $x=0$ e $x=-2$.</p>"
 ],
 "sec": 7,
-"id": "6-19"
+"id": "6-19",
+"q": [
+{
+"t": "mc",
+"p": "(a) a $y=x^3-2x$ in $1$:",
+"o": [
+"$y=x-2$",
+"$y=x$",
+"$y=-x$",
+"$y=3x-4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(a) a $y=\\sin x$ in $\\pi$:",
+"o": [
+"$y=-(x-\\pi)$",
+"$y=x-\\pi$",
+"$y=0$",
+"$y=-x$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) i punti a tangente orizzontale di $x^2e^x$:",
+"o": [
+"$x=0$ e $x=-2$",
+"$x=0$",
+"$x=0$ e $x=2$",
+"$x=-2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) i punti a tangente orizzontale di $\\frac{\\log x}x$:",
+"o": [
+"$x=e$",
+"$x=1$",
+"$x=\\frac1e$",
+"$x=e^2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 20,
@@ -263,7 +1014,26 @@ capitolo("6", [
 "<p>$v(t)=3t^2-12t+9=3(t-1)(t-3)$ m/s: è fermo in $t=1$ e $t=3$; torna indietro ($v&lt;0$) per $1&lt;t&lt;3$.</p>"
 ],
 "sec": 7,
-"id": "6-20"
+"id": "6-20",
+"q": [
+{
+"t": "expr",
+"r": "3t^2-12t+9",
+"p": "$v(t)=$",
+"var": "t"
+},
+{
+"t": "fin",
+"r": "{1, 3}",
+"p": "gli istanti in cui è fermo:"
+},
+{
+"t": "set",
+"r": "]1, 3[",
+"p": "dove torna indietro:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 21,
@@ -273,7 +1043,21 @@ capitolo("6", [
 "<p>La tangente è $y=a^2+2a(x-a)=2ax-a^2$: per $x=0$ vale $-a^2$. Per disegnarla basta congiungere $(a,a^2)$ con il punto dell'asse $y$ simmetrico di $(0,a^2)$ rispetto all'origine.</p>"
 ],
 "sec": 7,
-"id": "6-21"
+"id": "6-21",
+"q": [
+{
+"t": "mc",
+"p": "la tangente in $(a,a^2)$:",
+"o": [
+"$y=2ax-a^2$, che per $x=0$ vale $-a^2$",
+"$y=2ax+a^2$, che per $x=0$ vale $a^2$",
+"$y=ax-a^2$, che per $x=0$ vale $-a^2$",
+"$y=2a(x-a)$, che per $x=0$ vale $-2a^2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 22,
@@ -288,6 +1072,75 @@ capitolo("6", [
 "<p>(f) Falso: $(x\\cdot x)'=2x$, mentre $1\\cdot1=1$.</p>"
 ],
 "sec": 8,
-"id": "6-22"
+"id": "6-22",
+"q": [
+{
+"t": "mc",
+"p": "(a) Se $f$ è continua in $x_0$, allora è derivabile in $x_0$.",
+"o": [
+"Falso: $|x|$ in $0$",
+"Vero: è il teorema di L18",
+"Vero, se $x_0$ è interno",
+"Falso: $x^2$ in $0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Se $f$ è derivabile in $x_0$, allora è continua in $x_0$.",
+"o": [
+"Vero: è un teorema",
+"Falso: $|x|$ in $0$",
+"Falso: $\\frac1x$ in $0$",
+"Vero solo per i polinomi"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) Se $f(a)f(b)&lt;0$, allora $f$ ha uno zero in $]a,b[$.",
+"o": [
+"Falso senza la continuità: $\\frac1x$ su $[-1,1]$",
+"Vero: è il teorema degli zeri",
+"Vero, se $f$ è limitata",
+"Falso: $x^2-1$ su $[-2,2]$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) $\\frac{\\sin x}x\\to1$ per $x\\to+\\infty$.",
+"o": [
+"Falso: il limite è $0$",
+"Vero: è un limite notevole",
+"Falso: il limite non esiste",
+"Falso: il limite è $+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e) Una funzione continua in $]0,1[$ ha massimo.",
+"o": [
+"Falso: $f(x)=x$",
+"Vero, per il teorema di Weierstrass",
+"Vero, se è limitata",
+"Falso: deve essere derivabile"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f) La derivata di un prodotto è il prodotto delle derivate.",
+"o": [
+"Falso: $(x\\cdot x)'=2x$, mentre $1\\cdot1=1$",
+"Vero",
+"Vero, per i polinomi",
+"Falso: è la somma delle derivate"
+],
+"k": 0
+}
+],
+"mode": "mc"
 }
 ]);
