@@ -13,7 +13,40 @@ capitolo("7", [
 "<p>(f) $\\frac x{\\sqrt{x^2+9}}$.</p>"
 ],
 "sec": 1,
-"id": "7-1"
+"id": "7-1",
+"q": [
+{
+"t": "expr",
+"r": "3x^2 sin(x) + x^3 cos(x)",
+"p": "(a)"
+},
+{
+"t": "expr",
+"r": "(x^2-2x-1)/(x-1)^2",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "-2x e^(-x^2)",
+"p": "(c)"
+},
+{
+"t": "expr",
+"r": "-tan(x)",
+"p": "(d)"
+},
+{
+"t": "expr",
+"r": "21(3x-2)^6",
+"p": "(e)"
+},
+{
+"t": "expr",
+"r": "x/sqrt(x^2+9)",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 2,
@@ -26,7 +59,54 @@ capitolo("7", [
 "<p>(d) Tre funzioni annidate: $3\\sin^2(x^2)\\cdot\\cos(x^2)\\cdot2x=6x\\sin^2(x^2)\\cos(x^2)$.</p>"
 ],
 "sec": 1,
-"id": "7-2"
+"id": "7-2",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$e^x(\\sin2x+2\\cos2x)$",
+"$e^x(\\sin2x+\\cos2x)$",
+"$2e^x\\cos2x$",
+"$e^x(\\sin2x-2\\cos2x)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac1{x+1}-\\frac{2x}{x^2+1}$",
+"$\\frac{x^2+1}{x+1}$",
+"$\\frac1{x+1}+\\frac{2x}{x^2+1}$",
+"$\\frac1{x+1}-\\frac1{x^2+1}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$x^x(\\log x+1)$",
+"$x\\cdot x^{x-1}=x^x$",
+"$x^x\\log x$",
+"$x^{x-1}(\\log x+1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$6x\\sin^2(x^2)\\cos(x^2)$",
+"$3\\sin^2(x^2)\\cos(x^2)$",
+"$3\\sin^2(2x)$",
+"$6x\\cos^3(x^2)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 3,
@@ -37,7 +117,28 @@ capitolo("7", [
 "<p>(b) $\\frac{e^x}{1+e^{2x}}$;  $\\frac1{\\sqrt{1-x}}\\cdot\\frac1{2\\sqrt x}=\\frac1{2\\sqrt{x(1-x)}}$.</p>"
 ],
 "sec": 1,
-"id": "7-3"
+"id": "7-3",
+"q": [
+{
+"t": "expr",
+"r": "e^x/(1+e^(2x))",
+"p": "(b) la derivata di $\\arctan(e^x)$:"
+},
+{
+"t": "expr",
+"r": "1/(2 sqrt(x(1-x)))",
+"p": "(b) la derivata di $\\arcsin\\sqrt x$:",
+"punti": [
+0.1,
+0.25,
+0.4,
+0.6,
+0.75,
+0.9
+]
+}
+],
+"mode": "scritta"
 },
 {
 "n": 4,
@@ -49,7 +150,43 @@ capitolo("7", [
 "<p>(c) $f\\bigl(\\frac\\pi4\\bigr)=1$, $f'\\bigl(\\frac\\pi4\\bigr)=\\frac1{\\cos^2(\\pi/4)}=2$: $y=1+2\\bigl(x-\\frac\\pi4\\bigr)$.</p>"
 ],
 "sec": 1,
-"id": "7-4"
+"id": "7-4",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$y=\\frac xe$",
+"$y=x-e+1$",
+"$y=\\frac xe+1$",
+"$y=e\\,x-e^2+1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$y=x+2$",
+"$y=x$",
+"$y=-5x-4$",
+"$y=x-2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$y=1+2\\bigl(x-\\frac\\pi4\\bigr)$",
+"$y=1+\\bigl(x-\\frac\\pi4\\bigr)$",
+"$y=2x$",
+"$y=1+\\sqrt2\\bigl(x-\\frac\\pi4\\bigr)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 5,
@@ -59,7 +196,25 @@ capitolo("7", [
 "<p>$\\sqrt{4+h}\\approx2+\\frac h4$: $\\sqrt{4{,}1}\\approx2{,}025$ (calcolatrice $2{,}02485$). $\\log(1+h)\\approx h$: $\\log1{,}02\\approx0{,}02$ (calcolatrice $0{,}01980$). $e^h\\approx1+h$: $e^{0{,}03}\\approx1{,}03$ (calcolatrice $1{,}03045$). L'errore è dell'ordine di $h^2$.</p>"
 ],
 "sec": 1,
-"id": "7-5"
+"id": "7-5",
+"q": [
+{
+"t": "num",
+"r": "2.025",
+"p": "$\\sqrt{4{,}1}\\approx$"
+},
+{
+"t": "num",
+"r": "0.02",
+"p": "$\\log(1{,}02)\\approx$"
+},
+{
+"t": "num",
+"r": "1.03",
+"p": "$e^{0{,}03}\\approx$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 6,
@@ -69,7 +224,32 @@ capitolo("7", [
 "<p>$\\Delta V\\approx V'(r)\\,\\Delta r=4\\pi r^2\\cdot0{,}1=10\\pi\\approx31{,}4$ cm$^3$, su un volume di circa $523{,}6$ cm$^3$: errore relativo $\\approx6\\%$, cioè tre volte l'errore relativo sul raggio ($2\\%$), perché $V$ è proporzionale a $r^3$.</p>"
 ],
 "sec": 1,
-"id": "7-6"
+"id": "7-6",
+"q": [
+{
+"t": "mc",
+"p": "l'errore assoluto sul volume (in cm$^3$):",
+"o": [
+"$10\\pi\\approx31{,}4$",
+"$\\frac{4\\pi}3\\cdot0{,}1^3$",
+"$100\\pi\\approx314$",
+"$\\frac{10\\pi}3\\approx10{,}5$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "l'errore relativo:",
+"o": [
+"$6\\%$, il triplo di quello sul raggio",
+"$2\\%$, come quello sul raggio",
+"$8\\%$",
+"$0{,}6\\%$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 7,
@@ -81,7 +261,25 @@ capitolo("7", [
 "<p>(c) $\\frac{5x+o(x)}{3x+o(x)}\\to\\frac53$.</p>"
 ],
 "sec": 1,
-"id": "7-7"
+"id": "7-7",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "1",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "5/3",
+"p": "(c)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 8,
@@ -93,7 +291,25 @@ capitolo("7", [
 "<p>(c) Candidati: estremi $\\pm2$ (valore $3$), punti di non derivabilità $\\pm1$ (valore $0$), punto critico $0$ (valore $1$): massimo $3$, minimo $0$.</p>"
 ],
 "sec": 2,
-"id": "7-8"
+"id": "7-8",
+"q": [
+{
+"t": "tup",
+"r": "(1, -3)",
+"p": "(a) (massimo, minimo) $=$"
+},
+{
+"t": "tup",
+"r": "(5, 4)",
+"p": "(b) (massimo, minimo) $=$"
+},
+{
+"t": "tup",
+"r": "(3, 0)",
+"p": "(c) (massimo, minimo) $=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 9,
@@ -103,7 +319,32 @@ capitolo("7", [
 "<p>Nel primo caso no: Fermat vale per i punti <em>interni</em>, e $4$ è un estremo dell'intervallo. Nel secondo caso sì: in un punto interno di massimo in cui $f$ è derivabile deve essere $f'=0$; quindi una tale funzione non esiste.</p>"
 ],
 "sec": 2,
-"id": "7-9"
+"id": "7-9",
+"q": [
+{
+"t": "mc",
+"p": "Massimo in $x=4$ con derivata sinistra $3$: contraddice Fermat?",
+"o": [
+"no: Fermat vale nei punti interni, e $4$ è un estremo",
+"sì: nel punto di massimo la derivata deve essere $0$",
+"no: perché la derivata sinistra è positiva",
+"sì: la funzione non può essere derivabile in $4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "E con il massimo in $x=2$ e $f'(2)=3$?",
+"o": [
+"sì: in un punto interno di massimo deve essere $f'=0$; una tale funzione non esiste",
+"no: Fermat vale solo agli estremi",
+"no: basta che $f'(2)&gt;0$",
+"dipende da $f''(2)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 10,
@@ -113,7 +354,20 @@ capitolo("7", [
 "<p>Con il lato sul diametro lungo $2x$ e l'altezza $\\sqrt{R^2-x^2}$: $A=2x\\sqrt{R^2-x^2}$ per $0\\le x\\le R$. Conviene il quadrato $A^2=4x^2(R^2-x^2)$, con derivata $8xR^2-16x^3$, nulla in $x=\\frac R{\\sqrt2}$; agli estremi l'area è $0$. Il rettangolo ha lati $\\sqrt2\\,R$ e $\\frac R{\\sqrt2}$, e area $R^2$.</p>"
 ],
 "sec": 2,
-"id": "7-10"
+"id": "7-10",
+"q": [
+{
+"t": "mc",
+"o": [
+"lati $\\sqrt2\\,R$ e $\\frac R{\\sqrt2}$, area $R^2$",
+"il quadrato di lato $R$, area $R^2$",
+"lati $R$ e $\\frac R2$, area $\\frac{R^2}2$",
+"lati $\\sqrt3\\,R$ e $\\frac R2$, area $\\frac{\\sqrt3}2R^2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 11,
@@ -123,7 +377,31 @@ capitolo("7", [
 "<p>Con $x$ i lati perpendicolari al muro: rete $L(x)=2x+\\frac{200}x$ per $x&gt;0$, che tende a $+\\infty$ agli estremi; $L'=2-\\frac{200}{x^2}=0$ per $x=10$: recinto $10\\times20$ m, $40$ m di rete. Semicerchio: $\\frac12\\pi r^2=200$, $r\\approx11{,}28$ m, rete $\\pi r\\approx35{,}4$ m. È il problema di Didone (§20.6).</p>"
 ],
 "sec": 2,
-"id": "7-11"
+"id": "7-11",
+"q": [
+{
+"t": "num",
+"r": "10",
+"p": "il lato perpendicolare al muro (m):"
+},
+{
+"t": "num",
+"r": "20",
+"p": "il lato parallelo al muro (m):"
+},
+{
+"t": "num",
+"r": "40",
+"p": "la rete (m):"
+},
+{
+"t": "num",
+"r": "20sqrt(pi)",
+"p": "la rete per il semicerchio (m, con un decimale):",
+"tol": 0.1
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -133,7 +411,21 @@ capitolo("7", [
 "<p>Per la regola dei $120^\\circ$ il raccordo è il centro del triangolo, che vede ogni lato sotto un angolo di $120^\\circ$. Dista $\\frac6{\\sqrt3}=2\\sqrt3$ km da ciascun vertice: la rete è lunga $6\\sqrt3\\approx10{,}39$ km, contro i $12$ km di due lati.</p>"
 ],
 "sec": 2,
-"id": "7-12"
+"id": "7-12",
+"q": [
+{
+"t": "mc",
+"p": "la lunghezza della rete più corta (km):",
+"o": [
+"$6\\sqrt3\\approx10{,}39$",
+"$12$",
+"$9$",
+"$3\\sqrt3+3\\approx8{,}20$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -145,7 +437,27 @@ capitolo("7", [
 "<p>(c) $\\frac{60^2}{4\\pi}\\approx286{,}5$ m$^2$. Il cerchio vince, come dice la disuguaglianza isoperimetrica.</p>"
 ],
 "sec": 2,
-"id": "7-13"
+"id": "7-13",
+"q": [
+{
+"t": "num",
+"r": "225",
+"p": "(a) il quadrato (m$^2$):"
+},
+{
+"t": "num",
+"r": "150sqrt(3)",
+"p": "(b) l'esagono (m$^2$, con un decimale):",
+"tol": 0.1
+},
+{
+"t": "num",
+"r": "900/pi",
+"p": "(c) il cerchio (m$^2$, con un decimale):",
+"tol": 0.1
+}
+],
+"mode": "scritta"
 },
 {
 "n": 14,
@@ -158,7 +470,30 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Calcolo combinatorio",
-"id": "7-14"
+"id": "7-14",
+"q": [
+{
+"t": "num",
+"r": "120",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "194481",
+"p": "(b) con ripetizione:"
+},
+{
+"t": "num",
+"r": "143640",
+"p": "(b) senza lettere ripetute:"
+},
+{
+"t": "num",
+"r": "120",
+"p": "(c)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 15,
@@ -171,7 +506,54 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Calcolo combinatorio",
-"id": "7-15"
+"id": "7-15",
+"q": [
+{
+"t": "mc",
+"p": "(a) i modi di rispondere a tutte:",
+"o": [
+"$1024$",
+"$20$",
+"$100$",
+"$10!$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(a) i modi con esattamente $7$ risposte giuste:",
+"o": [
+"$120$",
+"$7$",
+"$2^7=128$",
+"$\\frac{10!}{7!}=720$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) il coefficiente di $x^3$:",
+"o": [
+"$40$",
+"$10$",
+"$80$",
+"$20$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) le commissioni con almeno un geologo:",
+"o": [
+"$100$",
+"$120$",
+"$4\\cdot\\binom92=144$",
+"$60$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 16,
@@ -184,7 +566,26 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Percentuali e progressioni",
-"id": "7-16"
+"id": "7-16",
+"q": [
+{
+"t": "num",
+"r": "2376",
+"p": "(a) individui dopo tre anni:"
+},
+{
+"t": "num",
+"r": "18.8",
+"p": "(b) la variazione complessiva, in percentuale:"
+},
+{
+"t": "num",
+"r": "5.9",
+"p": "(c) il tasso annuo, in percentuale (con un decimale):",
+"tol": 0.06
+}
+],
+"mode": "scritta"
 },
 {
 "n": 17,
@@ -196,7 +597,32 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Percentuali e progressioni",
-"id": "7-17"
+"id": "7-17",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"minore del $4\\%$",
+"uguale",
+"maggiore del $4\\%$",
+"minore del $2\\%$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"del $25\\%$",
+"del $20\\%$",
+"del $24\\%$",
+"del $40\\%$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 18,
@@ -208,7 +634,26 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Percentuali e progressioni",
-"id": "7-18"
+"id": "7-18",
+"q": [
+{
+"t": "num",
+"r": "2047",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "230.56",
+"p": "(b) $Q_5$ (mg, con un decimale):",
+"tol": 0.1
+},
+{
+"t": "num",
+"r": "250",
+"p": "(b) il limite di $Q_n$ (mg):"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 19,
@@ -221,7 +666,43 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Disequazioni",
-"id": "7-19"
+"id": "7-19",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$x&lt;1$ oppure $2\\le x\\le3$",
+"$1&lt;x\\le2$ oppure $x\\ge3$",
+"$2\\le x\\le3$",
+"$x\\le1$ oppure $2\\le x\\le3$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$1&lt;x&lt;3$",
+"$x&lt;3$",
+"$x&gt;1$",
+"$\\frac32&lt;x&lt;3$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$-3\\le x&lt;6$",
+"$1&lt;x&lt;6$",
+"$3\\le x&lt;6$",
+"$x\\ge-3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 20,
@@ -234,7 +715,25 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Disequazioni",
-"id": "7-20"
+"id": "7-20",
+"q": [
+{
+"t": "set",
+"r": "]2, +inf[",
+"p": "(a)"
+},
+{
+"t": "set",
+"r": "]1, 3]",
+"p": "(b)"
+},
+{
+"t": "set",
+"r": "]0, 1/e] U [e^2, +inf[",
+"p": "(c)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 21,
@@ -247,7 +746,43 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Disequazioni",
-"id": "7-21"
+"id": "7-21",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$\\frac\\pi6\\le x\\le\\frac{5\\pi}6$",
+"$\\frac\\pi6\\le x\\le\\frac\\pi2$",
+"$\\frac\\pi3\\le x\\le\\frac{2\\pi}3$",
+"$0\\le x\\le\\frac\\pi6$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$0&lt;x&lt;\\frac{2\\pi}3$ oppure $\\frac{4\\pi}3&lt;x&lt;2\\pi$",
+"$\\frac{2\\pi}3&lt;x&lt;\\frac{4\\pi}3$",
+"$0\\le x&lt;\\frac{2\\pi}3$ oppure $\\frac{4\\pi}3&lt;x\\le2\\pi$",
+"$0&lt;x&lt;\\frac\\pi3$ oppure $\\frac{5\\pi}3&lt;x&lt;2\\pi$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$\\frac\\pi4&lt;x&lt;\\frac\\pi2$",
+"$-\\frac\\pi2&lt;x&lt;\\frac\\pi4$",
+"$x&gt;\\frac\\pi4$",
+"$\\frac\\pi4&lt;x&lt;\\frac{3\\pi}4$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 22,
@@ -261,7 +796,30 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Campi di esistenza",
-"id": "7-22"
+"id": "7-22",
+"q": [
+{
+"t": "set",
+"r": "]-inf, -2[ U [1, +inf[",
+"p": "(a)"
+},
+{
+"t": "set",
+"r": "]-2, 2[",
+"p": "(b)"
+},
+{
+"t": "set",
+"r": "]-inf, 0[ U ]0, +inf[",
+"p": "(c)"
+},
+{
+"t": "set",
+"r": "[0, 1]",
+"p": "(d)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 23,
@@ -276,7 +834,65 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Campi di esistenza",
-"id": "7-23"
+"id": "7-23",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$x\\ge3$",
+"$x&gt;2$",
+"$x\\ge2$",
+"$x&gt;3$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$0&lt;x&lt;\\pi$",
+"$0\\le x\\le\\pi$",
+"$\\pi&lt;x&lt;2\\pi$",
+"$0&lt;x&lt;\\frac\\pi2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$-1\\le x\\le3$",
+"$-1&lt;x&lt;3$",
+"$x\\le3$",
+"$-3\\le x\\le1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$x&lt;0$ oppure $3&lt;x&lt;5$",
+"$0&lt;x&lt;3$",
+"$x\\le0$ oppure $3\\le x&lt;5$",
+"$3&lt;x&lt;5$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$\\frac1e\\le x\\le e$",
+"$-1\\le x\\le1$",
+"$0&lt;x\\le e$",
+"$1\\le x\\le e$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 24,
@@ -291,7 +907,35 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Limiti di successioni",
-"id": "7-24"
+"id": "7-24",
+"q": [
+{
+"t": "num",
+"r": "-3/2",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "1/2",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "0",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(d)"
+},
+{
+"t": "num",
+"r": "e^3",
+"p": "(e)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 25,
@@ -306,7 +950,65 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Limiti di successioni",
-"id": "7-25"
+"id": "7-25",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$e^{-2}$",
+"$1$",
+"$e^2$",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$1$",
+"$0$",
+"$e$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$0$",
+"$+\\infty$",
+"$1$",
+"$2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$0$",
+"$+\\infty$",
+"$1$",
+"$2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 26,
@@ -322,7 +1024,40 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Limiti di funzioni",
-"id": "7-26"
+"id": "7-26",
+"q": [
+{
+"t": "num",
+"r": "4",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "3/2",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(d)"
+},
+{
+"t": "num",
+"r": "3",
+"p": "(e)"
+},
+{
+"t": "num",
+"r": "0",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 27,
@@ -338,7 +1073,76 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Limiti di funzioni",
-"id": "7-27"
+"id": "7-27",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$2$",
+"$\\frac12$",
+"$1$",
+"$4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$e^{-2}$",
+"$e^2$",
+"$1$",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$0$",
+"$-\\infty$",
+"$1$",
+"$-1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$1$",
+"$0$",
+"$+\\infty$",
+"$e$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f)",
+"o": [
+"$\\frac12$",
+"$1$",
+"$0$",
+"$2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 28,
@@ -351,7 +1155,36 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Limiti di funzioni",
-"id": "7-28"
+"id": "7-28",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) l'asintoto verticale: $x=$"
+},
+{
+"t": "expr",
+"r": "x+1",
+"p": "(a) l'asintoto obliquo: $y=$"
+},
+{
+"t": "mc",
+"p": "(b) il punto $0$ è una discontinuità",
+"o": [
+"di seconda specie",
+"eliminabile",
+"di prima specie (salto)",
+"non è una discontinuità"
+],
+"k": 0
+},
+{
+"t": "tup",
+"r": "(2, 1)",
+"p": "(c) per la derivabilità: $(a,b)=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 29,
@@ -369,7 +1202,65 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Calcolo di derivate",
-"id": "7-29"
+"id": "7-29",
+"q": [
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$\\frac2{(x+1)^2}$",
+"$\\frac{-2}{(x+1)^2}$",
+"$\\frac{2x}{(x+1)^2}$",
+"$1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$\\frac{2x}{x^2+1}$",
+"$\\frac1{x^2+1}$",
+"$\\frac{2x}{x^2}$",
+"$2x\\log(x^2+1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f)",
+"o": [
+"$-\\frac x{\\sqrt{4-x^2}}$",
+"$\\frac1{2\\sqrt{4-x^2}}$",
+"$-\\frac{2x}{\\sqrt{4-x^2}}$",
+"$\\frac x{\\sqrt{4-x^2}}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(g)",
+"o": [
+"$2\\sin x\\cos x$",
+"$2\\cos x$",
+"$\\cos^2x$",
+"$2\\sin x$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(h)",
+"o": [
+"$(1-x)e^{-x}$",
+"$-e^{-x}$",
+"$(1+x)e^{-x}$",
+"$-xe^{-x}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 30,
@@ -385,7 +1276,49 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Calcolo di derivate",
-"id": "7-30"
+"id": "7-30",
+"q": [
+{
+"t": "expr",
+"r": "e^(x^2)(2x cos(x) - sin(x))",
+"p": "(a)"
+},
+{
+"t": "expr",
+"r": "cos(x)/sin(x)",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "20x(x^2+1)^9",
+"p": "(c)"
+},
+{
+"t": "expr",
+"r": "2x/cos(x^2)^2",
+"p": "(d)"
+},
+{
+"t": "expr",
+"r": "(log(x)+2)/(2sqrt(x))",
+"p": "(e)"
+},
+{
+"t": "expr",
+"r": "2/(1-x^2)",
+"p": "(f)",
+"punti": [
+-0.8,
+-0.5,
+-0.2,
+0.1,
+0.3,
+0.6,
+0.9
+]
+}
+],
+"mode": "scritta"
 },
 {
 "n": 31,
@@ -398,6 +1331,42 @@ capitolo("7", [
 ],
 "sec": 3,
 "sub": "Calcolo di derivate",
-"id": "7-31"
+"id": "7-31",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$y=x$",
+"$y=x+1$",
+"$y=0$",
+"$y=2x$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$y=e+3e(x-1)$",
+"$y=e+2e(x-1)$",
+"$y=3e\\,x$",
+"$y=e+e(x-1)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$y=\\frac{3-2x}e$",
+"$y=\\frac{1+2x}e$",
+"$y=\\frac{1-2x}e$",
+"$y=\\frac{2x-1}e$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 }
 ]);
