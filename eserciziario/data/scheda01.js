@@ -8,7 +8,30 @@ capitolo("1", [
 "<p>$A=\\{2,4,6,8,10,12\\}$, $B=\\{3,6,9,12\\}$, $C=\\{1,2,3,4,6,12\\}$. Si ha $A\\cap B\\cap C=\\{6,12\\}$, $(A\\cup B)\\setminus C=\\{8,9,10\\}$, $C^{c}=\\{5,7,8,9,10,11\\}$, $A\\cap(B\\cup C)=\\{2,4,6,12\\}$.</p>"
 ],
 "sec": 1,
-"id": "1-1"
+"id": "1-1",
+"q": [
+{
+"t": "fin",
+"r": "{6, 12}",
+"p": "$A\\cap B\\cap C$:"
+},
+{
+"t": "fin",
+"r": "{8, 9, 10}",
+"p": "$(A\\cup B)\\setminus C$:"
+},
+{
+"t": "fin",
+"r": "{5, 7, 8, 9, 10, 11}",
+"p": "$C^{c}$:"
+},
+{
+"t": "fin",
+"r": "{2, 4, 6, 12}",
+"p": "$A\\cap(B\\cup C)$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 2,
@@ -18,7 +41,43 @@ capitolo("1", [
 "<p>$\\{n^{2}\\colon n\\in\\N,\\ n\\le5\\}$;  $\\{3k\\colon k\\in\\Z\\}$;  $\\{2^{-n}\\colon n\\in\\N,\\ n\\le4\\}$.</p>"
 ],
 "sec": 1,
-"id": "1-2"
+"id": "1-2",
+"q": [
+{
+"t": "mc",
+"p": "$\\{1,4,9,16,25\\}$:",
+"o": [
+"$\\{n^{2}\\colon n\\in\\mathbb N,\\ n\\le5\\}$",
+"$\\{2n-1\\colon n\\in\\mathbb N,\\ n\\le5\\}$",
+"$\\{n^{2}\\colon n\\in\\mathbb N\\}$",
+"$\\{n^{2}\\colon n\\in\\mathbb N,\\ n&lt;5\\}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\{\\ldots,-6,-3,0,3,6,\\ldots\\}$:",
+"o": [
+"$\\{3k\\colon k\\in\\mathbb Z\\}$",
+"$\\{3k\\colon k\\in\\mathbb N\\}$",
+"$\\{k+3\\colon k\\in\\mathbb Z\\}$",
+"$\\{k^3\\colon k\\in\\mathbb Z\\}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\bigl\\{\\frac12,\\frac14,\\frac18,\\frac1{16}\\bigr\\}$:",
+"o": [
+"$\\{2^{-n}\\colon n\\in\\mathbb N,\\ n\\le4\\}$",
+"$\\{\\frac1{2n}\\colon n\\in\\mathbb N,\\ n\\le4\\}$",
+"$\\{2^{-n}\\colon n\\in\\mathbb N\\}$",
+"$\\{\\frac1{n^2}\\colon n\\in\\mathbb N,\\ n\\le4\\}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 3,
@@ -28,7 +87,25 @@ capitolo("1", [
 "<p>$\\{2,3\\}$;  $\\{-2,-1,0,1,2\\}$;  $\\{1,2,3\\}$.</p>"
 ],
 "sec": 1,
-"id": "1-3"
+"id": "1-3",
+"q": [
+{
+"t": "fin",
+"r": "{2, 3}",
+"p": "$\\{x\\in\\mathbb N\\colon x^{2}-5x+6=0\\}$:"
+},
+{
+"t": "fin",
+"r": "{-2, -1, 0, 1, 2}",
+"p": "$\\{x\\in\\mathbb Z\\colon |x|&lt;3\\}$:"
+},
+{
+"t": "fin",
+"r": "{1, 2, 3}",
+"p": "$\\{x\\in\\mathbb N\\colon 3x+1&lt;11\\}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 4,
@@ -38,7 +115,21 @@ capitolo("1", [
 "<p>Sono vere la seconda, la terza, la quinta e la sesta.</p>"
 ],
 "sec": 1,
-"id": "1-4"
+"id": "1-4",
+"q": [
+{
+"t": "mc",
+"p": "Sono vere:",
+"o": [
+"la seconda, la terza, la quinta e la sesta",
+"la prima, la seconda, la terza e la quinta",
+"la seconda, la terza, la quarta e la sesta",
+"tutte tranne la prima"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 5,
@@ -48,7 +139,26 @@ capitolo("1", [
 "<p>$\\bigl\\{\\emptyset,\\ \\{1\\},\\ \\{\\{2\\}\\},\\ \\{1,\\{2\\}\\}\\bigr\\}$.</p>"
 ],
 "sec": 1,
-"id": "1-5"
+"id": "1-5",
+"q": [
+{
+"t": "num",
+"r": "4",
+"p": "quanti elementi ha l'insieme delle parti:"
+},
+{
+"t": "mc",
+"p": "L'insieme delle parti è:",
+"o": [
+"$\\bigl\\{\\emptyset,\\ \\{1\\},\\ \\{\\{2\\}\\},\\ \\{1,\\{2\\}\\}\\bigr\\}$",
+"$\\bigl\\{\\emptyset,\\ \\{1\\},\\ \\{2\\},\\ \\{1,2\\}\\bigr\\}$",
+"$\\bigl\\{\\{1\\},\\ \\{\\{2\\}\\},\\ \\{1,\\{2\\}\\}\\bigr\\}$",
+"$\\bigl\\{\\emptyset,\\ \\{1\\},\\ \\{\\{2\\}\\}\\bigr\\}$"
+],
+"k": 0
+}
+],
+"mode": "scritta"
 },
 {
 "n": 6,
@@ -58,7 +168,32 @@ capitolo("1", [
 "<p>Poiché $A\\cap B\\subseteq A$, unire $A\\cap B$ ad $A$ non aggiunge elementi: $A\\cup(A\\cap B)=A$. Poiché $A\\subseteq A\\cup B$, gli elementi comuni ad $A$ e ad $A\\cup B$ sono esattamente quelli di $A$: $A\\cap(A\\cup B)=A$.</p>"
 ],
 "sec": 1,
-"id": "1-6"
+"id": "1-6",
+"q": [
+{
+"t": "mc",
+"p": "$A\\cup(A\\cap B)=A$ perché:",
+"o": [
+"$A\\cap B\\subseteq A$",
+"$A\\subseteq A\\cap B$",
+"$A\\cap B=\\emptyset$",
+"$B\\subseteq A$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$A\\cap(A\\cup B)=A$ perché:",
+"o": [
+"$A\\subseteq A\\cup B$",
+"$A\\cup B\\subseteq A$",
+"$B\\subseteq A$",
+"$A\\cap B=A$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 7,
@@ -68,7 +203,40 @@ capitolo("1", [
 "<p>(1) Vera: se esistesse $x\\in A\\setminus B$, sarebbe $x\\in B\\setminus A$, e quindi $x\\in B$, assurdo; dunque $A\\setminus B=\\emptyset$, cioè $A\\subseteq B$, e analogamente $B\\subseteq A$. (2) Falsa: $A=\\{1,2\\}$, $B=\\{1\\}$, $C=\\{2\\}$. (3) Vera.</p>"
 ],
 "sec": 1,
-"id": "1-7"
+"id": "1-7",
+"q": [
+{
+"t": "mc",
+"p": "Se $A\\setminus B=B\\setminus A$, allora $A=B$:",
+"o": [
+"vera",
+"falsa: $A=\\{1\\}$, $B=\\{2\\}$",
+"falsa: $A=\\{1,2\\}$, $B=\\{2\\}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Se $A\\cup B=A\\cup C$, allora $B=C$:",
+"o": [
+"falsa: $A=\\{1,2\\}$, $B=\\{1\\}$, $C=\\{2\\}$",
+"vera",
+"falsa: $A=\\emptyset$, $B=\\{1\\}$, $C=\\{2\\}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$A\\cap B=A$ se e solo se $A\\subseteq B$:",
+"o": [
+"vera",
+"falsa: $A=\\{1\\}$, $B=\\{1,2\\}$",
+"vera solo se $A=B$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 8,
@@ -80,7 +248,43 @@ capitolo("1", [
 "<p>(c) $P\\setminus(M\\cap N)$.</p>"
 ],
 "sec": 1,
-"id": "1-8"
+"id": "1-8",
+"q": [
+{
+"t": "mc",
+"p": "(a) I mammiferi notturni non protetti:",
+"o": [
+"$M\\cap N\\cap P^{c}$",
+"$M\\cup N\\cup P^{c}$",
+"$(M\\cap N)^{c}\\cap P$",
+"$M\\cap N\\cap P$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Le specie che non sono né mammiferi né protette:",
+"o": [
+"$M^{c}\\cap P^{c}$",
+"$M^{c}\\cup P^{c}$",
+"$(M\\cap P)^{c}$",
+"$M\\setminus P$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) Le specie protette che non sono mammiferi notturni:",
+"o": [
+"$P\\setminus(M\\cap N)$",
+"$(P\\setminus M)\\cap N$",
+"$P\\cap M^{c}\\cap N^{c}$",
+"$(M\\cap N)\\setminus P$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 9,
@@ -90,7 +294,15 @@ capitolo("1", [
 "<p>$N\\,\\Delta\\,S=\\{g,c,p,a,s\\}$: le specie osservate in uno solo dei due stagni.</p>"
 ],
 "sec": 1,
-"id": "1-9"
+"id": "1-9",
+"q": [
+{
+"t": "num",
+"r": "5",
+"p": "quante specie ha $N\\,\\Delta\\,S$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 10,
@@ -102,7 +314,43 @@ capitolo("1", [
 "<p>(c) $\\forall$ sito $x$ $\\exists$ specie protetta $s$ presente in $x$; negazione: esiste un sito in cui non c'è alcuna specie protetta.</p>"
 ],
 "sec": 2,
-"id": "1-10"
+"id": "1-10",
+"q": [
+{
+"t": "mc",
+"p": "(a) La negazione di “ogni campione ha pH minore di $8$”:",
+"o": [
+"esiste un campione con pH maggiore o uguale a $8$",
+"ogni campione ha pH maggiore o uguale a $8$",
+"esiste un campione con pH maggiore di $8$",
+"nessun campione ha pH minore di $8$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) La negazione di “esiste una specie presente in tutti i siti”:",
+"o": [
+"per ogni specie esiste un sito in cui non è presente",
+"esiste una specie assente da tutti i siti",
+"nessuna specie è presente in qualche sito",
+"esiste un sito in cui non c'è nessuna specie"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) La negazione di “in ogni sito c'è almeno una specie protetta”:",
+"o": [
+"esiste un sito in cui non c'è alcuna specie protetta",
+"in ogni sito c'è almeno una specie non protetta",
+"in nessun sito ci sono specie protette",
+"esiste un sito con almeno una specie non protetta"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 11,
@@ -115,7 +363,45 @@ capitolo("1", [
 "<p>(d) falsa: nessun naturale è maggiore di tutti i naturali (non lo è di sé stesso). La (c) e la (d) differiscono solo per l'ordine dei quantificatori.</p>"
 ],
 "sec": 2,
-"id": "1-11"
+"id": "1-11",
+"q": [
+{
+"t": "mc",
+"p": "(a) $\\forall n\\in\\mathbb N:\\ n^2\\ge n$:",
+"o": [
+"vera",
+"falsa",
+"vera solo per $n\\ge2$"
+],
+"k": 0
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b) il naturale $n$ con $n^2=2n$:"
+},
+{
+"t": "mc",
+"p": "(c) $\\forall n\\ \\exists m:\\ m&gt;n$:",
+"o": [
+"vera",
+"falsa",
+"vera solo per $n\\ge2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) $\\exists m\\ \\forall n:\\ m&gt;n$:",
+"o": [
+"falsa",
+"vera",
+"vera con $m=n+1$"
+],
+"k": 0
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -125,7 +411,21 @@ capitolo("1", [
 "<p>$\\exists\\,M\\in\\R\\ \\forall x\\in A:\\ x\\le M$. Negazione: $\\forall M\\in\\R\\ \\exists\\,x\\in A:\\ x&gt;M$ (per quanto grande si scelga $M$, c'è un elemento di $A$ che lo supera).</p>"
 ],
 "sec": 2,
-"id": "1-12"
+"id": "1-12",
+"q": [
+{
+"t": "mc",
+"p": "La negazione di $\\exists\\,M\\in\\mathbb R\\ \\forall x\\in A:\\ x\\le M$ è:",
+"o": [
+"$\\forall M\\in\\mathbb R\\ \\exists\\,x\\in A:\\ x&gt;M$",
+"$\\exists\\,M\\in\\mathbb R\\ \\forall x\\in A:\\ x&gt;M$",
+"$\\forall M\\in\\mathbb R\\ \\forall x\\in A:\\ x&gt;M$",
+"$\\forall M\\in\\mathbb R\\ \\exists\\,x\\in A:\\ x\\ge M$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -135,7 +435,25 @@ capitolo("1", [
 "<p>$12$, $8$, $2^{12}=4096$.</p>"
 ],
 "sec": 3,
-"id": "1-13"
+"id": "1-13",
+"q": [
+{
+"t": "num",
+"r": "12",
+"p": "$|A\\times B|$:"
+},
+{
+"t": "num",
+"r": "8",
+"p": "$|\\mathcal P(A)|$:"
+},
+{
+"t": "num",
+"r": "4096",
+"p": "$|\\mathcal P(A\\times B)|$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 14,
@@ -145,7 +463,21 @@ capitolo("1", [
 "<p>$\\{(0,a),(0,b),(0,c),(1,a),(1,b),(1,c)\\}$ e $\\{(a,0),(a,1),(b,0),(b,1),(c,0),(c,1)\\}$. Non sono uguali: le coppie sono ordinate, e $(0,a)\\ne(a,0)$. Hanno però lo stesso numero di elementi, $6$.</p>"
 ],
 "sec": 3,
-"id": "1-14"
+"id": "1-14",
+"q": [
+{
+"t": "mc",
+"p": "$\\{0,1\\}\\times\\{a,b,c\\}$ e $\\{a,b,c\\}\\times\\{0,1\\}$:",
+"o": [
+"non sono uguali, ma hanno entrambi $6$ elementi",
+"sono uguali",
+"non sono uguali e hanno un numero diverso di elementi",
+"sono uguali e hanno $5$ elementi"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 15,
@@ -155,7 +487,15 @@ capitolo("1", [
 "<p>$|S\\times C|=4\\cdot3=12$. Per il sito $s_1$: $(s_1,\\text{primavera})$, $(s_1,\\text{estate})$, $(s_1,\\text{autunno})$.</p>"
 ],
 "sec": 3,
-"id": "1-15"
+"id": "1-15",
+"q": [
+{
+"t": "num",
+"r": "12",
+"p": "numero di prelievi:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 16,
@@ -165,7 +505,32 @@ capitolo("1", [
 "<p>$|A\\times B|=6$; con $b$ dispari: $2\\cdot2=4$.</p>"
 ],
 "sec": 3,
-"id": "1-16"
+"id": "1-16",
+"q": [
+{
+"t": "mc",
+"p": "Le coppie $(a,b)$ sono:",
+"o": [
+"$6$",
+"$5$",
+"$8$",
+"$9$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Quelle con $b$ dispari sono:",
+"o": [
+"$4$",
+"$2$",
+"$3$",
+"$6$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 17,
@@ -175,7 +540,20 @@ capitolo("1", [
 "<p>$|X\\cup Y|=70$, quindi $|X\\cap Y|=50+35-70=15$; soltanto $X$: $35$; soltanto $Y$: $20$.</p>"
 ],
 "sec": 3,
-"id": "1-17"
+"id": "1-17",
+"q": [
+{
+"t": "num",
+"r": "15",
+"p": "siti con entrambe le specie:"
+},
+{
+"t": "num",
+"r": "35",
+"p": "siti con soltanto $X$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 18,
@@ -185,7 +563,43 @@ capitolo("1", [
 "<p>Almeno una: $25+20+15-8-5-4+2=45$; nessuna: $15$. Soltanto $N$: $25-8-5+2=14$; soltanto $F$: $10$; soltanto $M$: $8$; esattamente una: $32$.</p>"
 ],
 "sec": 3,
-"id": "1-18"
+"id": "1-18",
+"q": [
+{
+"t": "mc",
+"p": "Almeno una soglia:",
+"o": [
+"$45$",
+"$60$",
+"$43$",
+"$47$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Nessuna soglia:",
+"o": [
+"$15$",
+"$0$",
+"$17$",
+"$13$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Esattamente una soglia:",
+"o": [
+"$32$",
+"$45$",
+"$28$",
+"$30$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 19,
@@ -197,7 +611,21 @@ capitolo("1", [
 "<p>(c) il valore $8$ non appartiene ad alcuna classe.</p>"
 ],
 "sec": 3,
-"id": "1-19"
+"id": "1-19",
+"q": [
+{
+"t": "mc",
+"p": "Sono partizioni di $[0,14]$:",
+"o": [
+"solo (a)",
+"(a) e (b)",
+"(a) e (c)",
+"tutte e tre"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 20,
@@ -207,7 +635,25 @@ capitolo("1", [
 "<p>$J(A,B)=\\frac38$, $J(A,C)=\\frac27$, $J(B,C)=0$. I più simili sono $A$ e $B$.</p>"
 ],
 "sec": 3,
-"id": "1-20"
+"id": "1-20",
+"q": [
+{
+"t": "num",
+"r": "3/8",
+"p": "$J(A,B)$:"
+},
+{
+"t": "num",
+"r": "2/7",
+"p": "$J(A,C)$:"
+},
+{
+"t": "num",
+"r": "0",
+"p": "$J(B,C)$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 21,
@@ -217,7 +663,15 @@ capitolo("1", [
 "<p>$30-12-7=11$. Poiché le classi sono disgiunte e la loro unione è tutto l'insieme dei campioni, le numerosità si sommano (principio di addizione): ogni campione è contato una e una sola volta.</p>"
 ],
 "sec": 3,
-"id": "1-21"
+"id": "1-21",
+"q": [
+{
+"t": "num",
+"r": "11",
+"p": "campioni basici:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 22,
@@ -227,7 +681,21 @@ capitolo("1", [
 "<p>$A$ è unione disgiunta di $A\\setminus B$ e $A\\cap B$. Se $A\\subseteq B$, $B$ è unione disgiunta di $A$ e $B\\setminus A$, dunque $|B|=|A|+|B\\setminus A|\\ge|A|$.</p>"
 ],
 "sec": 3,
-"id": "1-22"
+"id": "1-22",
+"q": [
+{
+"t": "mc",
+"p": "Il punto chiave è che $A$ è unione disgiunta di:",
+"o": [
+"$A\\setminus B$ e $A\\cap B$",
+"$A\\setminus B$ e $B\\setminus A$",
+"$A$ e $B$",
+"$A\\cup B$ e $A\\cap B$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 23,
@@ -237,7 +705,21 @@ capitolo("1", [
 "<p>$2^1=2\\ge2$, quindi $1\\in\\mathbb I$. Se $2^n\\ge n+1$, allora $2^{n+1}=2\\cdot2^n\\ge2(n+1)=2n+2\\ge n+2$, quindi $n+1\\in\\mathbb I$. Per il principio di induzione $\\mathbb I=\\N$: $2^n\\ge n+1$ per ogni $n\\in\\N$.</p>"
 ],
 "sec": 4,
-"id": "1-23"
+"id": "1-23",
+"q": [
+{
+"t": "mc",
+"p": "Per il principio di induzione:",
+"o": [
+"$2^n\\ge n+1$ per ogni $n\\in\\mathbb N$",
+"$2^n\\ge n+1$ solo per $n=1$",
+"$2^n&gt;n+1$ per ogni $n\\in\\mathbb N$",
+"non si può concludere nulla"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 24,
@@ -247,7 +729,15 @@ capitolo("1", [
 "<p>Per $n=1$: $2=2$. Passo: $\\frac{n(n+1)(n+2)}{3}+(n+1)(n+2)=\\frac{(n+1)(n+2)(n+3)}{3}$.</p>"
 ],
 "sec": 4,
-"id": "1-24"
+"id": "1-24",
+"q": [
+{
+"t": "num",
+"r": "440",
+"p": "la somma per $n=10$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 25,
@@ -257,7 +747,21 @@ capitolo("1", [
 "<p>Passo: $\\frac{n}{n+1}+\\frac{1}{(n+1)(n+2)}=\\frac{n^{2}+2n+1}{(n+1)(n+2)}=\\frac{n+1}{n+2}$.</p>"
 ],
 "sec": 4,
-"id": "1-25"
+"id": "1-25",
+"q": [
+{
+"t": "mc",
+"p": "$\\frac{n}{n+1}+\\frac{1}{(n+1)(n+2)}=$",
+"o": [
+"$\\frac{n+1}{n+2}$",
+"$\\frac{n+1}{(n+1)(n+2)}$",
+"$\\frac{n}{n+2}$",
+"$\\frac{n+2}{n+3}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 26,
@@ -267,7 +771,15 @@ capitolo("1", [
 "<p>Per $n=0$: $1=\\frac{1-q}{1-q}$. Passo: $\\frac{1-q^{n+1}}{1-q}+q^{n+1}=\\frac{1-q^{n+1}+q^{n+1}-q^{n+2}}{1-q}=\\frac{1-q^{n+2}}{1-q}$.</p>"
 ],
 "sec": 4,
-"id": "1-26"
+"id": "1-26",
+"q": [
+{
+"t": "num",
+"r": "1023",
+"p": "con la formula, $\\sum_{k=0}^{9}2^k=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 27,
@@ -277,7 +789,21 @@ capitolo("1", [
 "<p>Per $n=1$ si ha $0$. Passo: $(n+1)^{3}-(n+1)=(n^{3}-n)+3(n^{2}+n)$.</p>"
 ],
 "sec": 4,
-"id": "1-27"
+"id": "1-27",
+"q": [
+{
+"t": "mc",
+"p": "$(n+1)^3-(n+1)=(n^3-n)+{}$",
+"o": [
+"$3(n^2+n)$",
+"$3n^2+1$",
+"$3n$",
+"$n^2+n+1$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 28,
@@ -287,7 +813,15 @@ capitolo("1", [
 "<p>Base: $32&gt;25$. Passo: $2^{n+1}=2\\cdot2^{n}&gt;2n^{2}\\ge(n+1)^{2}$, perché $n^{2}-2n-1=(n-1)^{2}-2\\ge0$ per $n\\ge3$. La disuguaglianza è falsa per $n=2,3,4$ (vera per $n=1$).</p>"
 ],
 "sec": 4,
-"id": "1-28"
+"id": "1-28",
+"q": [
+{
+"t": "fin",
+"r": "{2, 3, 4}",
+"p": "per quali $n\\le4$ la disuguaglianza è falsa:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 29,
@@ -297,7 +831,21 @@ capitolo("1", [
 "<p>$P_{n}=100+20(n-1)$,  $Q_{n}=100\\cdot1{,}1^{\\,n-1}$.</p>"
 ],
 "sec": 4,
-"id": "1-29"
+"id": "1-29",
+"q": [
+{
+"t": "num",
+"r": "280",
+"p": "$P_{10}$:"
+},
+{
+"t": "num",
+"r": "100*1.1^9",
+"p": "$Q_{10}$ (due cifre decimali):",
+"tol": 0.01
+}
+],
+"mode": "scritta"
 },
 {
 "n": 30,
@@ -307,7 +855,21 @@ capitolo("1", [
 "<p>Il passo da $n=1$ a $n=2$ non funziona: i gruppi $\\{c_{1}\\}$ e $\\{c_{2}\\}$ non hanno cavalli in comune.</p>"
 ],
 "sec": 4,
-"id": "1-30"
+"id": "1-30",
+"q": [
+{
+"t": "mc",
+"p": "L'errore sta:",
+"o": [
+"nel passo da $n=1$ a $n=2$: i gruppi $\\{c_1\\}$ e $\\{c_2\\}$ non hanno cavalli in comune",
+"nel caso base: $P(1)$ è falsa",
+"nel passo da $n=2$ a $n=3$",
+"nell'uso del principio di induzione, che vale solo per le formule"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 31,
@@ -317,7 +879,20 @@ capitolo("1", [
 "<p>$10^{4}$;  $10\\cdot9\\cdot8\\cdot7=5040$.</p>"
 ],
 "sec": 5,
-"id": "1-31"
+"id": "1-31",
+"q": [
+{
+"t": "num",
+"r": "10000",
+"p": "codici di $4$ cifre:"
+},
+{
+"t": "num",
+"r": "5040",
+"p": "con le cifre tutte diverse:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 32,
@@ -327,7 +902,21 @@ capitolo("1", [
 "<p>$6!=720$.</p>"
 ],
 "sec": 5,
-"id": "1-32"
+"id": "1-32",
+"q": [
+{
+"t": "mc",
+"p": "I modi sono:",
+"o": [
+"$720$",
+"$36$",
+"$6$",
+"$46656$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 33,
@@ -337,7 +926,30 @@ capitolo("1", [
 "<p>$56$, $252$, $190$, $190$.</p>"
 ],
 "sec": 5,
-"id": "1-33"
+"id": "1-33",
+"q": [
+{
+"t": "num",
+"r": "56",
+"p": "$\\binom83$:"
+},
+{
+"t": "num",
+"r": "252",
+"p": "$\\binom{10}{5}$:"
+},
+{
+"t": "num",
+"r": "190",
+"p": "$\\binom{20}{2}$:"
+},
+{
+"t": "num",
+"r": "190",
+"p": "$\\binom{20}{18}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 34,
@@ -347,7 +959,32 @@ capitolo("1", [
 "<p>$D_{12,3}=1320$;  $\\binom{12}{3}=220$.</p>"
 ],
 "sec": 5,
-"id": "1-34"
+"id": "1-34",
+"q": [
+{
+"t": "mc",
+"p": "Responsabile, vice e segretario:",
+"o": [
+"$1320$",
+"$220$",
+"$1728$",
+"$36$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Tre rappresentanti:",
+"o": [
+"$220$",
+"$1320$",
+"$36$",
+"$1728$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 35,
@@ -357,7 +994,20 @@ capitolo("1", [
 "<p>$9\\cdot8\\cdot7=504$;  $\\binom93=84$.</p>"
 ],
 "sec": 5,
-"id": "1-35"
+"id": "1-35",
+"q": [
+{
+"t": "num",
+"r": "504",
+"p": "escursioni (in ordine):"
+},
+{
+"t": "num",
+"r": "84",
+"p": "contando solo quali sentieri:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 36,
@@ -367,7 +1017,32 @@ capitolo("1", [
 "<p>$\\binom52\\binom{10}{2}=450$;  $\\binom{15}{4}-\\binom{10}{4}=1365-210=1155$.</p>"
 ],
 "sec": 5,
-"id": "1-36"
+"id": "1-36",
+"q": [
+{
+"t": "mc",
+"p": "Esattamente $2$ coleotteri:",
+"o": [
+"$450$",
+"$100$",
+"$900$",
+"$1365$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Almeno un coleottero:",
+"o": [
+"$1155$",
+"$1365$",
+"$210$",
+"$1300$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 37,
@@ -377,7 +1052,15 @@ capitolo("1", [
 "<p>Dal totale si tolgono quelle senza A: $4^{5}-3^{5}=1024-243=781$.</p>"
 ],
 "sec": 5,
-"id": "1-37"
+"id": "1-37",
+"q": [
+{
+"t": "num",
+"r": "781",
+"p": "sequenze con almeno una A:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 38,
@@ -387,7 +1070,32 @@ capitolo("1", [
 "<p>$2^{9}=512$;  $\\binom92=36$.</p>"
 ],
 "sec": 5,
-"id": "1-38"
+"id": "1-38",
+"q": [
+{
+"t": "mc",
+"p": "Sottoinsiemi che contengono $1$:",
+"o": [
+"$512$",
+"$1024$",
+"$511$",
+"$256$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Con $3$ elementi e che contengono $1$:",
+"o": [
+"$36$",
+"$120$",
+"$72$",
+"$84$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 39,
@@ -397,7 +1105,15 @@ capitolo("1", [
 "<p>$\\binom n2=\\frac{n(n-1)}{2}=45$, da cui $n=10$.</p>"
 ],
 "sec": 5,
-"id": "1-39"
+"id": "1-39",
+"q": [
+{
+"t": "num",
+"r": "10",
+"p": "partecipanti:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 40,
@@ -407,7 +1123,32 @@ capitolo("1", [
 "<p>$\\binom83=56$;  $2^{8}-1=255$.</p>"
 ],
 "sec": 5,
-"id": "1-40"
+"id": "1-40",
+"q": [
+{
+"t": "mc",
+"p": "Esattamente tre cifre $1$:",
+"o": [
+"$56$",
+"$336$",
+"$24$",
+"$70$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Almeno una cifra $1$:",
+"o": [
+"$255$",
+"$256$",
+"$8$",
+"$128$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 41,
@@ -417,7 +1158,20 @@ capitolo("1", [
 "<p>$4\\cdot3\\cdot2\\cdot3=72$ unità; $12$ vasche.</p>"
 ],
 "sec": 5,
-"id": "1-41"
+"id": "1-41",
+"q": [
+{
+"t": "num",
+"r": "72",
+"p": "unità sperimentali:"
+},
+{
+"t": "num",
+"r": "12",
+"p": "vasche:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 42,
@@ -427,7 +1181,20 @@ capitolo("1", [
 "<p>$1,7,21,35,35,21,7,1$; somma $128$.</p>"
 ],
 "sec": 5,
-"id": "1-42"
+"id": "1-42",
+"q": [
+{
+"t": "tup",
+"r": "(1, 7, 21, 35, 35, 21, 7, 1)",
+"p": "la riga $n=7$:"
+},
+{
+"t": "num",
+"r": "128",
+"p": "la somma:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 43,
@@ -437,7 +1204,32 @@ capitolo("1", [
 "<p>$\\binom63\\,2^{3}=160$;  $\\binom63=20$.</p>"
 ],
 "sec": 5,
-"id": "1-43"
+"id": "1-43",
+"q": [
+{
+"t": "mc",
+"p": "Coefficiente di $x^3$ in $(1+2x)^6$:",
+"o": [
+"$160$",
+"$20$",
+"$120$",
+"$40$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Termine senza $x$ in $\\bigl(x+\\frac1x\\bigr)^6$:",
+"o": [
+"$20$",
+"$15$",
+"$6$",
+"$1$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 44,
@@ -447,7 +1239,20 @@ capitolo("1", [
 "<p>$\\frac{6!}{2!}=360$;  $\\frac{8!}{2!}=20\\,160$.</p>"
 ],
 "sec": 5,
-"id": "1-44"
+"id": "1-44",
+"q": [
+{
+"t": "num",
+"r": "360",
+"p": "anagrammi di NATURA:"
+},
+{
+"t": "num",
+"r": "20160",
+"p": "anagrammi di AMBIENTE:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 45,
@@ -457,7 +1262,21 @@ capitolo("1", [
 "<p>$3\\cdot4\\cdot2=24$ (principio di moltiplicazione).</p>"
 ],
 "sec": 5,
-"id": "1-45"
+"id": "1-45",
+"q": [
+{
+"t": "mc",
+"p": "I pasti sono:",
+"o": [
+"$24$",
+"$9$",
+"$12$",
+"$48$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 46,
@@ -467,7 +1286,25 @@ capitolo("1", [
 "<p>$120$;  $7\\cdot6=42$;  $\\frac{10\\cdot9}{2}=45$.</p>"
 ],
 "sec": 5,
-"id": "1-46"
+"id": "1-46",
+"q": [
+{
+"t": "num",
+"r": "120",
+"p": "$5!$:"
+},
+{
+"t": "num",
+"r": "42",
+"p": "$\\frac{7!}{5!}$:"
+},
+{
+"t": "num",
+"r": "45",
+"p": "$\\frac{10!}{8!\\,2!}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 47,
@@ -477,7 +1314,21 @@ capitolo("1", [
 "<p>Con la formula: $k\\binom nk=k\\frac{n!}{k!(n-k)!}=\\frac{n!}{(k-1)!(n-k)!}=n\\frac{(n-1)!}{(k-1)!(n-k)!}=n\\binom{n-1}{k-1}$. Contando in due modi: si sceglie la commissione ($\\binom nk$ modi) e poi il presidente al suo interno ($k$ modi); oppure si sceglie prima il presidente ($n$ modi) e poi gli altri $k-1$ membri fra le $n-1$ persone rimaste ($\\binom{n-1}{k-1}$ modi).</p>"
 ],
 "sec": 5,
-"id": "1-47"
+"id": "1-47",
+"q": [
+{
+"t": "mc",
+"p": "Contando le commissioni con presidente, $n\\binom{n-1}{k-1}$ corrisponde a:",
+"o": [
+"scegliere prima il presidente, poi gli altri $k-1$ membri fra le $n-1$ persone rimaste",
+"scegliere prima la commissione, poi il presidente al suo interno",
+"scegliere $k-1$ membri fra $n$ persone",
+"scegliere il presidente fra i $k$ membri"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 48,
@@ -487,7 +1338,32 @@ capitolo("1", [
 "<p>Con $a=1$, $b=-1$ nel binomio di Newton: $0=(1-1)^n=\\sum_{k=0}^n\\binom nk(-1)^k$. La somma dei $\\binom nk$ con $k$ pari è quindi uguale a quella con $k$ dispari; poiché in tutto i sottoinsiemi sono $2^n$, ciascuna delle due somme vale $2^{n-1}$ (per $n\\ge1$).</p>"
 ],
 "sec": 5,
-"id": "1-48"
+"id": "1-48",
+"q": [
+{
+"t": "mc",
+"p": "La somma si ottiene dal binomio di Newton con:",
+"o": [
+"$a=1$, $b=-1$",
+"$a=1$, $b=1$",
+"$a=-1$, $b=-1$",
+"$a=0$, $b=1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "I sottoinsiemi con un numero pari di elementi sono:",
+"o": [
+"$2^{n-1}$",
+"$2^n$",
+"$\\frac n2$",
+"$2^{n/2}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 49,
@@ -497,7 +1373,30 @@ capitolo("1", [
 "<p>$\\frac79$;  $\\frac{11}{90}$;  $\\frac{1}{22}$;  $\\frac{3139}{999}$.</p>"
 ],
 "sec": 6,
-"id": "1-49"
+"id": "1-49",
+"q": [
+{
+"t": "num",
+"r": "7/9",
+"p": "$0{,}\\overline{7}$:"
+},
+{
+"t": "num",
+"r": "11/90",
+"p": "$0{,}1\\overline{2}$:"
+},
+{
+"t": "num",
+"r": "1/22",
+"p": "$0{,}0\\overline{45}$:"
+},
+{
+"t": "num",
+"r": "3139/999",
+"p": "$3{,}\\overline{142}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 50,
@@ -507,7 +1406,31 @@ capitolo("1", [
 "<p>$0{,}375$; $0{,}58\\overline{3}$; $0{,}325$; $0{,}8\\overline{3}$. Una frazione ridotta ai minimi termini ha rappresentazione finita se e solo se il denominatore non ha fattori primi diversi da $2$ e $5$.</p>"
 ],
 "sec": 6,
-"id": "1-50"
+"id": "1-50",
+"q": [
+{
+"t": "num",
+"r": "0.375",
+"p": "$\\frac38$:"
+},
+{
+"t": "num",
+"r": "0.325",
+"p": "$\\frac{13}{40}$:"
+},
+{
+"t": "mc",
+"p": "Hanno rappresentazione finita:",
+"o": [
+"$\\frac38$ e $\\frac{13}{40}$, i cui denominatori hanno solo i fattori primi $2$ e $5$",
+"tutte e quattro",
+"solo $\\frac38$",
+"$\\frac7{12}$ e $\\frac56$, perché i denominatori sono pari"
+],
+"k": 0
+}
+],
+"mode": "scritta"
 },
 {
 "n": 51,
@@ -517,7 +1440,20 @@ capitolo("1", [
 "<p>$\\frac17=0{,}\\overline{142857}$, $\\frac1{13}=0{,}\\overline{076923}$: entrambi hanno periodo di $6$ cifre (la stima dà al più $6$ e $12$).</p>"
 ],
 "sec": 6,
-"id": "1-51"
+"id": "1-51",
+"q": [
+{
+"t": "num",
+"r": "6",
+"p": "lunghezza del periodo di $\\frac17$:"
+},
+{
+"t": "num",
+"r": "6",
+"p": "lunghezza del periodo di $\\frac1{13}$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 52,
@@ -527,7 +1463,21 @@ capitolo("1", [
 "<p>Se fosse $q+x=r\\in\\Q$, si avrebbe $x=r-q\\in\\Q$, assurdo. Analogamente $x=\\frac{qx}{q}$.</p>"
 ],
 "sec": 6,
-"id": "1-52"
+"id": "1-52",
+"q": [
+{
+"t": "mc",
+"p": "Se fosse $q+x=r\\in\\mathbb Q$, allora:",
+"o": [
+"$x=r-q\\in\\mathbb Q$, assurdo",
+"$q=r-x\\notin\\mathbb Q$, assurdo",
+"$r=0$",
+"$x=q$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 53,
@@ -537,7 +1487,30 @@ capitolo("1", [
 "<p>No in entrambi i casi: $\\sqrt2+(-\\sqrt2)=0$, $\\sqrt2\\cdot\\sqrt2=2$.</p>"
 ],
 "sec": 6,
-"id": "1-53"
+"id": "1-53",
+"q": [
+{
+"t": "mc",
+"p": "La somma di due irrazionali è sempre irrazionale?",
+"o": [
+"No: $\\sqrt2+(-\\sqrt2)=0$",
+"Sì, sempre",
+"No: $\\sqrt2+\\sqrt2=2\\sqrt2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "E il prodotto?",
+"o": [
+"No: $\\sqrt2\\cdot\\sqrt2=2$",
+"Sì, sempre",
+"No: $\\sqrt2\\cdot\\sqrt3=\\sqrt6$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 54,
@@ -547,7 +1520,21 @@ capitolo("1", [
 "<p>$3\\sqrt2$ e $\\frac{\\sqrt2}5$ sono prodotti di un razionale non nullo ($3$ e $\\frac15$) per l'irrazionale $\\sqrt2$; $1+\\sqrt2$ è somma di un razionale e di un irrazionale.</p>"
 ],
 "sec": 6,
-"id": "1-54"
+"id": "1-54",
+"q": [
+{
+"t": "mc",
+"p": "$1+\\sqrt2$ è irrazionale perché:",
+"o": [
+"è somma di un razionale e di un irrazionale",
+"è somma di due irrazionali",
+"è prodotto di un razionale per un irrazionale",
+"il suo quadrato è razionale"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 55,
@@ -557,7 +1544,20 @@ capitolo("1", [
 "<p>$0{,}\\overline{12}=\\frac{12}{99}=\\frac4{33}$ è razionale (periodico); il secondo non è periodico, quindi è irrazionale; $\\sqrt{16/9}=\\frac43$; $3{,}14=\\frac{157}{50}$; $\\sqrt2\\cdot\\sqrt8=\\sqrt{16}=4$. Sono tutti razionali tranne il secondo.</p>"
 ],
 "sec": 7,
-"id": "1-55"
+"id": "1-55",
+"q": [
+{
+"t": "num",
+"r": "4",
+"p": "quanti dei cinque numeri sono razionali:"
+},
+{
+"t": "num",
+"r": "4/33",
+"p": "$0{,}\\overline{12}$ come frazione ridotta:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 56,
@@ -567,7 +1567,21 @@ capitolo("1", [
 "<p>$\\frac{99}{70}=1{,}4\\overline{142857}=1{,}41428\\ldots$ e $1{,}\\overline{41}=1{,}414141\\ldots$. L'ordine è $1{,}41&lt;1{,}\\overline{41}&lt;1{,}4142&lt;\\sqrt2&lt;\\frac{99}{70}$.</p>"
 ],
 "sec": 7,
-"id": "1-56"
+"id": "1-56",
+"q": [
+{
+"t": "mc",
+"p": "In ordine crescente:",
+"o": [
+"$1{,}41&lt;1{,}\\overline{41}&lt;1{,}4142&lt;\\sqrt2&lt;\\frac{99}{70}$",
+"$1{,}41&lt;1{,}4142&lt;1{,}\\overline{41}&lt;\\sqrt2&lt;\\frac{99}{70}$",
+"$1{,}41&lt;1{,}\\overline{41}&lt;1{,}4142&lt;\\frac{99}{70}&lt;\\sqrt2$",
+"$\\frac{99}{70}&lt;1{,}41&lt;1{,}\\overline{41}&lt;1{,}4142&lt;\\sqrt2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 57,
@@ -577,7 +1591,16 @@ capitolo("1", [
 "<p>Ad esempio $0{,}49995$ (razionale) e $0{,}4999+\\sqrt2\\cdot10^{-5}=0{,}49991414\\ldots$ (irrazionale: somma di un razionale e di un irrazionale, esercizio della sezione precedente).</p>"
 ],
 "sec": 7,
-"id": "1-57"
+"id": "1-57",
+"q": [
+{
+"t": "num",
+"r": "0.49995",
+"p": "un numero razionale fra $0{,}4999$ e $0{,}5$ (con almeno cinque decimali):",
+"tol": 4.99e-05
+}
+],
+"mode": "scritta"
 },
 {
 "n": 58,
@@ -587,7 +1610,21 @@ capitolo("1", [
 "<p>$-3&lt;1$ ma $9&gt;1$. Se $0\\le x&lt;y$, moltiplicando $x&lt;y$ per $x\\ge0$ e per $y&gt;0$ si ha $x^2\\le xy&lt;y^2$.</p>"
 ],
 "sec": 7,
-"id": "1-58"
+"id": "1-58",
+"q": [
+{
+"t": "mc",
+"p": "Un controesempio:",
+"o": [
+"$x=-3$, $y=1$: $-3&lt;1$ ma $9&gt;1$",
+"$x=1$, $y=3$",
+"$x=0$, $y=1$",
+"$x=2$, $y=3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 59,
@@ -597,7 +1634,30 @@ capitolo("1", [
 "<p>$]-2,5]$;  $[3,7[$;  $]-\\infty,0[\\,\\cup\\,[1,+\\infty[$;  $]-\\infty,0[\\,\\cup\\,[1,+\\infty[$ (il terzo e il quarto coincidono).</p>"
 ],
 "sec": 8,
-"id": "1-59"
+"id": "1-59",
+"q": [
+{
+"t": "set",
+"r": "]-2, 5]",
+"p": "$\\{-2&lt;x\\le5\\}$:"
+},
+{
+"t": "set",
+"r": "[3, 7[",
+"p": "$\\{x\\ge3\\}\\cap\\{x&lt;7\\}$:"
+},
+{
+"t": "set",
+"r": "]-inf, 0[ U [1, +inf[",
+"p": "$\\{x&lt;0\\}\\cup\\{x\\ge1\\}$:"
+},
+{
+"t": "set",
+"r": "]-inf, 0[ U [1, +inf[",
+"p": "$\\mathbb R\\setminus[0,1[$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 60,
@@ -607,7 +1667,54 @@ capitolo("1", [
 "<p>$|x-3|&lt;2$;  $|x+1|\\le3$;  $|x|&gt;1$;  $\\bigl|x-\\frac{a+b}2\\bigr|\\le\\frac{b-a}2$ (centro e semiampiezza).</p>"
 ],
 "sec": 8,
-"id": "1-60"
+"id": "1-60",
+"q": [
+{
+"t": "mc",
+"p": "$]1,5[$:",
+"o": [
+"$|x-3|&lt;2$",
+"$|x-3|\\le2$",
+"$|x-1|&lt;5$",
+"$|x+3|&lt;2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$[-4,2]$:",
+"o": [
+"$|x+1|\\le3$",
+"$|x-1|\\le3$",
+"$|x+1|&lt;3$",
+"$|x+4|\\le2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$]-\\infty,-1[\\,\\cup\\,]1,+\\infty[$:",
+"o": [
+"$|x|&gt;1$",
+"$|x|\\ge1$",
+"$|x|&lt;1$",
+"$|x-1|&gt;0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Un intervallo chiuso $[a,b]$:",
+"o": [
+"$\\bigl|x-\\frac{a+b}2\\bigr|\\le\\frac{b-a}2$",
+"$|x-a|\\le b$",
+"$\\bigl|x-\\frac{b-a}2\\bigr|\\le\\frac{a+b}2$",
+"$|x|\\le b-a$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 61,
@@ -617,7 +1724,32 @@ capitolo("1", [
 "<p>$|\\mathrm{pH}-7{,}2|\\le0{,}3$, cioè $[6{,}9;\\,7{,}5]$. $|T-20|\\le1{,}5$, cioè $[18{,}5;\\,21{,}5]$.</p>"
 ],
 "sec": 8,
-"id": "1-61"
+"id": "1-61",
+"q": [
+{
+"t": "mc",
+"p": "Il pH:",
+"o": [
+"$|\\mathrm{pH}-7{,}2|\\le0{,}3$, cioè $[6{,}9;\\,7{,}5]$",
+"$|\\mathrm{pH}-0{,}3|\\le7{,}2$, cioè $[-6{,}9;\\,7{,}5]$",
+"$|\\mathrm{pH}-7{,}2|&lt;0{,}3$, cioè $]6{,}9;\\,7{,}5[$",
+"$|\\mathrm{pH}-7{,}2|\\le0{,}3$, cioè $[7{,}2;\\,7{,}5]$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "La temperatura:",
+"o": [
+"$|T-20|\\le1{,}5$, cioè $[18{,}5;\\,21{,}5]$",
+"$|T-20|\\le1{,}5$, cioè $[20;\\,21{,}5]$",
+"$|T-1{,}5|\\le20$, cioè $[-18{,}5;\\,21{,}5]$",
+"$|T-20|\\le3$, cioè $[17;\\,23]$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 62,
@@ -627,7 +1759,25 @@ capitolo("1", [
 "<p>$5$, $11$, $7$. $|x-2|+|x+3|$ è la somma delle distanze di $x$ da $2$ e da $-3$: non può essere minore della distanza fra $2$ e $-3$, che è $5$ (è la disuguaglianza triangolare). Vale esattamente $5$ quando $x$ sta fra $-3$ e $2$.</p>"
 ],
 "sec": 8,
-"id": "1-62"
+"id": "1-62",
+"q": [
+{
+"t": "num",
+"r": "5",
+"p": "$x=0$:"
+},
+{
+"t": "num",
+"r": "11",
+"p": "$x=5$:"
+},
+{
+"t": "num",
+"r": "7",
+"p": "$x=-4$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 63,
@@ -637,7 +1787,30 @@ capitolo("1", [
 "<p>$3$;  $3$;  $2-\\sqrt2$;  $\\pi-3$. Per $x=3$, $y=4$: $7=7$, uguaglianza. Per $x=3$, $y=-4$: $|{-1}|=1&lt;7$. L'uguaglianza vale quando $x$ e $y$ hanno lo stesso segno.</p>"
 ],
 "sec": 8,
-"id": "1-63"
+"id": "1-63",
+"q": [
+{
+"t": "num",
+"r": "3",
+"p": "$|-3|$:"
+},
+{
+"t": "num",
+"r": "3",
+"p": "$|2-5|$:"
+},
+{
+"t": "num",
+"r": "2-sqrt(2)",
+"p": "$|\\sqrt2-2|$:"
+},
+{
+"t": "num",
+"r": "pi-3",
+"p": "$|3-\\pi|$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 64,
@@ -647,7 +1820,21 @@ capitolo("1", [
 "<p>$\\binom{10}{3}\\cdot\\binom42^{3}=120\\cdot216=25\\,920$.</p>"
 ],
 "sec": 9,
-"id": "1-64"
+"id": "1-64",
+"q": [
+{
+"t": "mc",
+"p": "I piani di campionamento sono:",
+"o": [
+"$25920$",
+"$720$",
+"$8640$",
+"$207360$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 65,
@@ -657,7 +1844,25 @@ capitolo("1", [
 "<p>$[12{,}4;\\,13{,}6]$; centro $c=13$, semiampiezza $\\delta=0{,}6$: $|T-13|\\le0{,}6$.</p>"
 ],
 "sec": 9,
-"id": "1-65"
+"id": "1-65",
+"q": [
+{
+"t": "set",
+"r": "[12.4, 13.6]",
+"p": "l'intervallo:"
+},
+{
+"t": "num",
+"r": "13",
+"p": "centro $c$:"
+},
+{
+"t": "num",
+"r": "0.6",
+"p": "semiampiezza $\\delta$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 66,
@@ -667,6 +1872,31 @@ capitolo("1", [
 "<p>$80$ laghi con fosforo elevato, $50$ con fioriture; almeno una condizione: $80+50-30=100$; nessuna: $100$. Dei $50$ laghi con fioriture, $30$ hanno fosforo elevato: il $60\\,\\%$.</p>"
 ],
 "sec": 9,
-"id": "1-66"
+"id": "1-66",
+"q": [
+{
+"t": "mc",
+"p": "Laghi senza nessuna delle due condizioni:",
+"o": [
+"$100$",
+"$70$",
+"$30$",
+"$135$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Dei laghi con fioriture, hanno fosforo elevato:",
+"o": [
+"il $60\\,\\%$",
+"il $37{,}5\\,\\%$",
+"il $15\\,\\%$",
+"il $30\\,\\%$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 }
 ]);
