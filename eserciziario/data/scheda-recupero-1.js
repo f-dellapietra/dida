@@ -11,7 +11,54 @@ capitolo("R1", [
 "<p>(d) Non conta: $\\binom{11}4=330$.</p>"
 ],
 "sec": 1,
-"id": "R1-1"
+"id": "R1-1",
+"q": [
+{
+"t": "mc",
+"p": "(a) Presidente, vice e segretario fra $9$:",
+"o": [
+"conta l'ordine: $504$",
+"non conta l'ordine: $84$",
+"conta l'ordine: $729$",
+"non conta l'ordine: $27$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Una commissione di $3$ fra $9$:",
+"o": [
+"non conta l'ordine: $84$",
+"conta l'ordine: $504$",
+"non conta l'ordine: $27$",
+"conta l'ordine: $729$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) Parole di $4$ lettere diverse con A, B, C, D, E, F:",
+"o": [
+"conta l'ordine: $360$",
+"non conta l'ordine: $15$",
+"conta l'ordine: $1296$",
+"conta l'ordine: $24$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) $4$ campioni fra $11$:",
+"o": [
+"non conta l'ordine: $330$",
+"conta l'ordine: $7920$",
+"non conta l'ordine: $44$",
+"conta l'ordine: $14\\,641$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 2,
@@ -23,7 +70,25 @@ capitolo("R1", [
 "<p>(c) Conviene il complementare: le scelte <em>senza</em> stazioni vicino al fiume sono $\\binom85=56$, quindi $792-56=736$.</p>"
 ],
 "sec": 1,
-"id": "R1-2"
+"id": "R1-2",
+"q": [
+{
+"t": "num",
+"r": "792",
+"p": "(a) in tutto:"
+},
+{
+"t": "num",
+"r": "336",
+"p": "(b) esattamente $2$ vicino al fiume:"
+},
+{
+"t": "num",
+"r": "736",
+"p": "(c) almeno una vicino al fiume:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 3,
@@ -35,7 +100,43 @@ capitolo("R1", [
 "<p>(c) Ogni scelta di $3$ rifugi si può percorrere in $3!=6$ ordini diversi: $336=56\\cdot6$.</p>"
 ],
 "sec": 1,
-"id": "R1-3"
+"id": "R1-3",
+"q": [
+{
+"t": "mc",
+"p": "(a) Percorsi, se conta l'ordine:",
+"o": [
+"$336$",
+"$56$",
+"$512$",
+"$24$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Scelte, se conta solo quali rifugi:",
+"o": [
+"$56$",
+"$336$",
+"$24$",
+"$512$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) Il primo numero è $6$ volte il secondo perché:",
+"o": [
+"ogni scelta di $3$ rifugi si percorre in $3!=6$ ordini",
+"ci sono $6$ rifugi non visitati",
+"$8-2=6$",
+"ogni rifugio si visita in $6$ modi"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 4,
@@ -45,7 +146,20 @@ capitolo("R1", [
 "<p>$q=2$ e $384=3\\cdot2^7$, quindi l'ultimo termine è $a_8$: gli addendi sono $8$. Somma: $3\\cdot\\frac{2^8-1}{2-1}=3\\cdot255=765$.</p>"
 ],
 "sec": 2,
-"id": "R1-4"
+"id": "R1-4",
+"q": [
+{
+"t": "num",
+"r": "8",
+"p": "numero degli addendi:"
+},
+{
+"t": "num",
+"r": "765",
+"p": "la somma:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 5,
@@ -56,7 +170,32 @@ capitolo("R1", [
 "<p>(b) Serve $3^{\\,n-1}&gt;\\frac{10^6}{600}\\approx1666{,}7$, cioè $n-1&gt;\\frac{\\log1666{,}7}{\\log3}\\approx6{,}76$: la prima ora intera è $n=8$ (controllo: $a_7=437\\,400$, $a_8=1\\,312\\,200$).</p>"
 ],
 "sec": 2,
-"id": "R1-5"
+"id": "R1-5",
+"q": [
+{
+"t": "mc",
+"p": "(a) Alla fine della sesta ora:",
+"o": [
+"$145800$",
+"$437400$",
+"$3600$",
+"$10800$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Si superano $10^6$ batteri alla fine dell'ora:",
+"o": [
+"$8$",
+"$7$",
+"$6$",
+"$9$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 6,
@@ -68,7 +207,25 @@ capitolo("R1", [
 "<p>(c) $16=2^4$, base maggiore di $1$: $x^2&lt;4$, cioè $-2&lt;x&lt;2$.</p>"
 ],
 "sec": 3,
-"id": "R1-6"
+"id": "R1-6",
+"q": [
+{
+"t": "set",
+"r": "]-inf, -1[",
+"p": "(a)"
+},
+{
+"t": "set",
+"r": "[3/2, +inf[",
+"p": "(b)"
+},
+{
+"t": "set",
+"r": "]-2, 2[",
+"p": "(c)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 7,
@@ -80,7 +237,43 @@ capitolo("R1", [
 "<p>(c) Esistenza: $x&gt;2$. La disequazione diventa $\\log\\bigl(x(x-2)\\bigr)&lt;\\log3$, cioè $x^2-2x-3&lt;0$, $-1&lt;x&lt;3$. Con l'esistenza: $2&lt;x&lt;3$.</p>"
 ],
 "sec": 3,
-"id": "R1-7"
+"id": "R1-7",
+"q": [
+{
+"t": "mc",
+"p": "(a) $\\log_{1/2}(x-3)\\ge-2$:",
+"o": [
+"$3&lt;x\\le7$",
+"$x\\ge7$",
+"$x\\le7$",
+"$3&lt;x\\le\\frac{13}4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\log_3(2x+1)&lt;2$:",
+"o": [
+"$-\\frac12&lt;x&lt;4$",
+"$x&lt;4$",
+"$-\\frac12&lt;x&lt;\\frac52$",
+"$x&gt;4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $\\log x+\\log(x-2)&lt;\\log3$:",
+"o": [
+"$2&lt;x&lt;3$",
+"$-1&lt;x&lt;3$",
+"$x&gt;2$",
+"$0&lt;x&lt;3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 8,
@@ -90,7 +283,15 @@ capitolo("R1", [
 "<p>$0{,}9^{\\,t}&lt;\\frac14$. Passando ai logaritmi: $t\\log0{,}9&lt;\\log\\frac14$. Poiché $\\log0{,}9&lt;0$, dividendo il verso si inverte: $t&gt;\\frac{\\log(1/4)}{\\log0{,}9}\\approx13{,}16$. Quindi dopo $14$ anni.</p>"
 ],
 "sec": 3,
-"id": "R1-8"
+"id": "R1-8",
+"q": [
+{
+"t": "num",
+"r": "14",
+"p": "anni:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 9,
@@ -101,7 +302,20 @@ capitolo("R1", [
 "<p>(b) $\\frac{3(x+4)-x}{x(x+4)}=\\frac{2(x+6)}{x(x+4)}&lt;0$. Gli zeri sono $-6$, $-4$, $0$; dalla tabella dei segni: $x&lt;-6$ oppure $-4&lt;x&lt;0$.</p>"
 ],
 "sec": 4,
-"id": "R1-9"
+"id": "R1-9",
+"q": [
+{
+"t": "set",
+"r": "]2, 7]",
+"p": "(a)"
+},
+{
+"t": "set",
+"r": "]-inf, -6[ U ]-4, 0[",
+"p": "(b)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 10,
@@ -111,7 +325,32 @@ capitolo("R1", [
 "<p>Per $x=0$ la conclusione dello studente è soddisfatta, ma $\\frac1{0-1}=-1&lt;2$. L'errore: per $x&lt;1$ il fattore $x-1$ è negativo e il verso si inverte. Correttamente: $\\frac{1-2(x-1)}{x-1}=\\frac{3-2x}{x-1}\\ge0$, quindi $1&lt;x\\le\\frac32$.</p>"
 ],
 "sec": 4,
-"id": "R1-10"
+"id": "R1-10",
+"q": [
+{
+"t": "mc",
+"p": "Un valore che smentisce lo studente:",
+"o": [
+"$x=0$: soddisfa $x\\le\\frac32$, ma $\\frac1{0-1}=-1&lt;2$",
+"$x=\\frac32$",
+"$x=\\frac54$",
+"$x=1{,}2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "La soluzione corretta:",
+"o": [
+"$1&lt;x\\le\\frac32$",
+"$x\\le\\frac32$",
+"$x\\ge\\frac32$",
+"$1\\le x\\le\\frac32$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 11,
@@ -121,7 +360,15 @@ capitolo("R1", [
 "<p>$\\frac{(x-2)(x+2)}{(x-1)(x-5)}\\le0$. Zeri del numeratore: $\\pm2$, inclusi; zeri del denominatore: $1$ e $5$, esclusi. Dalla tabella dei segni: $-2\\le x&lt;1$ oppure $2\\le x&lt;5$.</p>"
 ],
 "sec": 4,
-"id": "R1-11"
+"id": "R1-11",
+"q": [
+{
+"t": "set",
+"r": "[-2, 1[ U [2, 5[",
+"p": "soluzioni:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -132,7 +379,32 @@ capitolo("R1", [
 "<p>(b) Primo sistema: $x+1&lt;0$ e $2x+6\\ge0$, cioè $-3\\le x&lt;-1$. Secondo sistema: $x\\ge-1$ e $2x+6\\ge x^2+2x+1$, cioè $x^2\\le5$: $-1\\le x\\le\\sqrt5$. Unione: $-3\\le x\\le\\sqrt5$.</p>"
 ],
 "sec": 5,
-"id": "R1-12"
+"id": "R1-12",
+"q": [
+{
+"t": "mc",
+"p": "(a) $\\sqrt{x+5}&lt;x-1$:",
+"o": [
+"$x&gt;4$",
+"$x&lt;-1$ oppure $x&gt;4$",
+"$x&gt;1$",
+"$-5\\le x&lt;-1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\sqrt{2x+6}\\ge x+1$:",
+"o": [
+"$-3\\le x\\le\\sqrt5$",
+"$-1\\le x\\le\\sqrt5$",
+"$-\\sqrt5\\le x\\le\\sqrt5$",
+"$x\\ge-3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -142,7 +414,15 @@ capitolo("R1", [
 "<p>Primo sistema: $x-2&lt;0$ e $x^2\\ge16$, cioè $x\\le-4$. Secondo sistema: $x\\ge2$ e $x^2-16&gt;x^2-4x+4$, cioè $x&gt;5$. Soluzione: $x\\le-4$ oppure $x&gt;5$. Chi dimentica il primo sistema perde tutta la semiretta $x\\le-4$.</p>"
 ],
 "sec": 5,
-"id": "R1-13"
+"id": "R1-13",
+"q": [
+{
+"t": "set",
+"r": "]-inf, -4] U ]5, +inf[",
+"p": "soluzioni:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 14,
@@ -152,7 +432,15 @@ capitolo("R1", [
 "<p>$\\sin^2x\\le\\frac12$, cioè $|\\sin x|\\le\\frac{\\sqrt2}2$: $-\\frac{\\sqrt2}2\\le\\sin x\\le\\frac{\\sqrt2}2$. In $[0,2\\pi]$: $0\\le x\\le\\frac\\pi4$,  $\\frac{3\\pi}4\\le x\\le\\frac{5\\pi}4$,  $\\frac{7\\pi}4\\le x\\le2\\pi$.</p>"
 ],
 "sec": 6,
-"id": "R1-14"
+"id": "R1-14",
+"q": [
+{
+"t": "set",
+"r": "[0, pi/4] U [3pi/4, 5pi/4] U [7pi/4, 2pi]",
+"p": "in $[0,2\\pi]$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 15,
@@ -162,7 +450,21 @@ capitolo("R1", [
 "<p>$\\cos x\\,(\\cos x-1)\\ge0$. Poiché $\\cos x-1\\le0$ sempre, serve $\\cos x\\le0$ oppure $\\cos x=1$. Soluzione: $\\frac\\pi2\\le x\\le\\frac{3\\pi}2$, più i punti isolati $x=0$ e $x=2\\pi$.</p>"
 ],
 "sec": 6,
-"id": "R1-15"
+"id": "R1-15",
+"q": [
+{
+"t": "mc",
+"p": "$\\cos^2x-\\cos x\\ge0$ in $[0,2\\pi]$:",
+"o": [
+"$\\{0\\}\\cup\\bigl[\\frac\\pi2,\\frac{3\\pi}2\\bigr]\\cup\\{2\\pi\\}$",
+"$\\bigl[\\frac\\pi2,\\frac{3\\pi}2\\bigr]$",
+"$\\bigl[0,\\frac\\pi2\\bigr]\\cup\\bigl[\\frac{3\\pi}2,2\\pi\\bigr]$",
+"$[0,2\\pi]$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 16,
@@ -173,7 +475,20 @@ capitolo("R1", [
 "<p>(b) Per l'arcoseno, solo sul suo argomento: $-1\\le\\frac{x+1}3\\le1$, cioè $-4\\le x\\le2$. Per la frazione: $x\\ne\\pm2$. Dominio: $-4\\le x&lt;-2$ oppure $-2&lt;x&lt;2$.</p>"
 ],
 "sec": 6,
-"id": "R1-16"
+"id": "R1-16",
+"q": [
+{
+"t": "set",
+"r": "]1, 4[",
+"p": "(a) dominio di $f$:"
+},
+{
+"t": "set",
+"r": "[-4, -2[ U ]-2, 2[",
+"p": "(b) dominio di $g$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 17,
@@ -185,7 +500,43 @@ capitolo("R1", [
 "<p>(c) $a_nb_n=\\frac n{\\sqrt n}=\\sqrt n\\to+\\infty$: limite $+\\infty$. La stessa forma $1^\\infty$ dà tre risultati diversi.</p>"
 ],
 "sec": 7,
-"id": "R1-17"
+"id": "R1-17",
+"q": [
+{
+"t": "mc",
+"p": "(a) $\\bigl(1-\\frac1{2n}\\bigr)^n$:",
+"o": [
+"$\\frac1{\\sqrt e}$",
+"$1$",
+"$\\sqrt e$",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\bigl(1+\\frac1{n^3}\\bigr)^{n^2}$:",
+"o": [
+"$1$",
+"$e$",
+"$+\\infty$",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $\\bigl(1+\\frac1{\\sqrt n}\\bigr)^n$:",
+"o": [
+"$+\\infty$",
+"$e$",
+"$1$",
+"$\\sqrt e$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 18,
@@ -195,7 +546,15 @@ capitolo("R1", [
 "<p>$\\frac{n+3}{n+1}=1+\\frac2{n+1}$, quindi $a_n=\\frac2{n+1}$, $b_n=2n$ e $a_nb_n=\\frac{4n}{n+1}\\to4$. Limite: $e^4$.</p>"
 ],
 "sec": 7,
-"id": "R1-18"
+"id": "R1-18",
+"q": [
+{
+"t": "num",
+"r": "e^4",
+"p": "il limite:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 19,
@@ -206,7 +565,32 @@ capitolo("R1", [
 "<p>(b) $\\sqrt n\\,(e^{1/n}-1)=\\frac{e^{1/n}-1}{1/n}\\cdot\\frac1{\\sqrt n}\\to1\\cdot0=0$. Sono diversi: $\\infty\\cdot0$ è indeterminata.</p>"
 ],
 "sec": 7,
-"id": "R1-19"
+"id": "R1-19",
+"q": [
+{
+"t": "mc",
+"p": "(a) $n\\log\\bigl(1+\\frac2n\\bigr)\\to$",
+"o": [
+"$2$",
+"$1$",
+"$0$",
+"$\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\sqrt n\\,\\bigl(e^{1/n}-1\\bigr)\\to$",
+"o": [
+"$0$",
+"$1$",
+"$2$",
+"$\\infty$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 20,
@@ -218,7 +602,25 @@ capitolo("R1", [
 "<p>(c) $\\frac{\\log(1+x^2)}{x^2}\\cdot\\frac{x^2}{1-\\cos x}\\to1\\cdot2=2$.</p>"
 ],
 "sec": 8,
-"id": "R1-20"
+"id": "R1-20",
+"q": [
+{
+"t": "num",
+"r": "5/2",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "3",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(c)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 21,
@@ -230,7 +632,43 @@ capitolo("R1", [
 "<p>(c) $\\frac{1-\\cos x}{x^2}\\cdot\\frac{2x}{\\sin2x}\\cdot\\frac12\\to\\frac12\\cdot1\\cdot\\frac12=\\frac14$.</p>"
 ],
 "sec": 8,
-"id": "R1-21"
+"id": "R1-21",
+"q": [
+{
+"t": "mc",
+"p": "(a) $\\lim_{x\\to0}\\frac{\\sqrt[3]{1+x}-1}{\\sin2x}$:",
+"o": [
+"$\\frac{1}{6}$",
+"$\\frac{1}{3}$",
+"$\\frac{2}{3}$",
+"$0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $\\lim_{x\\to+\\infty}x\\sin\\frac2x$:",
+"o": [
+"$2$",
+"$0$",
+"$1$",
+"$\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $\\lim_{x\\to0}\\frac{1-\\cos x}{x\\sin2x}$:",
+"o": [
+"$\\frac{1}{4}$",
+"$\\frac{1}{2}$",
+"$1$",
+"$0$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 22,
@@ -241,7 +679,32 @@ capitolo("R1", [
 "<p>(b) Con $t=\\frac1x\\to0^+$: $\\frac{\\sin t}t\\to1$.</p>"
 ],
 "sec": 8,
-"id": "R1-22"
+"id": "R1-22",
+"q": [
+{
+"t": "mc",
+"p": "(a) Il valore corretto di $\\lim_{x\\to0}\\frac{e^{2x}-1}x$:",
+"o": [
+"$2$",
+"$0$",
+"$1$",
+"$\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) Il valore corretto di $\\lim_{x\\to+\\infty}x\\sin\\frac1x$:",
+"o": [
+"$1$",
+"$0$",
+"$\\infty$",
+"$2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 23,
@@ -251,7 +714,15 @@ capitolo("R1", [
 "<p>$f(2)=-2$, $f'(x)=2x-3$, $f'(2)=1$: $y=-2+(x-2)$, cioè $y=x-4$.</p>"
 ],
 "sec": 9,
-"id": "R1-23"
+"id": "R1-23",
+"q": [
+{
+"t": "expr",
+"r": "x-4",
+"p": "$y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 24,
@@ -261,7 +732,21 @@ capitolo("R1", [
 "<p>$f'(x)=2e^{2x}=4$ dà $e^{2x_0}=2$, cioè $x_0=\\frac{\\log2}2$, e $f(x_0)=2$. Tangente: $y=2+4\\bigl(x-\\frac{\\log2}2\\bigr)$, cioè $y=4x+2-2\\log2$.</p>"
 ],
 "sec": 9,
-"id": "R1-24"
+"id": "R1-24",
+"q": [
+{
+"t": "mc",
+"p": "La tangente parallela a $y=4x+1$:",
+"o": [
+"$y=4x+2-2\\log2$",
+"$y=4x+2$",
+"$y=4x+1$",
+"$y=4x+2-\\log2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 25,
@@ -271,7 +756,15 @@ capitolo("R1", [
 "<p>$f'(x)=\\frac1{2\\sqrt{x+1}}=\\frac16$ dà $\\sqrt{x_0+1}=3$, cioè $x_0=8$, e $f(8)=3$. Tangente: $y=3+\\frac16(x-8)$, cioè $y=\\frac x6+\\frac53$.</p>"
 ],
 "sec": 9,
-"id": "R1-25"
+"id": "R1-25",
+"q": [
+{
+"t": "expr",
+"r": "x/6+5/3",
+"p": "$y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 26,
@@ -281,7 +774,21 @@ capitolo("R1", [
 "<p>$f'(x)=e^{-x}-xe^{-x}=(1-x)e^{-x}=0$ per $x_0=1$; $f(1)=\\frac1e$. Tangente orizzontale: $y=\\frac1e$, nel punto $\\bigl(1,\\frac1e\\bigr)$.</p>"
 ],
 "sec": 9,
-"id": "R1-26"
+"id": "R1-26",
+"q": [
+{
+"t": "mc",
+"p": "La tangente orizzontale:",
+"o": [
+"$y=\\frac1e$, nel punto $\\bigl(1,\\frac1e\\bigr)$",
+"$y=0$, nel punto $(0,0)$",
+"$y=e$, nel punto $(1,e)$",
+"$y=1$, nel punto $(1,1)$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 27,
@@ -291,7 +798,20 @@ capitolo("R1", [
 "<p>Dominio: $x\\ne1$. $\\lim_{x\\to1^\\pm}f(x)=\\pm\\infty$: asintoto verticale $x=1$. Per $x\\to\\pm\\infty$ il limite è $\\pm\\infty$; $m=\\lim\\frac{2x^2+1}{x^2-x}=2$, $q=\\lim\\Bigl(\\frac{2x^2+1}{x-1}-2x\\Bigr)=\\lim\\frac{2x+1}{x-1}=2$. Asintoto obliquo $y=2x+2$ sia a $+\\infty$ sia a $-\\infty$.</p>"
 ],
 "sec": 10,
-"id": "R1-27"
+"id": "R1-27",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "asintoto verticale $x=$"
+},
+{
+"t": "expr",
+"r": "2x+2",
+"p": "asintoto obliquo $y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 28,
@@ -301,7 +821,21 @@ capitolo("R1", [
 "<p>Dominio: $x&gt;0$, $x\\ne1$. Per $x\\to0^+$: $\\log x\\to-\\infty$ e $x-1\\to-1$, quindi $f\\to+\\infty$: asintoto verticale $x=0$ (da destra). Per $x\\to1$: con $t=x-1\\to0$, $\\frac{\\log(1+t)}t\\to1$. Il limite è finito, quindi in $x=1$ c'è una discontinuità eliminabile e <em>nessun</em> asintoto. Per $x\\to+\\infty$: $f\\to0$, asintoto orizzontale $y=0$.</p>"
 ],
 "sec": 10,
-"id": "R1-28"
+"id": "R1-28",
+"q": [
+{
+"t": "mc",
+"p": "Asintoti e discontinuità di $\\frac{\\log x}{x-1}$:",
+"o": [
+"asintoto verticale $x=0$, discontinuità eliminabile in $x=1$, asintoto orizzontale $y=0$",
+"asintoti verticali $x=0$ e $x=1$, asintoto orizzontale $y=0$",
+"asintoto verticale $x=1$, asintoto orizzontale $y=1$",
+"asintoto verticale $x=0$, discontinuità di salto in $x=1$, nessun asintoto orizzontale"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 29,
@@ -311,7 +845,20 @@ capitolo("R1", [
 "<p>Dominio: $x\\le-4$ oppure $x\\ge0$; non ci sono asintoti verticali. Ricordate che $\\sqrt{x^2}=|x|$. Per $x\\to+\\infty$: $m=\\lim\\frac{\\sqrt{x^2+4x}}x=1$, $q=\\lim\\bigl(\\sqrt{x^2+4x}-x\\bigr)=\\lim\\frac{4x}{\\sqrt{x^2+4x}+x}=2$: asintoto $y=x+2$. Per $x\\to-\\infty$: $\\sqrt{x^2+4x}=|x|\\sqrt{1+4/x}=-x\\sqrt{1+4/x}$, quindi $m=-1$, e $q=\\lim\\bigl(\\sqrt{x^2+4x}+x\\bigr)=\\lim\\frac{4x}{\\sqrt{x^2+4x}-x}=-2$: asintoto $y=-x-2$.</p>"
 ],
 "sec": 10,
-"id": "R1-29"
+"id": "R1-29",
+"q": [
+{
+"t": "expr",
+"r": "x+2",
+"p": "per $x\\to+\\infty$: $y=$"
+},
+{
+"t": "expr",
+"r": "-x-2",
+"p": "per $x\\to-\\infty$: $y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 30,
@@ -321,7 +868,32 @@ capitolo("R1", [
 "<p>Continuità: $\\lim_{x\\to0^-}(ax+b)=b$ deve valere $e^0=1$, quindi $b=1$ (con $a$ qualsiasi). Derivabilità: inoltre $a=(e^{2x})'\\big|_{x=0}=2$. Quindi $a=2$, $b=1$.</p>"
 ],
 "sec": 11,
-"id": "R1-30"
+"id": "R1-30",
+"q": [
+{
+"t": "mc",
+"p": "Continua in $0$ per:",
+"o": [
+"$b=1$, con $a$ qualsiasi",
+"$a=2$, $b=1$",
+"$b=0$, con $a$ qualsiasi",
+"$a=1$, $b=1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Derivabile in $0$ per:",
+"o": [
+"$a=2$, $b=1$",
+"$a=1$, $b=1$",
+"$a=2$, $b=0$",
+"$a=1$, $b=2$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 31,
@@ -331,7 +903,20 @@ capitolo("R1", [
 "<p>Continuità: $1+a=b\\log1+3=3$, quindi $a=2$. Derivate: a sinistra $2x\\big|_{x=1}=2$, a destra $\\frac bx\\big|_{x=1}=b$. Quindi $b=2$.</p>"
 ],
 "sec": 11,
-"id": "R1-31"
+"id": "R1-31",
+"q": [
+{
+"t": "num",
+"r": "2",
+"p": "$a=$"
+},
+{
+"t": "num",
+"r": "2",
+"p": "$b=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 32,
@@ -341,7 +926,21 @@ capitolo("R1", [
 "<p>La continuità richiede $1=a$. Con $a=1$ la derivata sinistra è $2$ e quella destra è $1$: sono diverse. Quindi non esiste nessun valore di $a$: per $a=1$ la funzione è continua ma non derivabile, per $a\\ne1$ non è nemmeno continua.</p>"
 ],
 "sec": 11,
-"id": "R1-32"
+"id": "R1-32",
+"q": [
+{
+"t": "mc",
+"p": "Esiste $a$ per cui $f$ è derivabile in $x=1$?",
+"o": [
+"no: la continuità richiede $a=1$, ma con $a=1$ le derivate sono $2$ e $1$",
+"sì, $a=1$",
+"sì, $a=2$",
+"no: $f$ non è mai continua in $x=1$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 33,
@@ -353,6 +952,19 @@ capitolo("R1", [
 "<p>(c) $b=2$ e $a\\ne\\frac14$.</p>"
 ],
 "sec": 11,
-"id": "R1-33"
+"id": "R1-33",
+"q": [
+{
+"t": "num",
+"r": "2",
+"p": "(a) continua per $b=$"
+},
+{
+"t": "num",
+"r": "1/4",
+"p": "(b) derivabile per $a=$"
+}
+],
+"mode": "scritta"
 }
 ]);
