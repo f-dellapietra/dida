@@ -1,18 +1,19 @@
 % !TEX root =esercizi.tex
 % ---------------------------------------------------------------------
-% Scheda 10: Lezioni 28--30 (vettori, prodotto scalare e vettoriale,
+% Scheda 10: Lezioni 28--31 (la prima ora di L31: rango, Rouche'-Capelli) (vettori, prodotto scalare e vettoriale,
 % rette nello spazio; piani, matrici e trasformazioni del piano;
 % determinante, inversa, sistemi e teorema di Cramer). Esercizi nuovi,
 % diversi da quelli degli appunti; tutti i risultati sono verificati
 % con sympy.
 % ---------------------------------------------------------------------
-\chapter{Lezioni 28--30 (30 novembre -- 4 dicembre 2026)}
+\chapter{Lezioni 28--31 (30 novembre -- 9 dicembre 2026)}
 
 \begin{vuoto}[Argomenti svolti]{}
 \begin{itemize}
 \item[\bul] \textbf{Lezione 28 --- Vettori, prodotto scalare e vettoriale}. Vettori nel piano e nello spazio, componenti, somma e prodotto per un numero; modulo, distanza, punto medio; prodotto scalare e angolo fra due vettori ($u\cdot v=|u|\,|v|\cos\theta$), ortogonalità, proiezione; prodotto vettoriale (definizione geometrica, proprietà, formula in componenti). Rette nello spazio: per un punto con un vettore direttore, per due punti; equazioni parametriche e cartesiane.
 \item[\bul] \textbf{Lezione 29 --- Piani, matrici, trasformazioni del piano}. Piano per un punto con un vettore normale, piano per tre punti; retta intersezione di due piani. Matrici: somma, prodotto, trasposta, matrici diagonali e identità; le matrici come trasformazioni del piano.
 \item[\bul] \textbf{Lezione 30 --- Determinante, inversa, Cramer}. Determinante (sviluppo secondo una riga o una colonna); inversa di una matrice $2\times2$; sistemi $n\times n$ e teorema di Cramer, casi in cui si applica e in cui no; la riduzione a scala come metodo alternativo.
+\item[\bul] \textbf{Lezione 31 (prima ora) --- Rango e teorema di Rouché--Capelli}. Rango di una matrice con i minori; teorema degli orlati (enunciato); teorema di Rouché--Capelli, con esempi: si tengono le equazioni delle righe di un minore non nullo di ordine massimo e si cancellano le altre.
 \end{itemize}
 \end{vuoto}
 
@@ -24,7 +25,9 @@ Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (
 \textbf{Retta}: $P=P_0+t\,v$; cartesiane $\frac{x-x_0}a=\frac{y-y_0}b=\frac{z-z_0}c$ con $v=(a,b,c)$. \textbf{Piano}: $ax+by+cz=d$, normale $n=(a,b,c)$.\\[2pt]
 \textbf{Matrici}: prodotto righe per colonne, $(m\times n)(n\times k)=m\times k$, e in generale $AB\ne BA$. Le colonne di una matrice $2\times2$ sono le immagini di $e_1$ ed $e_2$.\\[2pt]
 \textbf{Determinante}: $\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc$; $3\times3$: sviluppo secondo una riga o colonna, segni a scacchiera. \ $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ se $ad-bc\ne0$.\\[2pt]
-\textbf{Cramer}: $n$ equazioni in $n$ incognite: una sola soluzione $\iff\det A\ne0$, e $x_i=\frac{\det A_i}{\det A}$ ($A_i$: la colonna $i$ sostituita dai termini noti). Se $\det A=0$ il sistema può essere impossibile o avere infinite soluzioni.
+\textbf{Cramer}: $n$ equazioni in $n$ incognite: una sola soluzione $\iff\det A\ne0$, e $x_i=\frac{\det A_i}{\det A}$ ($A_i$: la colonna $i$ sostituita dai termini noti). Se $\det A=0$ il sistema può essere impossibile o avere infinite soluzioni.\\[2pt]
+\textbf{Rango}: l'ordine massimo di un minore con determinante $\ne0$. \textbf{Orlati}: se $M$ di ordine $r$ ha $\det M\ne0$ e tutti i minori ottenuti aggiungendo a $M$ una riga e una colonna sono nulli, il rango è $r$.\\[2pt]
+\textbf{Rouché--Capelli}: $A\,x=b$ ($m$ incognite) ha soluzioni $\iff\operatorname{rk}A=\operatorname{rk}(A|b)=r$; sono infinite, con $m-r$ parametri, se $r<m$. Si tengono le $r$ equazioni delle righe di un minore non nullo di ordine $r$; le incognite fuori dalle sue colonne sono i parametri.
 \end{vuoto}
 
 %-------------------------------------------------------------------
@@ -146,5 +149,33 @@ Dire se si può applicare il teorema di Cramer e, se non si può, risolvere il s
 Risolvere con la riduzione a scala: \ $x+y+2z=4$, \ $2x+3y+3z=9$, \ $x+2y+z=5$. Si poteva usare Cramer?
 \end{esercizio}
 \risp{Sottraendo il doppio della prima alla seconda e la prima alla terza: $y-z=1$ e $y-z=1$; la terza riga diventa nulla. Restano due equazioni in tre incognite: $z$ libero, $y=1+z$, $x=4-y-2z=3-3z$. Infinite soluzioni (una retta). Cramer no: $\det A=0$.}
+
+%-------------------------------------------------------------------
+\section{Rango e teorema di Rouché--Capelli (L31)}
+
+\begin{esercizio}[\liv{1}]
+Calcolare il rango con il teorema degli orlati: $\begin{pmatrix}1&-1&2&0\\2&-2&4&1\\1&-1&2&1\end{pmatrix}$.
+\end{esercizio}
+\risp{Il minore $(1)$ è non nullo. Fra i suoi orlati con le righe $1$, $2$: colonne $1,2$: $-2+2=0$; colonne $1,3$: $4-4=0$; colonne $1,4$: $\begin{vmatrix}1&0\\2&1\end{vmatrix}=1\ne0$. Gli orlati di questo minore (riga $3$ e colonna $2$ o $3$) sono $\begin{vmatrix}1&-1&0\\2&-2&1\\1&-1&1\end{vmatrix}=0$ e $\begin{vmatrix}1&2&0\\2&4&1\\1&2&1\end{vmatrix}=0$ (due colonne proporzionali): il rango è $2$. (La terza riga è la seconda meno la prima.)}
+
+\begin{esercizio}[\liv{2}]
+Calcolare il rango di $\begin{pmatrix}1&k&1\\k&1&1\\1&1&k\end{pmatrix}$ al variare di $k$.
+\end{esercizio}
+\risp{$\det=-(k-1)^2(k+2)$. Per $k\ne1,-2$ il rango è $3$. Per $k=1$ tutti gli elementi valgono $1$: rango $1$. Per $k=-2$ il minore $\begin{vmatrix}1&-2\\-2&1\end{vmatrix}=-3\ne0$: rango $2$.}
+
+\begin{esercizio}[\liv{2}]
+Dire con Rouché--Capelli se il sistema $x+y+z=1$, $2x+2y+2z=2$, $x-y+z=3$ ha soluzioni e quanti parametri ci sono; poi risolverlo tenendo le equazioni delle righe di un minore non nullo. Quali equazioni si tengono?
+\end{esercizio}
+\risp{Le prime due righe di $A$ sono proporzionali, e anche in $(A|b)$ ($2=2\cdot1$). Un minore non nullo di ordine $2$ è $\begin{vmatrix}1&1\\1&-1\end{vmatrix}=-2$, con le righe $1$ e $3$ e le colonne di $x$, $y$; gli orlati ($\det A$ e quello con i termini noti) sono nulli perché contengono due righe proporzionali. Quindi $\operatorname{rk}A=\operatorname{rk}(A|b)=2$, un parametro. Si tengono la prima e la \emph{terza} equazione e si cancella la seconda; $z$ è il parametro: $x+y=1-z$, $x-y=3-z$, cioè $x=2-z$, $y=-1$.}
+
+\begin{esercizio}[\liv{2}]
+Per quali $k$ il sistema di tre equazioni in due incognite $x+y=2$, $x-y=0$, $2x+y=k$ ha soluzioni? Si può usare Cramer?
+\end{esercizio}
+\risp{Cramer no: il sistema non è quadrato. $\operatorname{rk}A=2$ (il minore delle prime due righe vale $-2$). L'unico orlato in $(A|b)$ è $\begin{vmatrix}1&1&2\\1&-1&0\\2&1&k\end{vmatrix}=6-2k$: per $k\ne3$ il rango di $(A|b)$ è $3$ e il sistema è impossibile; per $k=3$ i ranghi sono $2=m$, una sola soluzione: si tengono le prime due equazioni, $x=y=1$.}
+
+\begin{esercizio}[\liv{3}]
+Discutere con Rouché--Capelli, al variare di $k$, il sistema $x+ky+z=1$, $kx+y+z=1$, $x+y+kz=1$, e risolverlo quando ha infinite soluzioni.
+\end{esercizio}
+\risp{$\det A=-(k-1)^2(k+2)$. Per $k\ne1,-2$: una sola soluzione (Cramer), per simmetria $x=y=z=\frac1{k+2}$. Per $k=1$: le tre equazioni coincidono, $\operatorname{rk}A=\operatorname{rk}(A|b)=1$, due parametri: $x=1-y-z$. Per $k=-2$: $\operatorname{rk}A=2$; sommando le tre equazioni si ottiene $0=3$, quindi $\operatorname{rk}(A|b)=3$ e il sistema è impossibile.}
 
 \stampasoluzioni
