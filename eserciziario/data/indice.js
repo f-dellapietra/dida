@@ -2012,8 +2012,8 @@ window.INDICE = {
 12,
 5
 ],
-"auto": 0,
-"mc": 0,
+"auto": 24,
+"mc": 12,
 "intro": [
 {
 "k": "box",

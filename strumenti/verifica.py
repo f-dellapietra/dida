@@ -93,6 +93,14 @@ def uguali(a, b, tol=None):
     d = sp.simplify(a - b)
     if d == 0:
         return True
+    if d.free_symbols:
+        # campionamento: tutti i punti in cui la differenza è reale devono darla nulla
+        valori = []
+        for q in (0.37, 0.93, 1.27, 2.13, 3.33, 5.77):
+            w = sp.N(d.subs({s: q for s in d.free_symbols}), 30)
+            if w.is_real:
+                valori.append(abs(float(w)))
+        return len(valori) >= 3 and max(valori) < 1e-10
     try:
         return abs(complex(sp.N(d, 30))) < 1e-10
     except (TypeError, ValueError):

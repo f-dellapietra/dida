@@ -67,21 +67,25 @@
     if (opz.cost) s = String(s).replace(/\s*\+\s*[cCkK]\s*$/, "");
     var fs = math.compile(normalizza(togliUguale(s)).replace(/\binf\b/g, "Infinity"));
     var fa = math.compile(normalizza(atteso));
-    var diffs = [], validi = 0;
-    for (var i = 0; i < (opz.punti || PUNTI).length; i++) {
-      var sc = { e: Math.E, pi: Math.PI }; sc[v] = (opz.punti || PUNTI)[i];
+    var punti = opz.punti || PUNTI, cop = [];
+    for (var i = 0; i < punti.length; i++) {
+      var sc = { e: Math.E, pi: Math.PI }; sc[v] = punti[i];
       var a, b;
       try { a = num(fa.evaluate(sc)); } catch (e) { continue; }
-      if (!isFinite(a)) continue;
+      if (!isFinite(a) || Math.abs(a) > 1e12) continue;
       try { b = num(fs.evaluate(sc)); } catch (e) { return false; }
       if (!isFinite(b)) return false;
-      diffs.push(b - a); validi++;
+      cop.push([a, b]);
     }
-    if (validi < 3) throw new Error("punti insufficienti");
+    if (cop.length < 3) throw new Error("punti insufficienti");
+    function scala(c) { return Math.max(1, Math.abs(c[0]), Math.abs(c[1])); }
     if (opz.cost) {
-      return diffs.every(function (d) { return Math.abs(d - diffs[0]) <= 1e-6 * Math.max(1, Math.abs(diffs[0])); });
+      var d0 = cop[0][1] - cop[0][0];
+      return cop.every(function (c) {
+        return Math.abs((c[1] - c[0]) - d0) <= 1e-7 * Math.max(scala(c), scala(cop[0]));
+      });
     }
-    return diffs.every(function (d, k) { return Math.abs(d) <= 1e-6 * Math.max(1, Math.abs(diffs[k])); });
+    return cop.every(function (c) { return Math.abs(c[1] - c[0]) <= 1e-7 * scala(c); });
   }
   function num(v) {
     if (typeof v === "object" && v !== null && "re" in v) return Math.abs(v.im) > 1e-12 ? NaN : v.re;

@@ -633,7 +633,7 @@
       riga("pi greco, e, infinito", ["pi", "e", "e^x", "+inf", "-inf"], "") +
       riga("logaritmo naturale", ["log(x)", "ln(x)"], "<code>log</code> è il logaritmo naturale, come negli appunti; <code>log(8)/log(2)</code> per il logaritmo in base 2") +
       riga("funzioni", ["sin(x)", "sen(x)", "cos(2x)", "tan(x)", "tg(x)", "arctan(x)", "arctg(x)", "abs(x)", "|x|"], "<code>sin(x)^2</code> oppure <code>sen^2(x)</code> per il quadrato") +
-      riga("derivate e primitive", ["3x^2 e^x", "-cos(x)", "log(|x-1|)"], "per una primitiva la costante si può aggiungere o no: <code>x^2/2</code> e <code>x^2/2 + c</code> vanno bene tutte e due") +
+      riga("derivate e primitive", ["3x^2 e^x", "-cos(x)", "log(|x-1|)"], "per una primitiva la costante si può aggiungere o no: <code>x^2/2</code> e <code>x^2/2 + c</code> vanno bene tutte e due. Non dimenticate il valore assoluto nel logaritmo: la primitiva di <code>1/x</code> è <code>log(|x|)</code>") +
       riga("intervalli e insiemi di soluzioni", ["]1, 4[", "[0, +inf[", "]-inf, 2[ U ]2, +inf[", "(1, 4]", "{3}", "[1, 2] U {5}", "R", "vuoto"],
         "estremi esclusi con <code>]a, b[</code> oppure <code>(a, b)</code>; <code>U</code> per l'unione; per i decimali negli intervalli usate il punto") +
       riga("insiemi finiti di numeri", ["{1, -2}", "{0,5; 3}"], "l'ordine non conta; se scrivete i decimali con la virgola, separate gli elementi con <code>;</code>") +
