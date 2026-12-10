@@ -11,7 +11,30 @@ capitolo("8", [
 "<p>(d) $\\frac{\\frac13-1}2=-\\frac13=-\\frac1{c^2}$: $c=\\sqrt3$.</p>"
 ],
 "sec": 1,
-"id": "8-1"
+"id": "8-1",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) $c=$"
+},
+{
+"t": "num",
+"r": "1",
+"p": "(b) $c=$"
+},
+{
+"t": "num",
+"r": "log(e-1)",
+"p": "(c) $c=$"
+},
+{
+"t": "num",
+"r": "sqrt(3)",
+"p": "(d) $c=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 2,
@@ -23,7 +46,43 @@ capitolo("8", [
 "<p>(c) No: $f$ è continua e $f(-1)=f(1)=1$, ma non è derivabile in $0$ (cuspide); infatti $f'(x)=\\frac2{3\\sqrt[3]x}$ non si annulla mai, e la tesi è falsa.</p>"
 ],
 "sec": 1,
-"id": "8-2"
+"id": "8-2",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"sì, $c=\\frac\\pi2$",
+"sì, $c=\\frac\\pi4$",
+"sì, $c=0$",
+"no"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"sì, $c=3$",
+"sì, $c=1$ e $c=5$",
+"sì, $c=\\frac52$",
+"no"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"no: non è derivabile in $0$, e infatti $f'$ non si annulla mai",
+"sì, $c=0$",
+"no: $f(-1)\\ne f(1)$",
+"no: non è continua in $0$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 3,
@@ -33,7 +92,32 @@ capitolo("8", [
 "<p>Per Lagrange esiste $c\\in\\,]8,11[$ con $T'(c)=\\frac{21-12}{11-8}=3$. Serve che $T$ sia continua su $[8,11]$ e derivabile in $]8,11[$: è ragionevole per una temperatura.</p>"
 ],
 "sec": 1,
-"id": "8-3"
+"id": "8-3",
+"q": [
+{
+"t": "mc",
+"p": "Quale velocità di crescita è sicuramente raggiunta, e per quale teorema?",
+"o": [
+"$3^\\circ$C all'ora, per il teorema di Lagrange",
+"$9^\\circ$C all'ora, per il teorema di Lagrange",
+"$3^\\circ$C all'ora, per il teorema di Rolle",
+"nessuna velocità è garantita"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Quali ipotesi servono su $T$?",
+"o": [
+"$T$ continua su $[8,11]$ e derivabile in $]8,11[$",
+"$T$ crescente su $[8,11]$",
+"$T(8)=T(11)$",
+"$T$ derivabile due volte"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 4,
@@ -48,7 +132,40 @@ capitolo("8", [
 "<p>(f) $f'=1-2\\sin x$, nulla in $\\frac\\pi6$ e $\\frac{5\\pi}6$: massimo locale $\\frac\\pi6+\\sqrt3\\approx2{,}26$, minimo locale $\\frac{5\\pi}6-\\sqrt3\\approx0{,}89$, che è il minimo assoluto; il massimo assoluto è $2\\pi+2$, in $2\\pi$ (estremo dell'intervallo).</p>"
 ],
 "sec": 1,
-"id": "8-4"
+"id": "8-4",
+"q": [
+{
+"t": "tup",
+"r": "(1,3)",
+"p": "(a) i punti di massimo e di minimo locale: (massimo, minimo) $=$"
+},
+{
+"t": "num",
+"r": "1/e",
+"p": "(b) il massimo assoluto:"
+},
+{
+"t": "num",
+"r": "-2e",
+"p": "(c) il minimo assoluto:"
+},
+{
+"t": "num",
+"r": "-1/(2e)",
+"p": "(d) il minimo assoluto:"
+},
+{
+"t": "num",
+"r": "e",
+"p": "(e) il valore del minimo locale:"
+},
+{
+"t": "num",
+"r": "2pi+2",
+"p": "(f) il massimo assoluto su $[0,2\\pi]$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 5,
@@ -60,7 +177,32 @@ capitolo("8", [
 "<p>(c) $g=2\\sqrt x+\\frac1x-3$, $g(1)=0$, $g'=\\frac1{\\sqrt x}-\\frac1{x^2}=\\frac{x^{3/2}-1}{x^2}&gt;0$ per $x&gt;1$.</p>"
 ],
 "sec": 1,
-"id": "8-5"
+"id": "8-5",
+"q": [
+{
+"t": "mc",
+"p": "(b) Con $g(x)=\\arctan x-x+\\frac{x^3}3$:",
+"o": [
+"$g'(x)=\\frac{x^4}{1+x^2}\\ge0$",
+"$g'(x)=\\frac1{1+x^2}-1\\le0$",
+"$g'(x)=\\frac{x^2}{1+x^2}$",
+"$g'(x)=\\frac{-x^4}{1+x^2}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) La funzione da studiare:",
+"o": [
+"$g(x)=2\\sqrt x+\\frac1x-3$, con $g(1)=0$ e $g'(x)=\\frac{x^{3/2}-1}{x^2}&gt;0$ per $x&gt;1$",
+"$g(x)=2\\sqrt x+\\frac1x-3$, con $g(1)=0$ e $g'(x)=\\frac1{\\sqrt x}+\\frac1{x^2}$",
+"$g(x)=2\\sqrt x-\\frac1x-3$, con $g(1)=0$",
+"$g(x)=2\\sqrt x+\\frac1x-3$, con $g(0)=0$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 6,
@@ -72,7 +214,35 @@ capitolo("8", [
 "<p>(c) $f=x^3-3x$ ha massimo locale $2$ in $-1$ e minimo locale $-2$ in $1$: una soluzione per $|k|&gt;2$, due per $k=\\pm2$, tre per $|k|&lt;2$.</p>"
 ],
 "sec": 1,
-"id": "8-6"
+"id": "8-6",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) numero di soluzioni reali:"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(b) numero di soluzioni:"
+},
+{
+"t": "num",
+"r": "3",
+"p": "(c) numero di soluzioni per $k=1$:"
+},
+{
+"t": "num",
+"r": "2",
+"p": "(c) per $k=2$:"
+},
+{
+"t": "num",
+"r": "1",
+"p": "(c) per $k=5$:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 7,
@@ -82,7 +252,21 @@ capitolo("8", [
 "<p>La derivata di $f(x)=\\arctan x+\\arctan\\frac1x$ è $\\frac1{1+x^2}+\\frac1{1+\\frac1{x^2}}\\cdot\\bigl(-\\frac1{x^2}\\bigr)=\\frac1{1+x^2}-\\frac1{x^2+1}=0$. Sull'<em>intervallo</em> $]0,+\\infty[$ la funzione è costante, e vale $f(1)=\\frac\\pi4+\\frac\\pi4=\\frac\\pi2$. Su $]-\\infty,0[$ è costante anche lì, ma vale $f(-1)=-\\frac\\pi2$: il dominio non è un intervallo, e le due costanti sono diverse.</p>"
 ],
 "sec": 1,
-"id": "8-7"
+"id": "8-7",
+"q": [
+{
+"t": "mc",
+"p": "Per $x&lt;0$ la somma vale",
+"o": [
+"$-\\frac\\pi2$",
+"$\\frac\\pi2$",
+"$0$",
+"dipende da $x$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 8,
@@ -97,7 +281,40 @@ capitolo("8", [
 "<p>(f) Forma $0\\cdot\\infty$: $\\frac{\\log x}{1/x^2}$, e $\\frac{1/x}{-2/x^3}=-\\frac{x^2}2\\to0$.</p>"
 ],
 "sec": 2,
-"id": "8-8"
+"id": "8-8",
+"q": [
+{
+"t": "num",
+"r": "3",
+"p": "(a)"
+},
+{
+"t": "num",
+"r": "3",
+"p": "(b)"
+},
+{
+"t": "num",
+"r": "0",
+"p": "(c)"
+},
+{
+"t": "num",
+"r": "0",
+"p": "(d)"
+},
+{
+"t": "num",
+"r": "1/2",
+"p": "(e)"
+},
+{
+"t": "num",
+"r": "0",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 9,
@@ -111,7 +328,65 @@ capitolo("8", [
 "<p>(e) $\\frac{x-\\sin x}{x\\sin x}$, forma $\\frac00$: $\\frac{1-\\cos x}{\\sin x+x\\cos x}$, ancora $\\frac00$; poi $\\frac{\\sin x}{2\\cos x-x\\sin x}\\to0$.</p>"
 ],
 "sec": 2,
-"id": "8-9"
+"id": "8-9",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$\\frac13$",
+"$0$",
+"$1$",
+"$-\\frac13$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac13$",
+"$\\frac16$",
+"$0$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$1$",
+"$0$",
+"$e$",
+"non esiste"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$1$",
+"$0$",
+"$\\frac\\pi2$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$0$",
+"$1$",
+"$\\frac12$",
+"$+\\infty$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 10,
@@ -122,7 +397,31 @@ capitolo("8", [
 "<p>(b) La forma non è indeterminata ($\\frac01$): il teorema non si applica, e il limite è $0$.</p>"
 ],
 "sec": 2,
-"id": "8-10"
+"id": "8-10",
+"q": [
+{
+"t": "num",
+"r": "3",
+"p": "(a) il limite:"
+},
+{
+"t": "mc",
+"p": "(a) perché de l'Hôpital non aiuta:",
+"o": [
+"il rapporto delle derivate $\\frac{3+\\sin x}{1+\\cos x}$ non ha limite",
+"la forma non è indeterminata",
+"le funzioni non sono derivabili",
+"il rapporto delle derivate tende a $3$ ma più lentamente"
+],
+"k": 0
+},
+{
+"t": "num",
+"r": "0",
+"p": "(b) il limite giusto:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 11,
@@ -136,7 +435,35 @@ capitolo("8", [
 "<p>(e) $f''=\\frac{2(3x^2-1)}{(1+x^2)^3}$: convessa per $|x|&gt;\\frac1{\\sqrt3}$, concava per $|x|&lt;\\frac1{\\sqrt3}$; flessi in $\\pm\\frac1{\\sqrt3}$.</p>"
 ],
 "sec": 3,
-"id": "8-11"
+"id": "8-11",
+"q": [
+{
+"t": "fin",
+"r": "{2}",
+"p": "(a) i punti di flesso:"
+},
+{
+"t": "fin",
+"r": "{0, 2}",
+"p": "(b)"
+},
+{
+"t": "fin",
+"r": "{2}",
+"p": "(c)"
+},
+{
+"t": "fin",
+"r": "{0}",
+"p": "(d)"
+},
+{
+"t": "fin",
+"r": "{-1/sqrt(3), 1/sqrt(3)}",
+"p": "(e)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 12,
@@ -149,7 +476,54 @@ capitolo("8", [
 "<p>(d) Vero: $f''\\ge0$ vuol dire che $f'$ è crescente, quindi $f'\\le0$ per $x&lt;0$ e $f'\\ge0$ per $x&gt;0$: $f$ decresce fino a $0$ e poi cresce.</p>"
 ],
 "sec": 3,
-"id": "8-12"
+"id": "8-12",
+"q": [
+{
+"t": "mc",
+"p": "(a) Se $f''(x_0)=0$, in $x_0$ c'è un flesso.",
+"o": [
+"Falso: $x^4$ ha $f''(0)=0$ ed è convessa",
+"Vero: è la definizione di flesso",
+"Vero, se $f$ è un polinomio",
+"Falso: in un flesso $f''$ non è definita"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $x^5$ ha un flesso in $0$.",
+"o": [
+"Vero: $f''=20x^3$ cambia segno in $0$",
+"Falso: $f''(0)=0$ ma $f'''(0)=0$",
+"Falso: $0$ è un punto di minimo",
+"Vero: $f'(0)=0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $|x|$ è convessa su $\\mathbb R$.",
+"o": [
+"Vero: il grafico non sta mai sopra le corde",
+"Falso: non è derivabile in $0$",
+"Vero: $f''(x)\\ge0$ per ogni $x$",
+"Falso: è concava per $x&lt;0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) Se $f''\\ge0$ su $\\mathbb R$ e $f'(0)=0$, allora $0$ è un punto di minimo assoluto.",
+"o": [
+"Vero: $f'$ è crescente, quindi $f'\\le0$ prima di $0$ e $f'\\ge0$ dopo",
+"Falso: potrebbe essere un flesso",
+"Falso: è solo un minimo locale",
+"Vero, ma solo se $f''(0)&gt;0$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 13,
@@ -159,7 +533,20 @@ capitolo("8", [
 "<p>$f''=12x^2+2a$. Se $a\\ge0$, $f''\\ge0$ ovunque: convessa. Se $a&lt;0$, $f''&lt;0$ per $|x|&lt;\\sqrt{-a/6}$: flessi in $\\pm\\sqrt{-a/6}$.</p>"
 ],
 "sec": 3,
-"id": "8-13"
+"id": "8-13",
+"q": [
+{
+"t": "set",
+"r": "[0, +inf[",
+"p": "i valori di $a$ per cui $f$ è convessa su $\\mathbb R$:"
+},
+{
+"t": "fin",
+"r": "{-1, 1}",
+"p": "per $a=-6$, i punti di flesso:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 14,
@@ -172,7 +559,54 @@ capitolo("8", [
 "<p>(d) dispari; $f'=\\frac{x^2-1}{x^2+1}$: massimo locale $\\frac\\pi2-1$ in $-1$, minimo locale $1-\\frac\\pi2$ in $1$; $f''=\\frac{4x}{(1+x^2)^2}$: flesso in $0$; asintoti obliqui $y=x-\\pi$ per $x\\to+\\infty$ e $y=x+\\pi$ per $x\\to-\\infty$; zeri $0$ e $\\pm x_0$, con $x_0\\in\\,]2,3[$ (teorema degli zeri).</p>"
 ],
 "sec": 4,
-"id": "8-14"
+"id": "8-14",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"massimo locale $4$ in $0$, minimo locale $0$ in $2$, flesso in $(1,2)$",
+"massimo locale $4$ in $0$, minimo locale $0$ in $2$, nessun flesso",
+"minimo locale $4$ in $0$, massimo locale $0$ in $2$",
+"massimo assoluto $4$ in $0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"minimo assoluto $-\\frac14$ in $-1$; asintoti $x=1$ e $y=0$",
+"minimo assoluto $-\\frac14$ in $-1$; asintoti $x=1$ e $y=1$",
+"massimo assoluto $-\\frac14$ in $-1$; asintoto $x=1$",
+"nessun estremo; asintoti $x=1$ e $y=0$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"minimo locale $e$ in $1$; asintoti $x=0$ e, a sinistra, $y=0$",
+"minimo assoluto $e$ in $1$; asintoto $y=0$ da entrambi i lati",
+"massimo locale $e$ in $1$; asintoto $x=0$",
+"minimo locale $e$ in $1$; asintoto obliquo $y=x$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) gli asintoti obliqui:",
+"o": [
+"$y=x-\\pi$ per $x\\to+\\infty$ e $y=x+\\pi$ per $x\\to-\\infty$",
+"$y=x+\\pi$ per $x\\to+\\infty$ e $y=x-\\pi$ per $x\\to-\\infty$",
+"$y=x-\\frac\\pi2$ da entrambi i lati",
+"non ha asintoti obliqui"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 15,
@@ -182,7 +616,25 @@ capitolo("8", [
 "<p>$x\\ne0$; segno di $x$. Per $x\\to0^+$, $f\\to+\\infty$ (asintoto verticale da destra); per $x\\to0^-$, $\\frac1x\\to-\\infty$ e $f\\to0$. Asintoto obliquo $y=x+1$ a $\\pm\\infty$ (con $t=\\frac1x$: $x\\bigl(e^{1/x}-1\\bigr)=\\frac{e^t-1}t\\to1$). $f'=e^{1/x}\\bigl(1-\\frac1x\\bigr)=\\frac{(x-1)e^{1/x}}x$: cresce per $x&lt;0$, decresce in $]0,1]$, cresce per $x\\ge1$; minimo locale $e$ in $1$. $f''=\\frac{e^{1/x}}{x^3}$: concava per $x&lt;0$, convessa per $x&gt;0$, nessun flesso.</p>"
 ],
 "sec": 4,
-"id": "8-15"
+"id": "8-15",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "il punto di minimo locale:"
+},
+{
+"t": "num",
+"r": "e",
+"p": "il minimo locale:"
+},
+{
+"t": "expr",
+"r": "x+1",
+"p": "l'asintoto obliquo: $y=$"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 16,
@@ -192,7 +644,32 @@ capitolo("8", [
 "<p>$g=\\log x-x+2$, $x&gt;0$: $g'=\\frac1x-1$, massimo in $1$ con $g(1)=1&gt;0$; $g\\to-\\infty$ per $x\\to0^+$ e per $x\\to+\\infty$. Due soluzioni: una in $]e^{-2},1[$ ($g(e^{-2})=-e^{-2}&lt;0$) e una in $]1,e^2[$ ($g(e^2)=4-e^2&lt;0$).</p>"
 ],
 "sec": 4,
-"id": "8-16"
+"id": "8-16",
+"q": [
+{
+"t": "mc",
+"p": "Quante soluzioni ha l'equazione?",
+"o": [
+"due",
+"una",
+"nessuna",
+"tre"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Dove sono?",
+"o": [
+"una in $]e^{-2},1[$ e una in $]1,e^2[$",
+"una in $]0,e^{-2}[$ e una in $]1,e^2[$",
+"una in $]1,e[$ e una in $]e,e^2[$",
+"una sola, in $]1,e^2[$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 17,
@@ -207,7 +684,40 @@ capitolo("8", [
 "<p>(f) $(1+2x)^{1/2}=1+x-\\frac{(2x)^2}8+o(x^2)$: $-\\frac{x^2}2$, ordine $2$.</p>"
 ],
 "sec": 5,
-"id": "8-17"
+"id": "8-17",
+"q": [
+{
+"t": "expr",
+"r": "2x^3",
+"p": "(a) l'infinitesimo equivalente:"
+},
+{
+"t": "expr",
+"r": "x^2",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "x^3/2",
+"p": "(c)"
+},
+{
+"t": "expr",
+"r": "3x^2/2",
+"p": "(d)"
+},
+{
+"t": "expr",
+"r": "-9x^2/2",
+"p": "(e)"
+},
+{
+"t": "expr",
+"r": "-x^2/2",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 18,
@@ -221,7 +731,65 @@ capitolo("8", [
 "<p>(e) $\\frac xx\\to1$.</p>"
 ],
 "sec": 5,
-"id": "8-18"
+"id": "8-18",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$\\frac23$",
+"$\\frac32$",
+"$0$",
+"$1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$\\frac15$",
+"$5$",
+"$\\frac45$",
+"$1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$0$",
+"$1$",
+"$\\frac23$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$1$",
+"$0$",
+"$2$",
+"$+\\infty$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 19,
@@ -235,7 +803,54 @@ capitolo("8", [
 "<p>(e) Falso, anzi non ha senso: “$\\sim0$” non è definito. Da (d) si sa solo che $f-g$ è trascurabile rispetto a $x$, non il suo ordine: per saperlo servono altri termini dello sviluppo (è il motivo per cui la sostituzione nelle differenze è pericolosa).</p>"
 ],
 "sec": 5,
-"id": "8-19"
+"id": "8-19",
+"q": [
+{
+"t": "mc",
+"p": "(a) $o(x^3)\\cdot o(x^2)=o(x^5)$",
+"o": [
+"Vero",
+"Falso: è $o(x^6)$",
+"Falso: è $o(x^3)$",
+"Falso: è $o(x^2)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $x^2+o(x)=o(x)$",
+"o": [
+"Vero: $x^2=o(x)$",
+"Falso: è $o(x^2)$",
+"Falso: è $x^2+o(x)$ e non si semplifica",
+"Falso: è $\\sim x^2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $\\bigl(x+o(x)\\bigr)^2=x^2+o(x^2)$",
+"o": [
+"Vero",
+"Falso: è $x^2+o(x)$",
+"Falso: è $x^2+2x\\,o(x)$ e non si semplifica",
+"Falso: è $o(x^2)$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e) se $f\\sim x$ e $g\\sim x$, allora $f-g\\sim0$",
+"o": [
+"Falso: \"$\\sim0$\" non ha senso; si sa solo che $f-g=o(x)$",
+"Vero: si sottraggono gli equivalenti",
+"Vero, perché $x-x=0$",
+"Falso: $f-g\\sim2x$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 20,
@@ -250,7 +865,48 @@ capitolo("8", [
 "<p>(f) $x\\bigl(1+x+\\frac{x^2}2\\bigr)=x+x^2+\\frac{x^3}2$.</p>"
 ],
 "sec": 6,
-"id": "8-20"
+"id": "8-20",
+"q": [
+{
+"t": "expr",
+"r": "1-x+x^2/2-x^3/6+x^4/24",
+"p": "(a)"
+},
+{
+"t": "expr",
+"r": "2x-4x^3/3+4x^5/15",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "-x-x^2/2-x^3/3",
+"p": "(c)",
+"punti": [
+-0.9,
+-0.5,
+-0.2,
+0.1,
+0.3,
+0.6
+]
+},
+{
+"t": "expr",
+"r": "1+x+x^2+x^3+x^4",
+"p": "(d)"
+},
+{
+"t": "expr",
+"r": "1-x^4/2+x^8/24",
+"p": "(e)"
+},
+{
+"t": "expr",
+"r": "x+x^2+x^3/2",
+"p": "(f)"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 21,
@@ -263,7 +919,54 @@ capitolo("8", [
 "<p>(d) $1+3(x-1)+3(x-1)^2+(x-1)^3$: sviluppando si ritrova esattamente $x^3$. Il polinomio di Taylor di ordine $n$ di un polinomio di grado $n$ è il polinomio stesso, scritto in potenze di $x-x_0$.</p>"
 ],
 "sec": 6,
-"id": "8-21"
+"id": "8-21",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$e+e(x-1)+\\frac e2(x-1)^2$",
+"$1+x+\\frac{x^2}2$",
+"$e+e(x-1)+e(x-1)^2$",
+"$e+(x-1)+\\frac12(x-1)^2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac12-\\frac{x-2}4+\\frac{(x-2)^2}8-\\frac{(x-2)^3}{16}$",
+"$\\frac12+\\frac{x-2}4+\\frac{(x-2)^2}8+\\frac{(x-2)^3}{16}$",
+"$\\frac12-\\frac{x-2}2+\\frac{(x-2)^2}2-\\frac{(x-2)^3}2$",
+"$\\frac12-\\frac{x-2}4+\\frac{(x-2)^2}4-\\frac{(x-2)^3}{8}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$1-\\frac12\\bigl(x-\\frac\\pi2\\bigr)^2+\\frac1{24}\\bigl(x-\\frac\\pi2\\bigr)^4$",
+"$x-\\frac{x^3}6$",
+"$\\bigl(x-\\frac\\pi2\\bigr)-\\frac16\\bigl(x-\\frac\\pi2\\bigr)^3$",
+"$1+\\frac12\\bigl(x-\\frac\\pi2\\bigr)^2+\\frac1{24}\\bigl(x-\\frac\\pi2\\bigr)^4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d) Che cosa si ottiene?",
+"o": [
+"il polinomio stesso, $x^3$, scritto in potenze di $x-1$",
+"$1+3(x-1)$: i termini successivi sono nulli",
+"$x^3-1$",
+"un polinomio diverso da $x^3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 22,
@@ -276,7 +979,38 @@ capitolo("8", [
 "<p>(d) $\\log(1+t)$ con $t=\\cos x-1=-\\frac{x^2}2+\\frac{x^4}{24}+o(x^5)$: $t-\\frac{t^2}2=-\\frac{x^2}2+\\frac{x^4}{24}-\\frac{x^4}8=-\\frac{x^2}2-\\frac{x^4}{12}$.</p>"
 ],
 "sec": 6,
-"id": "8-22"
+"id": "8-22",
+"q": [
+{
+"t": "expr",
+"r": "x+x^2+x^3/3",
+"p": "(a)"
+},
+{
+"t": "expr",
+"r": "1+x+x^2/2",
+"p": "(b)"
+},
+{
+"t": "expr",
+"r": "1+x^2/2-x^4/8",
+"p": "(c)"
+},
+{
+"t": "expr",
+"r": "-x^2/2-x^4/12",
+"p": "(d)",
+"punti": [
+-1.3,
+-0.9,
+-0.4,
+0.2,
+0.7,
+1.1
+]
+}
+],
+"mode": "scritta"
 },
 {
 "n": 23,
@@ -291,7 +1025,76 @@ capitolo("8", [
 "<p>(f) Numeratore $\\frac{x^4}2+o(x^4)$, denominatore $\\sim\\bigl(\\frac{x^2}2\\bigr)^2=\\frac{x^4}4$: il limite è $2$.</p>"
 ],
 "sec": 6,
-"id": "8-23"
+"id": "8-23",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$\\frac16$",
+"$\\frac12$",
+"$0$",
+"$1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac1{120}$",
+"$\\frac16$",
+"$0$",
+"$-\\frac1{120}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c)",
+"o": [
+"$-\\frac12$",
+"$\\frac12$",
+"$1$",
+"$-2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(d)",
+"o": [
+"$-\\frac12$",
+"$0$",
+"$\\frac12$",
+"$-1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(e)",
+"o": [
+"$\\frac1{24}$",
+"$0$",
+"$\\frac12$",
+"$-\\frac1{24}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(f)",
+"o": [
+"$2$",
+"$\\frac12$",
+"$1$",
+"$4$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 24,
@@ -302,7 +1105,32 @@ capitolo("8", [
 "<p>(b) $\\frac1t-\\frac{\\log(1+t)}{t^2}=\\frac{t-\\log(1+t)}{t^2}=\\frac{\\frac{t^2}2+o(t^2)}{t^2}\\to\\frac12$.</p>"
 ],
 "sec": 6,
-"id": "8-24"
+"id": "8-24",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$+\\infty$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$\\frac12$",
+"$0$",
+"$1$",
+"$-\\frac12$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 25,
@@ -312,7 +1140,20 @@ capitolo("8", [
 "<p>Il numeratore è $(1-a)x-\\bigl(\\frac12+b\\bigr)x^2+\\frac{x^3}3+o(x^3)$: il limite è finito se e solo se $a=1$ e $b=-\\frac12$, e vale $\\frac13$.</p>"
 ],
 "sec": 6,
-"id": "8-25"
+"id": "8-25",
+"q": [
+{
+"t": "tup",
+"r": "(1, -1/2)",
+"p": "$(a,b)=$"
+},
+{
+"t": "num",
+"r": "1/3",
+"p": "il limite:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 26,
@@ -324,7 +1165,43 @@ capitolo("8", [
 "<p>(c) Ordine $2$: $1-0{,}045=0{,}955$; ordine $4$: $0{,}955+\\frac{0{,}0081}{24}=0{,}9553375$, contro $0{,}9553365\\ldots$: con due termini in più l'errore passa da $3\\cdot10^{-4}$ a $10^{-6}$.</p>"
 ],
 "sec": 6,
-"id": "8-26"
+"id": "8-26",
+"q": [
+{
+"t": "mc",
+"p": "(a)",
+"o": [
+"$0{,}905$",
+"$0{,}9$",
+"$0{,}9048$",
+"$1{,}105$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b)",
+"o": [
+"$0{,}182\\overline6$",
+"$0{,}18$",
+"$0{,}1823$",
+"$0{,}2$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) con l'ordine $2$ e con l'ordine $4$:",
+"o": [
+"$0{,}955$ e $0{,}9553375$",
+"$0{,}955$ e $0{,}955$",
+"$0{,}91$ e $0{,}9553375$",
+"$1{,}045$ e $1{,}0453375$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 27,
@@ -337,7 +1214,30 @@ capitolo("8", [
 "<p>(d) $x=\\frac\\pi4$, $f''=-\\sqrt2&lt;0$: massimo $\\sqrt2$; $x=\\frac{5\\pi}4$, $f''=\\sqrt2&gt;0$: minimo $-\\sqrt2$.</p>"
 ],
 "sec": 7,
-"id": "8-27"
+"id": "8-27",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "(a) il punto di minimo locale:"
+},
+{
+"t": "num",
+"r": "-1/(2e)",
+"p": "(b) il valore del minimo:"
+},
+{
+"t": "num",
+"r": "-2",
+"p": "(c) il valore del massimo locale:"
+},
+{
+"t": "num",
+"r": "sqrt(2)",
+"p": "(d) il valore del massimo:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 28,
@@ -349,7 +1249,40 @@ capitolo("8", [
 "<p>(c) $\\sin x-x=-\\frac{x^3}6+o(x^3)$ cambia segno in $0$: né massimo né minimo (flesso a tangente orizzontale).</p>"
 ],
 "sec": 7,
-"id": "8-28"
+"id": "8-28",
+"q": [
+{
+"t": "mc",
+"p": "(a) $x\\sin x$",
+"o": [
+"minimo",
+"massimo",
+"né massimo né minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(b) $e^x+e^{-x}-x^2$",
+"o": [
+"minimo",
+"massimo",
+"né massimo né minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "(c) $\\sin x-x$",
+"o": [
+"né massimo né minimo",
+"minimo",
+"massimo"
+],
+"k": 0
+}
+],
+"mode": "mc"
 },
 {
 "n": 29,
@@ -359,7 +1292,15 @@ capitolo("8", [
 "<p>De l'Hôpital: $\\frac{2^x\\log2-3^x\\log3}1\\to\\log2-\\log3=\\log\\frac23$. Sviluppi: $a^x=e^{x\\log a}=1+x\\log a+o(x)$, quindi il numeratore è $x(\\log2-\\log3)+o(x)$, e il limite è $\\log\\frac23$.</p>"
 ],
 "sec": 8,
-"id": "8-29"
+"id": "8-29",
+"q": [
+{
+"t": "num",
+"r": "log(2/3)",
+"p": "il limite:"
+}
+],
+"mode": "scritta"
 },
 {
 "n": 30,
@@ -371,6 +1312,20 @@ capitolo("8", [
 "<p>(c) È la (a) riscritta.</p>"
 ],
 "sec": 8,
-"id": "8-30"
+"id": "8-30",
+"q": [
+{
+"t": "mc",
+"p": "(b) infinitesimo equivalente e ordine:",
+"o": [
+"$\\frac{x^3}3$, ordine $3$",
+"$\\frac{x^2}2$, ordine $2$",
+"$-\\frac{x^3}3$, ordine $3$",
+"$\\frac{x^3}6$, ordine $3$"
+],
+"k": 0
+}
+],
+"mode": "mc"
 }
 ]);
