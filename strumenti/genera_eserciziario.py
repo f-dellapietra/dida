@@ -485,20 +485,26 @@ def simulazioni(capitoli):
         ("Piani, matrici, trasformazioni", S("10", "Piani")),
         ("Determinante e Cramer", S("10", "Determinante")),
         ("Rango e Rouché–Capelli", S("10", "Rango")),
+        ("Eventi e probabilità", S("11", "Eventi e probabilità")),
+        ("Indipendenza e probabilità condizionata", S("11", "indipendenti")),
+        ("Distribuzione e binomiale", S("11", "binomiale")),
     ]
     return [
         {"key": "prima-prova", "title": "Prima prova (lezioni 1–21)", "minuti": 120,
          "desc": "Un esercizio per ciascun tipo di quesito della prova dell'11 novembre, nello stesso ordine.",
          "slots": [{"label": a, "pool": b} for a, b in prima]},
-        {"key": "seconda-prova", "title": "Seconda prova (lezioni 22–31)", "minuti": 120,
-         "desc": "Calcolo differenziale, integrali, algebra lineare. Probabilità e statistica si aggiungono con le prossime schede.",
+        {"key": "seconda-prova", "title": "Seconda prova (lezioni 22–33)", "minuti": 120,
+         "desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Media, varianza, normale e statistica si aggiungono con la prossima scheda.",
          "slots": [{"label": a, "pool": b} for a, b in seconda]},
         {"key": "analisi", "title": "Derivate e integrali", "minuti": 60,
          "desc": "Teoremi del calcolo differenziale, Taylor, primitive, funzioni razionali e aree.",
          "slots": [{"label": seconda[k][0], "pool": seconda[k][1]} for k in (0, 2, 4, 5)]},
         {"key": "algebra-lineare", "title": "Algebra lineare", "minuti": 60,
          "desc": "Vettori e rette, piani e matrici, determinante e Cramer, rango e Rouché–Capelli.",
-         "slots": [{"label": a, "pool": b} for a, b in seconda[6:]]},
+         "slots": [{"label": a, "pool": b} for a, b in seconda[6:10]]},
+        {"key": "probabilita", "title": "Probabilità", "minuti": 45,
+         "desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale.",
+         "slots": [{"label": a, "pool": b} for a, b in seconda[10:]]},
     ]
 
 

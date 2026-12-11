@@ -2303,6 +2303,153 @@ window.INDICE = {
 ]
 },
 {
+"key": "11",
+"label": "Scheda 11",
+"title": "Lezioni 32–33 (10–11 dicembre 2026)",
+"topics": [
+"Introduzione alla probabilità",
+"Indipendenza, probabilità condizionata, distribuzione binomiale"
+],
+"file": "scheda11",
+"count": 24,
+"levels": [
+7,
+14,
+3
+],
+"auto": 24,
+"mc": 12,
+"intro": [
+{
+"k": "box",
+"title": "Argomenti svolti",
+"html": "<ul><li><b>Lezione 32 (seconda ora) — Introduzione alla probabilità</b>. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\\frac{|E|}{|\\mathcal S|}$; legge dei grandi numeri; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili. </li><li><b>Lezione 33 — Indipendenza, probabilità condizionata, distribuzione binomiale</b>. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\\mid E_A)$; distribuzione di probabilità e variabile aleatoria; permutazioni, $n!$, coefficiente binomiale; distribuzione binomiale (o di Bernoulli); la macchina di Galton. </li></ul>"
+},
+{
+"k": "box",
+"title": "Promemoria",
+"html": "<p><b>Eventi equiprobabili</b>: $P(E)=\\dfrac{|E|}{|\\mathcal S|}$ (casi favorevoli su casi possibili).<br><b>Incompatibili</b>: $E_1\\cap E_2=\\emptyset$, e allora $P(E_1\\cup E_2)=P(E_1)+P(E_2)$. <b>Opposto</b>: $E^c=\\mathcal S\\setminus E$, $P(E^c)=1-P(E)$. In generale $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$.<br><b>Indipendenti</b>: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$. <b>Condizionata</b>: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$; nel caso equiprobabile $P(E_B\\mid E_A)=\\dfrac{|E_A\\cap E_B|}{|E_A|}$. Indipendenti $\\iff P(E_B\\mid E_A)=P(E_B)$.<br><b>Contare</b>: $n$ oggetti si ordinano in $n!$ modi; $k$ oggetti fra $n$ si scelgono in $\\dfrac{n!}{(n-k)!}$ modi se conta l'ordine, in $\\dbinom nk=\\dfrac{n!}{k!\\,(n-k)!}$ modi se l'ordine non conta.<br><b>Binomiale</b>: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\\frac12$, $P(k)=\\dbinom nk\\dfrac1{2^n}$.</p>"
+},
+{
+"k": "attenzione",
+"html": "<p><b>Errore da evitare.</b> Confondere incompatibili e indipendenti: due eventi incompatibili con probabilità positiva non sono mai indipendenti, perché se si verifica uno l'altro non può verificarsi.</p>"
+}
+],
+"sections": [
+{
+"title": "Eventi e probabilità (L32–L33)",
+"items": [
+{
+"k": "es",
+"n": 1
+},
+{
+"k": "es",
+"n": 2
+},
+{
+"k": "es",
+"n": 3
+},
+{
+"k": "es",
+"n": 4
+},
+{
+"k": "es",
+"n": 5
+},
+{
+"k": "es",
+"n": 6
+},
+{
+"k": "es",
+"n": 7
+},
+{
+"k": "es",
+"n": 8
+}
+]
+},
+{
+"title": "Eventi indipendenti e probabilità condizionata (L33)",
+"items": [
+{
+"k": "es",
+"n": 9
+},
+{
+"k": "es",
+"n": 10
+},
+{
+"k": "es",
+"n": 11
+},
+{
+"k": "es",
+"n": 12
+},
+{
+"k": "es",
+"n": 13
+},
+{
+"k": "es",
+"n": 14
+},
+{
+"k": "es",
+"n": 15
+},
+{
+"k": "es",
+"n": 16
+}
+]
+},
+{
+"title": "Distribuzione, permutazioni e binomiale (L33)",
+"items": [
+{
+"k": "es",
+"n": 17
+},
+{
+"k": "es",
+"n": 18
+},
+{
+"k": "es",
+"n": 19
+},
+{
+"k": "es",
+"n": 20
+},
+{
+"k": "es",
+"n": 21
+},
+{
+"k": "es",
+"n": 22
+},
+{
+"k": "es",
+"n": 23
+},
+{
+"k": "es",
+"n": 24
+}
+]
+}
+]
+},
+{
 "key": "R1",
 "label": "Scheda di recupero R1",
 "title": "Recupero della prima prova",
@@ -2815,9 +2962,9 @@ window.INDICE = {
 },
 {
 "key": "seconda-prova",
-"title": "Seconda prova (lezioni 22–31)",
+"title": "Seconda prova (lezioni 22–33)",
 "minuti": 120,
-"desc": "Calcolo differenziale, integrali, algebra lineare. Probabilità e statistica si aggiungono con le prossime schede.",
+"desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Media, varianza, normale e statistica si aggiungono con la prossima scheda.",
 "slots": [
 {
 "label": "Teoremi del calcolo differenziale",
@@ -2924,6 +3071,33 @@ window.INDICE = {
 "sec": 4
 }
 ]
+},
+{
+"label": "Eventi e probabilità",
+"pool": [
+{
+"cap": "11",
+"sec": 1
+}
+]
+},
+{
+"label": "Indipendenza e probabilità condizionata",
+"pool": [
+{
+"cap": "11",
+"sec": 2
+}
+]
+},
+{
+"label": "Distribuzione e binomiale",
+"pool": [
+{
+"cap": "11",
+"sec": 3
+}
+]
 }
 ]
 },
@@ -3022,8 +3196,43 @@ window.INDICE = {
 ]
 }
 ]
+},
+{
+"key": "probabilita",
+"title": "Probabilità",
+"minuti": 45,
+"desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale.",
+"slots": [
+{
+"label": "Eventi e probabilità",
+"pool": [
+{
+"cap": "11",
+"sec": 1
+}
+]
+},
+{
+"label": "Indipendenza e probabilità condizionata",
+"pool": [
+{
+"cap": "11",
+"sec": 2
+}
+]
+},
+{
+"label": "Distribuzione e binomiale",
+"pool": [
+{
+"cap": "11",
+"sec": 3
+}
+]
+}
+]
 }
 ],
-"totale": 423
+"totale": 447
 };
-window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda-recupero-1"];
+window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda11", "scheda-recupero-1"];

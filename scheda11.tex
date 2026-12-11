@@ -1,0 +1,164 @@
+% !TEX root =esercizi.tex
+% ---------------------------------------------------------------------
+% Scheda 11: Lezioni 32--33 (probabilita': modello ed eventi; eventi
+% indipendenti e probabilita' condizionata; distribuzione di
+% probabilita', permutazioni, coefficiente binomiale, distribuzione
+% binomiale, macchina di Galton). Esercizi nuovi, sul modello della
+% presentazione proiettata a lezione; tutti i risultati sono verificati
+% con sympy.
+% ---------------------------------------------------------------------
+\chapter{Lezioni 32--33 (10--11 dicembre 2026)}
+
+\begin{vuoto}[Argomenti svolti]{}
+\begin{itemize}
+\item[\bul] \textbf{Lezione 32 (seconda ora) --- Introduzione alla probabilità}. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\frac{|E|}{|\mathcal S|}$; legge dei grandi numeri; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili.
+\item[\bul] \textbf{Lezione 33 --- Indipendenza, probabilità condizionata, distribuzione binomiale}. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\mid E_A)$; distribuzione di probabilità e variabile aleatoria; permutazioni, $n!$, coefficiente binomiale; distribuzione binomiale (o di Bernoulli); la macchina di Galton.
+\end{itemize}
+\end{vuoto}
+
+Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (esercizio standard), \liv{3} (esercizio più impegnativo).
+
+\begin{vuoto}[Promemoria]{}
+\textbf{Eventi equiprobabili}: $P(E)=\dfrac{|E|}{|\mathcal S|}$ (casi favorevoli su casi possibili).\\[2pt]
+\textbf{Incompatibili}: $E_1\cap E_2=\emptyset$, e allora $P(E_1\cup E_2)=P(E_1)+P(E_2)$. \textbf{Opposto}: $E^c=\mathcal S\setminus E$, $P(E^c)=1-P(E)$. In generale $P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$.\\[2pt]
+\textbf{Indipendenti}: $P(E_1\cap E_2)=P(E_1)\,P(E_2)$. \textbf{Condizionata}: $P(E_B\mid E_A)=\dfrac{P(E_A\cap E_B)}{P(E_A)}$; nel caso equiprobabile $P(E_B\mid E_A)=\dfrac{|E_A\cap E_B|}{|E_A|}$. Indipendenti $\iff P(E_B\mid E_A)=P(E_B)$.\\[2pt]
+\textbf{Contare}: $n$ oggetti si ordinano in $n!$ modi; $k$ oggetti fra $n$ si scelgono in $\dfrac{n!}{(n-k)!}$ modi se conta l'ordine, in $\dbinom nk=\dfrac{n!}{k!\,(n-k)!}$ modi se l'ordine non conta.\\[2pt]
+\textbf{Binomiale}: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\frac12$, $P(k)=\dbinom nk\dfrac1{2^n}$.
+\end{vuoto}
+
+\boxr{\emergencystretch=1.5em \textbf{Errore da evitare.} Confondere incompatibili e indipendenti: due eventi incompatibili con probabilità positiva non sono mai indipendenti, perché se si verifica uno l'altro non può verificarsi.}
+
+%-------------------------------------------------------------------
+\section{Eventi e probabilità (L32--L33)}
+
+\begin{esercizio}[\liv{1}]
+Si lancia un dado; siano $E_1$ = ``esce un multiplo di $3$'' ed $E_2$ = ``esce un numero dispari''. Scrivere gli eventi come sottoinsiemi di $\mathcal S=\{1,2,3,4,5,6\}$ e calcolare $P(E_1)$, $P(E_2)$, $P(E_1\cap E_2)$, $P(E_1\cup E_2)$, $P(E_2^c)$.
+\end{esercizio}
+\risp{$E_1=\{3,6\}$, $P(E_1)=\frac13$; $E_2=\{1,3,5\}$, $P(E_2)=\frac12$; $E_1\cap E_2=\{3\}$, $P=\frac16$; $E_1\cup E_2=\{1,3,5,6\}$, $P=\frac23$ (oppure $\frac13+\frac12-\frac16$); $E_2^c=\{2,4,6\}$, $P=\frac12$.}
+
+\begin{esercizio}[\liv{1}]
+Si lanciano due dadi. Calcolare la probabilità che: (a) la somma sia $5$; (b) la somma sia al più $4$; (c) il prodotto dei due numeri sia pari.
+\end{esercizio}
+\risp{I $36$ risultati sono equiprobabili. (a) $(1,4),\allowbreak(2,3),\allowbreak(3,2),\allowbreak(4,1)$: $\frac4{36}=\frac19$. (b) somme $2$, $3$, $4$: $1+2+3=6$ coppie, $\frac16$. (c) Il prodotto è dispari solo se i due numeri sono dispari: $3\cdot3=9$ coppie; con l'evento opposto, $1-\frac9{36}=\frac34$.}
+
+\begin{esercizio}[\liv{1}]
+Si lancia un dado $20$ volte e si ottiene
+\[
+3,\ 6,\ 1,\ 6,\ 2,\ 5,\ 6,\ 4,\ 1,\ 3,\ 6,\ 2,\ 5,\ 1,\ 4,\ 6,\ 3,\ 2,\ 6,\ 5 .
+\]
+(a) Calcolare la frequenza assoluta e la frequenza relativa del risultato $6$. (b) La frequenza relativa è lontana da $\frac16$: si può concludere che il dado è truccato?
+\end{esercizio}
+\risp{(a) $F(6)=6$, $f(6)=\frac6{20}=0{,}3$. (b) No: la legge dei grandi numeri dice che la frequenza relativa si avvicina alla probabilità quando il numero di prove è grande; su $20$ lanci scarti di questo tipo sono normali. Per decidere servono molti più lanci.}
+
+\begin{esercizio}[\liv{2}]
+Si lanciano $3$ monete. Scrivere lo spazio degli eventi e calcolare la probabilità di: (a) ottenere esattamente due teste; (b) ottenere almeno una testa (usare l'evento opposto); (c) ottenere tre risultati uguali.
+\end{esercizio}
+\risp{$\mathcal S=\{TTT,TTC,TCT,CTT,TCC,CTC,CCT,CCC\}$, $8$ eventi equiprobabili. (a) $TTC,TCT,CTT$: $\frac38$. (b) L'opposto è $CCC$: $1-\frac18=\frac78$. (c) $TTT$, $CCC$: $\frac28=\frac14$.}
+
+\begin{esercizio}[\liv{2}]
+In un'area protetta il $40\%$ degli stagni ospita la specie di anfibio $A$, il $25\%$ la specie $B$ e il $10\%$ entrambe. Si sceglie uno stagno a caso. Calcolare la probabilità che ospiti: (a) almeno una delle due specie; (b) nessuna delle due; (c) solo la specie $A$.
+\end{esercizio}
+\risp{(a) $P(A\cup B)=0{,}40+0{,}25-0{,}10=0{,}55$. (b) È l'opposto: $1-0{,}55=0{,}45$. (c) $A$ è l'unione degli eventi incompatibili ``$A$ e $B$'' e ``solo $A$'': $0{,}40-0{,}10=0{,}30$.}
+
+\begin{esercizio}[\liv{2}]
+Un'urna contiene $2$ palline bianche e $4$ nere. Se ne estraggono $2$ senza rimettere la prima nell'urna. Calcolare la probabilità che: (a) siano entrambe bianche; (b) ci sia almeno una bianca. (c) Quanto vale la probabilità (a) se la prima pallina viene rimessa nell'urna?
+\end{esercizio}
+\risp{Senza reimmissione le coppie (non ordinate) sono $\binom62=15$, equiprobabili. (a) Una sola coppia è di due bianche: $\frac1{15}$. (b) Le coppie di due nere sono $\binom42=6$: $1-\frac6{15}=\frac35$. (c) Con reimmissione le estrazioni ordinate sono $36$, quelle con due bianche $4$: $\frac4{36}=\frac19$.}
+
+\begin{esercizio}[\liv{2}]
+Quale delle seguenti affermazioni è vera? (a) Due eventi opposti sono sempre incompatibili. (b) Due eventi incompatibili sono sempre opposti. (c) Se $P(E_1)+P(E_2)=1$, allora $E_1$ ed $E_2$ sono opposti. (d) Se $E_1$ ed $E_2$ sono incompatibili, allora $P(E_1\cup E_2)=P(E_1)\cdot P(E_2)$.
+\end{esercizio}
+\risp{Solo la (a): $E\cap E^c=\emptyset$. La (b) è falsa: con un dado, ``esce $1$'' ed ``esce $2$'' sono incompatibili, ma non opposti. La (c) è falsa: ``esce $1$, $2$ o $3$'' ed ``esce $3$, $4$ o $5$'' hanno probabilità $\frac12$ ciascuno, ma non sono opposti (hanno in comune il $3$). La (d) è falsa: per eventi incompatibili le probabilità si \emph{sommano}.}
+
+\begin{esercizio}[\liv{3}]
+Da un mazzo di $40$ carte (quattro semi, con un asso per seme) se ne estraggono $2$. Calcolare la probabilità che: (a) siano due assi; (b) ci sia almeno un asso.
+\end{esercizio}
+\risp{Le coppie di carte sono $\binom{40}2=780$. (a) Le coppie di assi sono $\binom42=6$: $\frac6{780}=\frac1{130}$. (b) Le coppie senza assi sono $\binom{36}2=630$: $1-\frac{630}{780}=\frac{150}{780}=\frac5{26}\approx0{,}19$.}
+
+%-------------------------------------------------------------------
+\section{Eventi indipendenti e probabilità condizionata (L33)}
+
+\begin{esercizio}[\liv{1}]
+Si lanciano una moneta e un dado. (a) Calcolare la probabilità di ottenere croce e un numero maggiore o uguale a $5$. (b) Gli eventi $E_C$ = ``esce croce'' ed $E_{\ge5}$ = ``esce un numero maggiore o uguale a $5$'' sono indipendenti?
+\end{esercizio}
+\risp{(a) In $\mathcal S_m\times\mathcal S_d$ ($12$ eventi equiprobabili) l'evento è $\{(C,5),\allowbreak(C,6)\}$: $\frac2{12}=\frac16$. (b) Sì: $P(E_C)\cdot P(E_{\ge5})=\frac12\cdot\frac13=\frac16=P(E_C\cap E_{\ge5})$.}
+
+\begin{esercizio}[\liv{1}]
+Si lancia un dado; siano $E_1$ = ``esce un numero pari'' ed $E_2$ = ``esce un numero maggiore o uguale a $4$''. Calcolare $P(E_1\cap E_2)$ e $P(E_2\mid E_1)$. Gli eventi sono indipendenti?
+\end{esercizio}
+\risp{$E_1\cap E_2=\{4,6\}$, $P=\frac13$. $P(E_2\mid E_1)=\frac{|E_1\cap E_2|}{|E_1|}=\frac23$. Non sono indipendenti: $P(E_2\mid E_1)=\frac23\ne\frac12=P(E_2)$ (equivalentemente $\frac13\ne\frac12\cdot\frac12$).}
+
+\begin{esercizio}[\liv{2}]
+Un'urna contiene $3$ palline numerate da $1$ a $3$. Se ne estrae una e, senza rimetterla nell'urna, un'altra. (a) Scrivere lo spazio degli eventi $\mathcal S$. (b) Siano $E_A$ = ``la prima estratta è dispari'' ed $E_B$ = ``la seconda estratta è la $2$''. Calcolare $P(E_A)$, $P(E_B)$ e $P(E_B\mid E_A)$. (c) Gli eventi sono indipendenti?
+\end{esercizio}
+\risp{(a) $\mathcal S=\{(1,2),\allowbreak(1,3),\allowbreak(2,1),\allowbreak(2,3),\allowbreak(3,1),\allowbreak(3,2)\}$, $6$ eventi equiprobabili. (b) $E_A=\{(1,2),\allowbreak(1,3),\allowbreak(3,1),\allowbreak(3,2)\}$, $P(E_A)=\frac23$; $E_B=\{(1,2),\allowbreak(3,2)\}$, $P(E_B)=\frac13$; $E_A\cap E_B=E_B$, quindi $P(E_B\mid E_A)=\frac{1/3}{2/3}=\frac12$. (c) No: $\frac12\ne\frac13$. Sapere che la prima è dispari rende più probabile che la $2$ sia rimasta nell'urna.}
+
+\begin{esercizio}[\liv{2}]
+Si lanciano due dadi. Calcolare: (a) la probabilità che la somma sia almeno $10$ sapendo che il primo dado ha dato $6$; (b) la probabilità di un doppio sapendo che la somma è almeno $10$; (c) la probabilità che il primo dado abbia dato $6$ sapendo che la somma è almeno $10$.
+\end{esercizio}
+\risp{(a) Il secondo deve dare almeno $4$: $\frac36=\frac12$. (b) Le coppie con somma almeno $10$ sono $(4,6),\allowbreak(5,5),\allowbreak(6,4),\allowbreak(5,6),\allowbreak(6,5),\allowbreak(6,6)$; i doppi sono $2$: $\frac26=\frac13$. (c) Fra le $6$ coppie, quelle con il primo dado $6$ sono $3$: $\frac12$.}
+
+\begin{esercizio}[\liv{2}]
+Su $200$ campioni di suolo, $60$ contengono metalli pesanti, $50$ sono acidi e $20$ sono sia acidi sia contaminati da metalli. Si sceglie un campione a caso. (a) Qual è la probabilità che sia acido, sapendo che contiene metalli? (b) Qual è la probabilità che contenga metalli, sapendo che è acido? (c) Gli eventi ``contiene metalli'' ed ``è acido'' sono indipendenti?
+\end{esercizio}
+\risp{(a) $\frac{20}{60}=\frac13$. (b) $\frac{20}{50}=\frac25$. (c) No: $P(\text{metalli})\cdot P(\text{acido})=0{,}3\cdot0{,}25=0{,}075\ne0{,}1=P(\text{entrambi})$; anche $P(\text{acido}\mid\text{metalli})=\frac13\ne\frac14=P(\text{acido})$.}
+
+\begin{esercizio}[\liv{2}]
+Una stazione di monitoraggio ha due sensori che funzionano in modo indipendente: il primo con probabilità $0{,}9$, il secondo con probabilità $0{,}8$. Calcolare la probabilità che: (a) funzionino entrambi; (b) funzioni almeno uno dei due; (c) non funzioni nessuno dei due.
+\end{esercizio}
+\risp{(a) Per l'indipendenza $0{,}9\cdot0{,}8=0{,}72$. (b) $0{,}9+0{,}8-0{,}72=0{,}98$. (c) È l'opposto di (b): $0{,}02$ (anche $0{,}1\cdot0{,}2$).}
+
+\begin{esercizio}[\liv{2}]
+Due eventi $E_1$ ed $E_2$ hanno $P(E_1)=0{,}3$ e $P(E_2)=0{,}4$. (a) Se sono incompatibili, sono anche indipendenti? (b) Se invece sono indipendenti, quanto vale $P(E_1\cup E_2)$?
+\end{esercizio}
+\risp{(a) No: $P(E_1\cap E_2)=0\ne0{,}12=P(E_1)P(E_2)$. (b) $P(E_1\cap E_2)=0{,}12$, quindi $P(E_1\cup E_2)=0{,}3+0{,}4-0{,}12=0{,}58$.}
+
+\begin{esercizio}[\liv{3}]
+Un'urna contiene $4$ palline numerate da $1$ a $4$; se ne estraggono due, una dopo l'altra. Siano $E_A$ = ``la prima estratta è pari'' ed $E_B$ = ``la seconda estratta è pari''. Calcolare $P(E_B)$ e $P(E_B\mid E_A)$: (a) se la prima pallina viene rimessa nell'urna; (b) se non viene rimessa. In quale dei due casi gli eventi sono indipendenti?
+\end{esercizio}
+\risp{(a) $16$ coppie ordinate equiprobabili; $E_B$ ne contiene $8$: $P(E_B)=\frac12$; $E_A\cap E_B$ ne contiene $4$, $P(E_B\mid E_A)=\frac4{8}=\frac12$: indipendenti. (b) $12$ coppie; $E_B$ ne contiene $6$ ($3$ scelte della prima per ognuna delle due pari): $P(E_B)=\frac12$; $E_A\cap E_B=\{(2,4),\allowbreak(4,2)\}$, $P(E_B\mid E_A)=\frac2{6}=\frac13\ne\frac12$: non indipendenti.}
+
+%-------------------------------------------------------------------
+\section{Distribuzione, permutazioni e binomiale (L33)}
+
+\begin{esercizio}[\liv{1}]
+Calcolare $5!$, $6!$, $\dbinom73$, $\dbinom{10}2$ e $\dbinom{10}8$. Perché gli ultimi due sono uguali?
+\end{esercizio}
+\risp{$5!=120$, $6!=720$, $\binom73=\frac{7\cdot6\cdot5}{3\cdot2}=35$, $\binom{10}2=\frac{10\cdot9}2=45=\binom{10}8$: scegliere gli $8$ oggetti da prendere equivale a scegliere i $2$ da lasciare, $\binom nk=\binom n{n-k}$.}
+
+\begin{esercizio}[\liv{1}]
+(a) In quanti ordini diversi si possono analizzare $4$ campioni? (b) In quanti modi si possono scegliere $2$ specie fra $7$ per uno studio? (c) Fra $7$ volontari se ne scelgono due, uno per i rilievi e uno per le foto: in quanti modi?
+\end{esercizio}
+\risp{(a) $4!=24$. (b) L'ordine non conta: $\binom72=21$. (c) L'ordine conta: $7\cdot6=42$.}
+
+\begin{esercizio}[\liv{2}]
+Si lancia $4$ volte una moneta; sia $X$ il numero di teste. Scrivere la distribuzione di probabilità di $X$ e calcolare $P(X\ge3)$.
+\end{esercizio}
+\risp{$P(X=k)=\binom4k\frac1{16}$: $P(X=0)=\frac1{16}$, $P(X=1)=\frac4{16}=\frac14$, $P(X=2)=\frac6{16}=\frac38$, $P(X=3)=\frac14$, $P(X=4)=\frac1{16}$. $P(X\ge3)=\frac{4+1}{16}=\frac5{16}$.}
+
+\begin{esercizio}[\liv{2}]
+Si lanciano due dadi; sia $X$ il più grande dei due numeri usciti. (a) Calcolare $P(X=1)$, $P(X=3)$ e $P(X=6)$. (b) Calcolare $P(X\le3)$.
+\end{esercizio}
+\risp{(a) $X=k$ quando un dado dà $k$ e l'altro al più $k$: le coppie sono $2k-1$, quindi $P(X=k)=\frac{2k-1}{36}$: $P(X=1)=\frac1{36}$, $P(X=3)=\frac5{36}$, $P(X=6)=\frac{11}{36}$. (b) Entrambi i dadi danno al più $3$: $\frac{9}{36}=\frac14$.}
+
+\begin{esercizio}[\liv{2}]
+Si lancia $8$ volte una moneta non truccata. Calcolare: (a) $P(E_{T=4})$; (b) la probabilità che non esca mai $T$; (c) la probabilità che $T$ esca almeno una volta.
+\end{esercizio}
+\risp{$|\mathcal S|=2^8=256$. (a) $\binom84\frac1{256}=\frac{70}{256}=\frac{35}{128}\approx0{,}27$. (b) $\frac1{256}$. (c) Opposto di (b): $\frac{255}{256}$.}
+
+\begin{esercizio}[\liv{2}]
+Ogni seme di una specie germina con probabilità $0{,}7$, indipendentemente dagli altri. Se ne seminano $4$; sia $X$ il numero di semi germinati. Calcolare (a) $P(X=4)$; (b) $P(X=3)$; (c) $P(X\ge3)$.
+\end{esercizio}
+\risp{Binomiale con $n=4$, $p=0{,}7$, $q=0{,}3$. (a) $0{,}7^4=0{,}2401$. (b) $\binom43\,0{,}7^3\cdot0{,}3=4\cdot0{,}343\cdot0{,}3=0{,}4116$. (c) $0{,}2401+0{,}4116=0{,}6517$.}
+
+\begin{esercizio}[\liv{2}]
+Una macchina di Galton ha $5$ file di chiodi e le scatole $0,1,\dots,5$. (a) Qual è la probabilità che una pallina cada nella scatola $2$? (b) Qual è la probabilità che cada in una delle due scatole estreme, $0$ o $5$? (c) Quali sono le scatole più probabili?
+\end{esercizio}
+\risp{$P(k)=\binom5k\frac1{32}$. (a) $\frac{10}{32}=\frac5{16}$. (b) $\frac{1+1}{32}=\frac1{16}$. (c) La $2$ e la $3$, con $\binom52=\binom53=10$ cammini ciascuna.}
+
+\begin{esercizio}[\liv{3}]
+I semi di un lotto germinano ciascuno con probabilità $0{,}9$. Se ne seminano $10$ in vaschette separate. (a) Qual è la probabilità che germinino tutti? (b) Qual è la probabilità che ne germinino almeno $9$? (c) Se i $10$ semi fossero nella stessa vaschetta, il modello binomiale sarebbe ancora adatto? Perché?
+\end{esercizio}
+\risp{(a) $0{,}9^{10}\approx0{,}349$. (b) $0{,}9^{10}+10\cdot0{,}9^9\cdot0{,}1\approx0{,}349+0{,}387=0{,}736$. (c) Meno: la binomiale richiede prove indipendenti; semi della stessa vaschetta condividono terra, acqua e luce, e possono fallire tutti insieme (per esempio se la vaschetta si secca).}
+
+\stampasoluzioni
