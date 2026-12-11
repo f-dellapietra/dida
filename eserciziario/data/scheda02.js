@@ -1142,12 +1142,23 @@ capitolo("2", [
 {
 "t": "num",
 "r": "2",
-"p": "$[2,5[$: minimo"
+"p": "$[2,5[$: estremo inferiore"
 },
 {
 "t": "num",
 "r": "5",
 "p": "$[2,5[$: estremo superiore"
+},
+{
+"t": "mc",
+"p": "$[2,5[$:",
+"o": [
+"ha minimo, non ha massimo",
+"ha minimo e massimo",
+"ha massimo, non ha minimo",
+"non ha né minimo né massimo"
+],
+"k": 0
 },
 {
 "t": "num",
@@ -1156,13 +1167,30 @@ capitolo("2", [
 },
 {
 "t": "num",
-"r": "1",
-"p": "$\\{1,2,3\\}$: minimo"
+"r": "+inf",
+"p": "$]0,+\\infty[$: estremo superiore"
 },
 {
-"t": "num",
-"r": "3",
-"p": "$\\{1,2,3\\}$: massimo"
+"t": "mc",
+"p": "$]0,+\\infty[$:",
+"o": [
+"non ha né minimo né massimo",
+"ha minimo e massimo",
+"ha minimo, non ha massimo",
+"ha massimo, non ha minimo"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\{1,2,3\\}$:",
+"o": [
+"ha minimo e massimo",
+"ha minimo, non ha massimo",
+"ha massimo, non ha minimo",
+"non ha né minimo né massimo"
+],
+"k": 0
 }
 ],
 "mode": "scritta"
@@ -1235,47 +1263,73 @@ capitolo("2", [
 "id": "2-33",
 "q": [
 {
-"t": "num",
-"r": "1",
-"p": "$\\mathbb N$: minimo"
+"t": "mc",
+"p": "$\\mathbb N$:",
+"o": [
+"$\\min=1$, $\\sup=+\\infty$, nessun massimo",
+"$\\min=0$, $\\sup=+\\infty$, nessun massimo",
+"$\\inf=1$, nessun minimo, $\\sup=+\\infty$",
+"$\\min=1$, $\\max=+\\infty$"
+],
+"k": 0
 },
 {
-"t": "num",
-"r": "-1",
-"p": "$\\bigl\\{-\\frac1n\\bigr\\}$: minimo"
+"t": "mc",
+"p": "$\\mathbb Z$:",
+"o": [
+"$\\inf=-\\infty$, $\\sup=+\\infty$, né minimo né massimo",
+"$\\min=0$, nessun massimo",
+"$\\min=-\\infty$, $\\max=+\\infty$",
+"$\\inf=0$, $\\sup=+\\infty$"
+],
+"k": 0
 },
 {
-"t": "num",
-"r": "0",
-"p": "$\\bigl\\{-\\frac1n\\bigr\\}$: estremo superiore"
+"t": "mc",
+"p": "$\\bigl\\{-\\frac1n\\colon n\\in\\mathbb N\\bigr\\}$:",
+"o": [
+"$\\min=-1$, $\\sup=0$, nessun massimo",
+"$\\min=-1$, $\\max=0$",
+"$\\inf=-1$, nessun minimo, $\\sup=0$",
+"$\\min=-1$, $\\max=-\\frac12$"
+],
+"k": 0
 },
 {
-"t": "num",
-"r": "1/2",
-"p": "$\\bigl\\{\\frac n{n+1}\\bigr\\}$: minimo"
+"t": "mc",
+"p": "$\\bigl\\{\\frac n{n+1}\\colon n\\in\\mathbb N\\bigr\\}$:",
+"o": [
+"$\\min=\\frac12$, $\\sup=1$, nessun massimo",
+"$\\min=\\frac12$, $\\max=1$",
+"$\\inf=0$, $\\sup=1$",
+"$\\min=0$, $\\max=1$"
+],
+"k": 0
 },
 {
-"t": "num",
-"r": "1",
-"p": "$\\bigl\\{\\frac n{n+1}\\bigr\\}$: estremo superiore"
+"t": "mc",
+"p": "$\\{x\\in\\mathbb R\\colon |x-2|&lt;1\\}$:",
+"o": [
+"$\\inf=1$, $\\sup=3$, né minimo né massimo",
+"$\\min=1$, $\\max=3$",
+"$\\inf=-1$, $\\sup=1$",
+"$\\min=1$, $\\sup=3$, nessun massimo"
+],
+"k": 0
 },
 {
-"t": "num",
-"r": "1",
-"p": "$\\{|x-2|&lt;1\\}$: estremo inferiore"
-},
-{
-"t": "num",
-"r": "3",
-"p": "$\\{|x-2|&lt;1\\}$: estremo superiore"
-},
-{
-"t": "num",
-"r": "5",
-"p": "$]-\\infty,3]\\cup\\{5\\}$: massimo"
+"t": "mc",
+"p": "$]-\\infty,3]\\cup\\{5\\}$:",
+"o": [
+"$\\max=5$, $\\inf=-\\infty$, nessun minimo",
+"$\\sup=3$, nessun massimo",
+"$\\max=3$, nessun minimo",
+"$\\max=5$, $\\min=3$"
+],
+"k": 0
 }
 ],
-"mode": "scritta"
+"mode": "mc"
 },
 {
 "n": 34,
@@ -1320,12 +1374,23 @@ capitolo("2", [
 {
 "t": "num",
 "r": "14",
-"p": "(b) minimo:"
+"p": "(b) estremo inferiore:"
 },
 {
 "t": "num",
 "r": "15",
 "p": "(b) estremo superiore:"
+},
+{
+"t": "mc",
+"p": "(b) L'insieme",
+"o": [
+"ha minimo, non ha massimo",
+"ha minimo e massimo",
+"ha massimo, non ha minimo",
+"non ha né minimo né massimo"
+],
+"k": 0
 }
 ],
 "mode": "scritta"
@@ -1377,13 +1442,19 @@ capitolo("2", [
 "q": [
 {
 "t": "num",
-"r": "2",
-"p": "estremo inferiore:"
+"r": "5",
+"p": "estremo superiore:"
 },
 {
-"t": "num",
-"r": "5",
-"p": "massimo:"
+"t": "mc",
+"p": "L'insieme",
+"o": [
+"ha massimo, non ha minimo",
+"ha minimo e massimo",
+"ha minimo, non ha massimo",
+"non ha né minimo né massimo"
+],
+"k": 0
 }
 ],
 "mode": "scritta"

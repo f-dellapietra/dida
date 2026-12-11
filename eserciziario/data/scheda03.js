@@ -173,7 +173,7 @@ capitolo("3", [
 "t": "mc",
 "p": "$\\log_9 3$:",
 "o": [
-"$\\frac{\\log{\\left(3 \\right)}}{\\log{\\left(9 \\right)}}$",
+"$\\frac{1}{2}$",
 "$2$",
 "$3$",
 "$- \\frac{1}{2}$"
@@ -184,7 +184,7 @@ capitolo("3", [
 "t": "mc",
 "p": "$\\log_{1/3}9$:",
 "o": [
-"$- \\frac{\\log{\\left(9 \\right)}}{\\log{\\left(3 \\right)}}$",
+"$-2$",
 "$2$",
 "$- \\frac{1}{2}$",
 "$3$"
@@ -1468,7 +1468,18 @@ capitolo("3", [
 {
 "t": "num",
 "r": "2",
-"p": "$\\bigl||x|-2\\bigr|$: valore in $0$ (massimo relativo)"
+"p": "$\\bigl||x|-2\\bigr|$: valore in $0$"
+},
+{
+"t": "mc",
+"p": "Quali sono pari?",
+"o": [
+"tutte e tre",
+"solo $|x^2-4|$ e $\\bigl||x|-2\\bigr|$",
+"solo $|x^2-4|$",
+"nessuna"
+],
+"k": 0
 }
 ],
 "mode": "scritta"

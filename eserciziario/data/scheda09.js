@@ -546,7 +546,7 @@ capitolo("9", [
 {
 "n": 14,
 "level": 3,
-"text": "<p>(a) Calcolare $\\displaystyle\\int e^x\\cos x\\,dx$ integrando due volte per parti.  (b) Dedurre, in modo analogo, $\\displaystyle\\int_0^\\pi e^x\\sin x\\,dx$.</p>",
+"text": "<p>(a) Calcolare $\\displaystyle\\int e^x\\cos x\\,dx$ integrando due volte per parti.  (b) Calcolare allo stesso modo $\\displaystyle\\int_0^\\pi e^x\\sin x\\,dx$.</p>",
 "steps": [
 "<p>(a) Detto $I$ l'integrale: $I=e^x\\cos x+\\int e^x\\sin x\\,dx=e^x\\cos x+e^x\\sin x-I$, quindi $I=\\frac{e^x(\\sin x+\\cos x)}2+c$.</p>",
 "<p>(b) Allo stesso modo $\\int e^x\\sin x\\,dx=\\frac{e^x(\\sin x-\\cos x)}2+c$, e fra $0$ e $\\pi$: $\\frac{e^\\pi+1}2$.</p>"

@@ -12,6 +12,9 @@ U = FS(*range(1, 13))
 A_ = FS(*[q for q in range(1, 13) if q % 2 == 0])
 B_ = FS(*[q for q in range(1, 13) if q % 3 == 0])
 C_ = FS(*[q for q in range(1, 13) if 12 % q == 0])
+# le due aree protette dell'esempio guida di L1 (Esercizio 9)
+AREA_A = {'airone', 'garzetta', 'cavaliere', 'martin', 'tuffetto'}
+AREA_B = {'garzetta', 'martin', 'tuffetto', 'gallinella'}
 
 
 def opzioni(p, ref, coppie, chk=None):
@@ -105,8 +108,14 @@ R = {
            chk=["True"]),
     ],
     9: [
-        num("5", 5, p="quante specie ha $N\\,\\Delta\\,S$:",
-            chk=["all(((P - Q) | (Q - P)) == ((P | Q) - (P & Q)) for P in [A_, B_, C_] for Q in [A_, B_, C_])"]),
+        num("3", len((AREA_A - AREA_B) | (AREA_B - AREA_A)), p="quante specie ha $A\\,\\Delta\\,B$:",
+            chk=["all(((P - Q) | (Q - P)) == ((P | Q) - (P & Q)) for P in [A_, B_, C_] for Q in [A_, B_, C_])",
+                 "((AREA_A - AREA_B) | (AREA_B - AREA_A)) == ((AREA_A | AREA_B) - (AREA_A & AREA_B))"]),
+        mc(["airone, cavaliere d'Italia, gallinella d'acqua", "garzetta, martin pescatore, tuffetto",
+            "airone, cavaliere d'Italia", "tutte e sei le specie censite"], 0,
+           chk=["((AREA_A - AREA_B) | (AREA_B - AREA_A)) == {'airone', 'cavaliere', 'gallinella'}",
+                "AREA_A & AREA_B == {'garzetta', 'martin', 'tuffetto'}", "AREA_A - AREA_B == {'airone', 'cavaliere'}"],
+           p="$A\\,\\Delta\\,B$ contiene:"),
     ],
     # ---------------------------------------------------------------- quantificatori
     10: [
@@ -119,7 +128,7 @@ R = {
     ],
     11: [
         vf("(a) $\\forall n\\in\\mathbb N:\\ n^2\\ge n$:", "vera", ["falsa", "vera solo per $n\\ge2$"], chk=["all(q**2 >= q for q in range(1, 100))"]),
-        num("2", [q for q in range(1, 100) if q**2 == 2 * q][0], p="(b) il naturale $n$ con $n^2=2n$:"),
+        num("1", len([q for q in range(1, 100) if q**2 == 2 * q]), p="(b) quanti sono gli $n\\in\\mathbb N$ con $n^2=2n$:"),
         vf("(c) $\\forall n\\ \\exists m:\\ m>n$:", "vera", ["falsa", "vera solo per $n\\ge2$"], chk=["True"]),
         vf("(d) $\\exists m\\ \\forall n:\\ m>n$:", "falsa", ["vera", "vera con $m=n+1$"], chk=["True"]),
     ],

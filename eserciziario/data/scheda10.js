@@ -700,9 +700,20 @@ capitolo("10", [
 "id": "10-22",
 "q": [
 {
+"t": "mc",
+"p": "Il sistema ha",
+"o": [
+"infinite soluzioni, con un parametro",
+"una sola soluzione",
+"nessuna soluzione",
+"infinite soluzioni, con due parametri"
+],
+"k": 0
+},
+{
 "t": "expr",
 "r": "1+z",
-"p": "Con $z$ libero: $y=$",
+"p": "Con $z$ come parametro: $y=$",
 "var": "z"
 },
 {
@@ -779,7 +790,23 @@ capitolo("10", [
 {
 "t": "num",
 "r": "2",
-"p": "$\\operatorname{rk}A=\\operatorname{rk}(A|b)=$"
+"p": "$\\operatorname{rk}A=$"
+},
+{
+"t": "num",
+"r": "2",
+"p": "$\\operatorname{rk}(A|b)=$"
+},
+{
+"t": "mc",
+"p": "Quindi il sistema",
+"o": [
+"ha soluzioni: i due ranghi sono uguali",
+"non ha soluzioni: i due ranghi sono diversi",
+"non ha soluzioni: $\\det A=0$",
+"ha una sola soluzione: il rango è $2$"
+],
+"k": 0
 },
 {
 "t": "num",
@@ -859,7 +886,7 @@ capitolo("10", [
 {
 "t": "expr",
 "r": "1/(k+2)",
-"p": "per $k\\ne1,-2$ la soluzione ha $x=y=z=$",
+"p": "per $k\\ne1,-2$: $x=$",
 "var": "k"
 },
 {

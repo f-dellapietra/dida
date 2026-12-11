@@ -289,17 +289,28 @@ capitolo("1", [
 {
 "n": 9,
 "level": 2,
-"text": "<p>Si definisce <i>differenza simmetrica</i> di $A$ e $B$ l'insieme $A\\,\\Delta\\,B=(A\\setminus B)\\cup(B\\setminus A)$. Provare che <span class=\"dm\">$$A\\,\\Delta\\,B=(A\\cup B)\\setminus(A\\cap B).$$</span> Calcolare $N\\,\\Delta\\,S$ per i due stagni dell'Esempio 1.1 degli appunti, e interpretare il risultato.</p>",
+"text": "<p>Si definisce <i>differenza simmetrica</i> di $A$ e $B$ l'insieme $A\\,\\Delta\\,B=(A\\setminus B)\\cup(B\\setminus A)$. Provare che <span class=\"dm\">$$A\\,\\Delta\\,B=(A\\cup B)\\setminus(A\\cap B).$$</span> Nell'esempio guida di L1 due squadre censiscono gli uccelli nidificanti in due aree protette e trovano <span class=\"dm\">$$\\begin{gather*}\nA=\\{\\text{airone, garzetta, cavaliere d'Italia, martin pescatore, tuffetto}\\},\\\\\nB=\\{\\text{garzetta, martin pescatore, tuffetto, gallinella d'acqua}\\}.\n\\end{gather*}$$</span> Calcolare $A\\,\\Delta\\,B$ e interpretare il risultato.</p>",
 "steps": [
-"<p>$N\\,\\Delta\\,S=\\{g,c,p,a,s\\}$: le specie osservate in uno solo dei due stagni.</p>"
+"<p>Un elemento sta in $(A\\setminus B)\\cup(B\\setminus A)$ se e solo se sta in uno solo dei due insiemi, cioè se sta in $A\\cup B$ ma non in $A\\cap B$. Per le due aree: $A\\setminus B=\\{\\text{airone, cavaliere d'Italia}\\}$ e $B\\setminus A=\\{\\text{gallinella d'acqua}\\}$, quindi $A\\,\\Delta\\,B=\\{\\text{airone, cavaliere d'Italia, gallinella d'acqua}\\}$: le specie che nidificano in una sola delle due aree. Si ritrova come $(A\\cup B)\\setminus(A\\cap B)$: le $6$ specie censite in tutto, meno le $3$ comuni.</p>"
 ],
 "sec": 1,
 "id": "1-9",
 "q": [
 {
 "t": "num",
-"r": "5",
-"p": "quante specie ha $N\\,\\Delta\\,S$:"
+"r": "3",
+"p": "quante specie ha $A\\,\\Delta\\,B$:"
+},
+{
+"t": "mc",
+"p": "$A\\,\\Delta\\,B$ contiene:",
+"o": [
+"airone, cavaliere d'Italia, gallinella d'acqua",
+"garzetta, martin pescatore, tuffetto",
+"airone, cavaliere d'Italia",
+"tutte e sei le specie censite"
+],
+"k": 0
 }
 ],
 "mode": "scritta"
@@ -377,8 +388,8 @@ capitolo("1", [
 },
 {
 "t": "num",
-"r": "2",
-"p": "(b) il naturale $n$ con $n^2=2n$:"
+"r": "1",
+"p": "(b) quanti sono gli $n\\in\\mathbb N$ con $n^2=2n$:"
 },
 {
 "t": "mc",

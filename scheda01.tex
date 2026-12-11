@@ -78,9 +78,14 @@ Si definisce \textit{differenza simmetrica} di $A$ e $B$ l'insieme $A\,\Delta\,B
 \[
 A\,\Delta\,B=(A\cup B)\setminus(A\cap B).
 \]
-Calcolare $N\,\Delta\,S$ per i due stagni dell'Esempio 1.1 degli appunti, e interpretare il risultato.
+Nell'esempio guida di L1 due squadre censiscono gli uccelli nidificanti in due aree protette e trovano
+\begin{gather*}
+A=\{\text{airone, garzetta, cavaliere d'Italia, martin pescatore, tuffetto}\},\\
+B=\{\text{garzetta, martin pescatore, tuffetto, gallinella d'acqua}\}.
+\end{gather*}
+Calcolare $A\,\Delta\,B$ e interpretare il risultato.
 \end{esercizio}
-\risp{$N\,\Delta\,S=\{g,c,p,a,s\}$: le specie osservate in uno solo dei due stagni.}
+\risp{Un elemento sta in $(A\setminus B)\cup(B\setminus A)$ se e solo se sta in uno solo dei due insiemi, cioè se sta in $A\cup B$ ma non in $A\cap B$. Per le due aree: $A\setminus B=\{\text{airone, cavaliere d'Italia}\}$ e $B\setminus A=\{\text{gallinella d'acqua}\}$, quindi $A\,\Delta\,B=\{\text{airone, cavaliere d'Italia, gallinella d'acqua}\}$: le specie che nidificano in una sola delle due aree. Si ritrova come $(A\cup B)\setminus(A\cap B)$: le $6$ specie censite in tutto, meno le $3$ comuni.}
 
 %-------------------------------------------------------------------
 \section{Quantificatori}

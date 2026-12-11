@@ -72,8 +72,8 @@ R = {
     ],
     6: [
         val4("$\\log_2\\frac18$:", log(Rational(1, 8), 2), [3, -Rational(1, 3), Rational(1, 3)]),
-        val4("$\\log_9 3$:", log(3, 9), [2, 3, -Rational(1, 2)]),
-        val4("$\\log_{1/3}9$:", log(9, Rational(1, 3)), [2, -Rational(1, 2), 3]),
+        val4("$\\log_9 3$:", Rational(1, 2), [2, 3, -Rational(1, 2)], chk=["simplify(log(3, 9) - Rational(1, 2)) == 0"]),
+        val4("$\\log_{1/3}9$:", -2, [2, -Rational(1, 2), 3], chk=["simplify(log(9, Rational(1, 3)) + 2) == 0"]),
         val4("$2^{\\log_2 5}$:", 2**log(5, 2), [2, 10, 32]),
         opzioni("$\\log_{10}4+\\log_{10}25$:", log(4, 10) + log(25, 10),
                 [("$2$", 2), ("$100$", 100), ("$\\log_{10}29$", log(29, 10)), ("$1$", 1)]),
@@ -333,7 +333,9 @@ R = {
         fin("{-2, 2}", sol(Eq(Abs(x**2 - 4), 0)), p="$|x^2-4|$: zeri"),
         num("-4", minimum(x**2 - 4 * x, x, Interval(0, oo)), p="$x^2-4|x|$: valore minimo"),
         tup("(-2, 2)", (-2, 2), p="$x^2-4|x|$: ascisse dei punti di minimo"),
-        num("2", Abs(Abs(0) - 2), p="$\\bigl||x|-2\\bigr|$: valore in $0$ (massimo relativo)"),
+        num("2", Abs(Abs(0) - 2), p="$\\bigl||x|-2\\bigr|$: valore in $0$"),
+        vf("Quali sono pari?", "tutte e tre", ["solo $|x^2-4|$ e $\\bigl||x|-2\\bigr|$", "solo $|x^2-4|$", "nessuna"],
+           chk=["pari(Abs(x**2 - 4)) and pari(x**2 - 4*Abs(x)) and pari(Abs(Abs(x) - 2))"]),
     ],
     40: [
         vf("$2^{|x|}$:", "immagine $[1,+\\infty[$, pari, minimo in $0$",

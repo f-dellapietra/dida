@@ -17,6 +17,13 @@ def vf(p, giusta, sbagliate, chk):
     return mc([giusta] + sbagliate, 0, chk=chk, p=p)
 
 
+def assunti(p, ha_min, ha_max, chk):
+    """Scelta multipla: quali fra minimo e massimo esistono."""
+    tutte = {(True, True): "ha minimo e massimo", (True, False): "ha minimo, non ha massimo",
+             (False, True): "ha massimo, non ha minimo", (False, False): "non ha né minimo né massimo"}
+    return vf(p, tutte[(ha_min, ha_max)], [v for c, v in tutte.items() if c != (ha_min, ha_max)], chk=chk)
+
+
 def val4(p, ref, altri, chk=None):
     ref = S(ref)
     return opzioni(p, ref, [("$%s$" % latex(ref), ref)] + [("$%s$" % latex(S(w)), S(w)) for w in altri], chk=chk)
@@ -245,11 +252,13 @@ R = {
     ],
     # ---------------------------------------------------------------- estremo superiore e completezza
     31: [
-        num("2", Iro(2, 5).inf, p="$[2,5[$: minimo"),
+        num("2", Iro(2, 5).inf, p="$[2,5[$: estremo inferiore"),
         num("5", Iro(2, 5).sup, p="$[2,5[$: estremo superiore"),
+        assunti("$[2,5[$:", True, False, chk=["2 in Iro(2, 5)", "5 not in Iro(2, 5)"]),
         num("0", Io(0, oo).inf, p="$]0,+\\infty[$: estremo inferiore"),
-        num("1", Min(1, 2, 3), p="$\\{1,2,3\\}$: minimo"),
-        num("3", Max(1, 2, 3), p="$\\{1,2,3\\}$: massimo"),
+        num("+inf", Io(0, oo).sup, p="$]0,+\\infty[$: estremo superiore"),
+        assunti("$]0,+\\infty[$:", False, False, chk=["0 not in Io(0, oo)"]),
+        assunti("$\\{1,2,3\\}$:", True, True, chk=["Min(1, 2, 3) == 1", "Max(1, 2, 3) == 3"]),
     ],
     32: [
         vf("$]-1,3]$:", "$\\max=3$, $\\inf=-1$, nessun minimo", ["$\\max=3$, $\\min=-1$", "$\\sup=3$, nessun massimo, $\\inf=-1$", "$\\max=3$, $\\min=0$"],
@@ -263,22 +272,32 @@ R = {
            chk=["max(primi((-1)**nn + 1/nn)) == S(3)/2", "min(primi((-1)**nn + 1/nn)) > -1", "min(primi((-1)**nn + 1/nn)) < -S(99)/100"]),
     ],
     33: [
-        num("1", 1, p="$\\mathbb N$: minimo"),
-        num("-1", min(primi(-1 / nn)), p="$\\bigl\\{-\\frac1n\\bigr\\}$: minimo"),
-        num("0", limit(-1 / nn, nn, oo), p="$\\bigl\\{-\\frac1n\\bigr\\}$: estremo superiore"),
-        num("1/2", min(primi(nn / (nn + 1))), p="$\\bigl\\{\\frac n{n+1}\\bigr\\}$: minimo"),
-        num("1", limit(nn / (nn + 1), nn, oo), p="$\\bigl\\{\\frac n{n+1}\\bigr\\}$: estremo superiore"),
-        num("1", sol(Abs(x - 2) < 1).inf, p="$\\{|x-2|<1\\}$: estremo inferiore"),
-        num("3", sol(Abs(x - 2) < 1).sup, p="$\\{|x-2|<1\\}$: estremo superiore"),
-        num("5", Union(Interval(-oo, 3), FiniteSet(5)).sup, p="$]-\\infty,3]\\cup\\{5\\}$: massimo"),
+        vf("$\\mathbb N$:", "$\\min=1$, $\\sup=+\\infty$, nessun massimo",
+           ["$\\min=0$, $\\sup=+\\infty$, nessun massimo", "$\\inf=1$, nessun minimo, $\\sup=+\\infty$", "$\\min=1$, $\\max=+\\infty$"],
+           chk=["min(primi(nn)) == 1", "limit(nn, nn, oo) == oo"]),
+        vf("$\\mathbb Z$:", "$\\inf=-\\infty$, $\\sup=+\\infty$, né minimo né massimo",
+           ["$\\min=0$, nessun massimo", "$\\min=-\\infty$, $\\max=+\\infty$", "$\\inf=0$, $\\sup=+\\infty$"], chk=["True"]),
+        vf("$\\bigl\\{-\\frac1n\\colon n\\in\\mathbb N\\bigr\\}$:", "$\\min=-1$, $\\sup=0$, nessun massimo",
+           ["$\\min=-1$, $\\max=0$", "$\\inf=-1$, nessun minimo, $\\sup=0$", "$\\min=-1$, $\\max=-\\frac12$"],
+           chk=["min(primi(-1/nn)) == -1", "limit(-1/nn, nn, oo) == 0", "max(primi(-1/nn)) < 0"]),
+        vf("$\\bigl\\{\\frac n{n+1}\\colon n\\in\\mathbb N\\bigr\\}$:", "$\\min=\\frac12$, $\\sup=1$, nessun massimo",
+           ["$\\min=\\frac12$, $\\max=1$", "$\\inf=0$, $\\sup=1$", "$\\min=0$, $\\max=1$"],
+           chk=["min(primi(nn/(nn+1))) == S(1)/2", "limit(nn/(nn+1), nn, oo) == 1", "max(primi(nn/(nn+1))) < 1"]),
+        vf("$\\{x\\in\\mathbb R\\colon |x-2|<1\\}$:", "$\\inf=1$, $\\sup=3$, né minimo né massimo",
+           ["$\\min=1$, $\\max=3$", "$\\inf=-1$, $\\sup=1$", "$\\min=1$, $\\sup=3$, nessun massimo"],
+           chk=["sol(Abs(x - 2) < 1) == Interval.open(1, 3)"]),
+        vf("$]-\\infty,3]\\cup\\{5\\}$:", "$\\max=5$, $\\inf=-\\infty$, nessun minimo",
+           ["$\\sup=3$, nessun massimo", "$\\max=3$, nessun minimo", "$\\max=5$, $\\min=3$"],
+           chk=["Union(Interval(-oo, 3), FiniteSet(5)).sup == 5", "5 in Union(Interval(-oo, 3), FiniteSet(5))"]),
     ],
     34: [
         vf("Le affermazioni vere sono:", "(a), (b), (c), (e)", ["(a), (b), (c), (d), (e)", "(a), (b), (e)", "(b), (c), (e), (f)"],
            chk=["Interval.open(0, 1).sup == 1", "1 not in Interval.open(0, 1)"]),
     ],
     35: [
-        num("14", min(primi(15 - 1 / nn)), p="(b) minimo:"),
+        num("14", min(primi(15 - 1 / nn)), p="(b) estremo inferiore:"),
         num("15", limit(15 - 1 / nn, nn, oo), p="(b) estremo superiore:"),
+        assunti("(b) L'insieme", True, False, chk=["min(primi(15 - 1/nn)) == 14", "max(primi(15 - 1/nn)) < 15"]),
     ],
     36: [
         vf("Dato $\\eps>0$, si ha $1-\\frac1n>1-\\eps$ quando:", "$n>\\frac1\\eps$", ["$n<\\frac1\\eps$", "$n>\\eps$", "$n=1$"],
@@ -287,8 +306,8 @@ R = {
            chk=["True"]),
     ],
     37: [
-        num("2", limit(2 + 3 / nn, nn, oo), p="estremo inferiore:", chk=["min(primi(2 + 3/nn)) > 2"]),
-        num("5", max(primi(2 + 3 / nn)), p="massimo:"),
+        num("5", max(primi(2 + 3 / nn)), p="estremo superiore:"),
+        assunti("L'insieme", False, True, chk=["limit(2 + 3/nn, nn, oo) == 2", "min(primi(2 + 3/nn)) > 2", "max(primi(2 + 3/nn)) == 5"]),
     ],
     38: [
         opzioni("$\\{x^2\\colon -1<x<2\\}$:", imageset(Lambda(x, x**2), Io(-1, 2)),
