@@ -45,6 +45,14 @@ URNA4_SENZA = list(permutations([1, 2, 3, 4], 2))
 pari = lambda q: q % 2 == 0
 D = Rational
 
+GERM = [7, 9, 8, 6, 8, 10, 7, 9]
+V26, P26 = [0, 1, 2], [D(5, 10), D(3, 10), D(2, 10)]
+
+
+def atteso(valori, prob):
+    return sum(S(v) * S(q) for v, q in zip(valori, prob))
+
+
 INDIP = ["sono indipendenti", "non sono indipendenti", "sono incompatibili"]
 NON_INDIP = ["non sono indipendenti", "sono indipendenti", "sono incompatibili"]
 
@@ -67,11 +75,8 @@ R = {
         val4("(a) frequenza assoluta del $6$:", LANCI20.count(6), [5, 3, 7]),
         opzioni("(a) frequenza relativa del $6$:", D(LANCI20.count(6), 20),
                 [("$0{,}3$", D(3, 10)), ("$\\frac16$", D(1, 6)), ("$0{,}6$", D(3, 5)), ("$0{,}25$", D(1, 4))]),
-        vf("(b)", "no: su $20$ lanci scarti così sono normali; la legge dei grandi numeri riguarda un gran numero di prove",
-           ["sì: la frequenza relativa è quasi il doppio di $\\frac16$",
-            "sì: in $20$ lanci il $6$ dovrebbe uscire esattamente $3$ o $4$ volte",
-            "no: la frequenza relativa del $6$ è sempre uguale a $\\frac16$"],
-           chk=["Rational(LANCI20.count(6), len(LANCI20)) == Rational(3, 10)", "len(LANCI20) == 20"]),
+        opzioni("(b) frequenza relativa dei pari:", Rational(sum(1 for q in LANCI20 if q % 2 == 0), len(LANCI20)),
+                [("$0{,}55$", D(55, 100)), ("$0{,}5$", D(1, 2)), ("$0{,}45$", D(45, 100)), ("$0{,}6$", D(3, 5))]),
     ],
     4: [
         num("3/8", P(lambda e: e.count("T") == 2, MONETE3), p="(a)"),
@@ -204,5 +209,44 @@ R = {
             "no: con $10$ semi la binomiale non si può usare",
             "sì: basta che i semi vengano dallo stesso lotto"],
            chk=["abs(float(Rational(9,10)**10 - Rational(3487,10000))) < 0.001"]),
+    ],
+    # ---------------------------------------------------------------- media, varianza e deviazione standard (L33)
+    25: [
+        num("8", Rational(sum(GERM), len(GERM)), p="(a) $m_8=$"),
+        num("1/4", Rational(GERM.count(7), len(GERM)), p="(b) $f_8(7)=$"),
+        num("1/4", Rational(GERM.count(8), len(GERM)), p="$f_8(8)=$"),
+        num("1/4", Rational(GERM.count(9), len(GERM)), p="$f_8(9)=$"),
+    ],
+    26: [
+        opzioni("$\\langle X\\rangle=$", atteso(V26, P26),
+                [("$0{,}7$", D(7, 10)), ("$1$", D(1)), ("$0{,}5$", D(1, 2)), ("$1{,}1$", D(11, 10))]),
+        opzioni("$\\langle X^2\\rangle=$", atteso([q**2 for q in V26], P26),
+                [("$1{,}1$", D(11, 10)), ("$0{,}49$", D(49, 100)), ("$0{,}7$", D(7, 10)), ("$1{,}4$", D(14, 10))]),
+        opzioni("$\\sigma^2=$", atteso([q**2 for q in V26], P26) - atteso(V26, P26)**2,
+                [("$0{,}61$", D(61, 100)), ("$0{,}4$", D(4, 10)), ("$1{,}1$", D(11, 10)), ("$0{,}21$", D(21, 100))]),
+    ],
+    27: [
+        val4("$\\langle V\\rangle=$", atteso([q - 2 for q in DADO], [D(1, 6)] * 6), [D(7, 2), D(-1, 2), D(1, 2)]),
+        vf("Il gioco", "conviene al giocatore", ["non conviene al giocatore", "è equo"],
+           chk=["atteso([q - 2 for q in DADO], [Rational(1, 6)] * 6) > 0"]),
+    ],
+    28: [
+        num("6", 20 * D(3, 10), p="$\\langle X\\rangle=$",
+            chk=["atteso(list(range(21)), [bino(20, j, Rational(3, 10)) for j in range(21)]) == 6"]),
+        num("4.2", 20 * D(3, 10) * D(7, 10), p="$\\sigma^2=$",
+            chk=["atteso([j**2 for j in range(21)], [bino(20, j, Rational(3, 10)) for j in range(21)]) - 36 == Rational(21, 5)"]),
+        num("sqrt(4.2)", sqrt(D(21, 5)), tol=0.01, p="$\\sigma\\approx$ (due cifre decimali)"),
+    ],
+    29: [
+        val4("$\\langle X\\rangle=$", atteso([1, 2, 3, 4], [D(1, 4)] * 4), [2, 3, D(10, 3)]),
+        val4("$\\langle X^2\\rangle=$", atteso([1, 4, 9, 16], [D(1, 4)] * 4), [D(25, 4), 30, D(5, 4)]),
+        val4("$\\sigma^2=$", atteso([1, 4, 9, 16], [D(1, 4)] * 4) - D(25, 4), [D(5, 2), D(1, 2), D(15, 2)]),
+    ],
+    30: [
+        num("1", atteso([1, 1], [D(1, 2)] * 2), p="$\\sigma_X^2=$"),
+        num("3", atteso([9, 0, 9], [D(1, 6), D(2, 3), D(1, 6)]), p="$\\sigma_Y^2=$",
+            chk=["atteso([-3, 0, 3], [Rational(1, 6), Rational(2, 3), Rational(1, 6)]) == 0", "atteso([-1, 1], [Rational(1, 2)] * 2) == 0"]),
+        vf("È più dispersa", "$Y$", ["$X$", "nessuna delle due: hanno la stessa media"],
+           chk=["atteso([9, 0, 9], [Rational(1, 6), Rational(2, 3), Rational(1, 6)]) > 1"]),
     ],
 }

@@ -143,7 +143,7 @@
   26/L25/inte/23/11/{Integrale e\\teorema fond.},27/L26/inte/25/11/{Sostituzione,\\per parti},
   28/L27/inte/27/11/{Razionali,\\aree},29/L28/line/30/11/{Vettori, prodotti\\scalare e vettoriale},30/L29/line/2/12/{Piani,\\matrici},
   31/L30/line/4/12/{Determinante,\\Cramer},32/L31/line/9/12/{Sistemi\\lineari},33/L32/prob/10/12/{Probabilità\\(online)},
-  34/L33/prob/11/12/{Condizionata,\\binomiale},35/L34/prob/14/12/{Media e\\varianza},36/L35/prob/16/12/{Statistica},
+  34/L33/prob/11/12/{Binomiale,\\media, varianza},35/L34/prob/14/12/{Continue,\\statistica},36/L35/prob/16/12/{Statistica},
   37/L36/inchiostro/18/12/{Esercitazione}}
 % colori delle fermate (per i tratti di linea)
 \foreach \k/\s/\c/\g/\m/\t in \fermate {\expandafter\xdef\csname fc\k\endcsname{\c}}
@@ -279,14 +279,12 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \fatta{Matrice di rotazione $R_\theta$}{L29}
 \fatta{Matrice $2\times2$ invertibile $\iff ad\ne bc$}{L30}
 \fatta{Le mosse di Gauss non cambiano le soluzioni}{L31}
-\fatta{$\mathrm{Perm}(n)=n!$ (ricorsiva)}{L33}
 \end{enumerate}
 \end{tcolorbox}
 \begin{tcolorbox}[colframe=succ!75!black,colbacktitle=succ!75!black,title={\faStar\enspace Le dimostrazioni: in programma}]
 \colorlet{bcol}{succ}
-\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=27]
+\begin{enumerate}[label={\hfb\textcolor{succ!55}{\arabic*}},leftmargin=1.5em,itemsep=0.3pt,start=26]
 \prog{$P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$}{L32}
-\prog{$\sigma^2=\langle X^2\rangle-\langle X\rangle^2$}{L34}
 \prog{$\sum(X_k-m_X)=0$}{L35}
 \end{enumerate}
 \end{tcolorbox}
@@ -306,7 +304,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & Matrici\\
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & Sistemi lineari\\
 \textcolor{funz}{7} & Funzioni & \textcolor{deri}{17} & Studio di funzione & \textcolor{prob}{26} & Probabilità\\
-\textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & \bp{Media e varianza \clessidra}\\
+\textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & \bp{Variabili aleatorie \clessidra}\\
 \textcolor{trig}{9} & Trigonometria, domini & \textcolor{inte}{19} & L'integrale & \textcolor{prob}{28} & \bp{Statistica \clessidra}\\
 \textcolor{succ}{10} & Successioni & & & &
 \end{tabular}
@@ -976,8 +974,7 @@ $x_i=\det A_i/\det A$ \ ($A_i$: colonna $i$ sostituita da $b$)}
 
 %----------------------------------------------------------------------- 26
 \begin{blocco}{prob}{26}{Probabilità}{L32, L33 \textperiodcentered\ 10--11/12}
-\formula{\kw{modello}: \ $\mathcal S=\{e_1,\dots,e_n\}$, \ $0\le P(e_i)\le1$, \ $\sum_jP(e_j)=1$\\[3pt]
-\kw{grandi numeri} \sd\ \ $\displaystyle\lim_{N\to+\infty}P\bigl(|f_N(e_i)-P(e_i)|>\varepsilon\bigr)=0$}
+\formula{\kw{modello}: \ $\mathcal S=\{e_1,\dots,e_n\}$, \ $0\le P(e_i)\le1$, \ $\sum_jP(e_j)=1$}
 \voce{Eventi}{evento $=$ sottoinsieme $E\subseteq\mathcal S$; $P(E)$ è la somma \textperiodcentered\ equiprobabili: $P(E)=\frac{|E|}{|\mathcal S|}$ (blocco 2) \textperiodcentered\ $E^c$, $E_1\cup E_2$, $E_1\cap E_2$}
 \formula{incompatibili ($E_1\cap E_2=\emptyset$): $P(E_1\cup E_2)=P(E_1)+P(E_2)$\\[3pt]
 $P(E^c)=1-P(E)$\\[3pt]
@@ -986,23 +983,22 @@ $P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$}
 \kw{condizionata}: \ $P(E_B\,|\,E_A)=\dfrac{P(E_A\cap E_B)}{P(E_A)}$\\[3pt]
 indipendenti $\iff P(E_B\,|\,E_A)=P(E_B)$}
 \voce{Distribuz.}{a ogni valore $x_k$ della variabile aleatoria $X$ la sua probabilità $P(X=x_k)$ (somma di due dadi)}
-\voce{Contare}{$\mathrm{Perm}(n)=n!$ \dimo \textperiodcentered\ $\binom nk=\frac{n!}{k!\,(n-k)!}$: scelte di $k$ oggetti fra $n$}
+\voce{Contare}{richiamo (blocco 2): $\mathrm{Perm}(n)=n!$ \textperiodcentered\ $\binom nk=\frac{n!}{k!\,(n-k)!}$: scelte di $k$ oggetti fra $n$}
 \formula{\kw{binomiale}: $n$ prove indipendenti, $P(S)=p$, $q=1-p$:\\[2pt]
 $P(X=k)=\dbinom nk\,p^kq^{n-k}$\\[3pt]
 Galton: \ $P(k)=\dbinom nk\dfrac1{2^n}$}
 \voce{Lettura}{formula del prodotto, probabilità totale e Bayes, test diagnostico: Approfondimento 33.1}
 \occhio{Incompatibili $\ne$ indipendenti. La binomiale richiede prove indipendenti e $p$ costante. L'equiprobabilità è un'ipotesi del modello: la verifica è sperimentale.}
 \end{blocco}
-\begin{bloccop}{prob}{27}{Media e varianza}{L34 \textperiodcentered\ 14/12}
+\begin{bloccop}{prob}{27}{Variabili aleatorie}{L33, L34 \textperiodcentered\ 11--14/12}
 \formula{media empirica $m_N=\dfrac1N\sum_iX_i=\sum_kx_k\,f_N(x_k)$\\[3pt]
 $\langle X\rangle=\sum_kx_k\,P(X=x_k)$ \qquad $\langle f(X)\rangle=\sum_kf(x_k)\,P(X=x_k)$\\[3pt]
-$\sigma^2=\bigl\langle(X-\langle X\rangle)^2\bigr\rangle=\langle X^2\rangle-\langle X\rangle^2$ \dimo\\[3pt]
+$\sigma^2=\bigl\langle(X-\langle X\rangle)^2\bigr\rangle=\langle X^2\rangle-\langle X\rangle^2$, \ $\sigma=\sqrt{\sigma^2}$\\[3pt]
 binomiale: \ $\langle X\rangle=np$, \ $\sigma^2=np(1-p)$}
-\voce{Chebyshev}{$P\bigl(|X-\langle X\rangle|\ge\ell\sigma\bigr)\le\frac1{\ell^2}$ \sd}
 \voce{Continue}{\kw{densità} $\rho$: $P(X\in[x_1,x_2])=\int_{x_1}^{x_2}\rho(x)\,dx$ (blocco 19) \textperiodcentered\ uniforme: $\rho=\frac1{b-a}$ \textperiodcentered\ normale $N_{m,\sigma}$: entro $\sigma$, $2\sigma$, $3\sigma$: $0{,}6826$, $0{,}9544$, $0{,}9973$}
-\occhio{Limite centrale: $m_N$ è circa gaussiana, con deviazione standard $\frac\sigma{\sqrt N}$.}
+\occhio{Media e varianza (L33) sono svolte; il caso continuo è in L34. Limite centrale: $m_N$ è circa gaussiana, con deviazione standard $\frac\sigma{\sqrt N}$.}
 \end{bloccop}
-\begin{bloccop}{prob}{28}{Statistica}{L35 \textperiodcentered\ 16/12}
+\begin{bloccop}{prob}{28}{Statistica}{L34, L35 \textperiodcentered\ 14--16/12}
 \voce{Dati}{popolazione, campione casuale \textperiodcentered\ descrittiva e inferenziale \textperiodcentered\ $k\approx\sqrt N$ classi, classe modale}
 \formula{$m_X=\dfrac1N\sum_kX_k$ \qquad $\sum_k(X_k-m_X)=0$ \dimo\\[2pt]
 $s_X^2=\dfrac1{N-1}\sum_i(X_i-m_X)^2$}

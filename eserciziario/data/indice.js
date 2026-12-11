@@ -2308,27 +2308,27 @@ window.INDICE = {
 "title": "Lezioni 32–33 (10–11 dicembre 2026)",
 "topics": [
 "Introduzione alla probabilità",
-"Indipendenza, probabilità condizionata, distribuzione binomiale"
+"Indipendenza, probabilità condizionata, binomiale, media e varianza"
 ],
 "file": "scheda11",
-"count": 24,
+"count": 30,
 "levels": [
-7,
-14,
-3
+9,
+17,
+4
 ],
-"auto": 24,
-"mc": 12,
+"auto": 30,
+"mc": 15,
 "intro": [
 {
 "k": "box",
 "title": "Argomenti svolti",
-"html": "<ul><li><b>Lezione 32 (seconda ora) — Introduzione alla probabilità</b>. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\\frac{|E|}{|\\mathcal S|}$; legge dei grandi numeri; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili. </li><li><b>Lezione 33 — Indipendenza, probabilità condizionata, distribuzione binomiale</b>. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\\mid E_A)$; distribuzione di probabilità e variabile aleatoria; permutazioni, $n!$, coefficiente binomiale; distribuzione binomiale (o di Bernoulli); la macchina di Galton. </li></ul>"
+"html": "<ul><li><b>Lezione 32 (seconda ora) — Introduzione alla probabilità</b>. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\\frac{|E|}{|\\mathcal S|}$; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili. </li><li><b>Lezione 33 — Indipendenza, probabilità condizionata, binomiale, media e varianza</b>. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\\mid E_A)$; distribuzione di probabilità e variabile aleatoria; richiamo di permutazioni e coefficiente binomiale (L2); distribuzione binomiale (o di Bernoulli); la macchina di Galton; media empirica, valore atteso, varianza e deviazione standard. </li></ul>"
 },
 {
 "k": "box",
 "title": "Promemoria",
-"html": "<p><b>Eventi equiprobabili</b>: $P(E)=\\dfrac{|E|}{|\\mathcal S|}$ (casi favorevoli su casi possibili).<br><b>Incompatibili</b>: $E_1\\cap E_2=\\emptyset$, e allora $P(E_1\\cup E_2)=P(E_1)+P(E_2)$. <b>Opposto</b>: $E^c=\\mathcal S\\setminus E$, $P(E^c)=1-P(E)$. In generale $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$.<br><b>Indipendenti</b>: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$. <b>Condizionata</b>: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$; nel caso equiprobabile $P(E_B\\mid E_A)=\\dfrac{|E_A\\cap E_B|}{|E_A|}$. Indipendenti $\\iff P(E_B\\mid E_A)=P(E_B)$.<br><b>Contare</b>: $n$ oggetti si ordinano in $n!$ modi; $k$ oggetti fra $n$ si scelgono in $\\dfrac{n!}{(n-k)!}$ modi se conta l'ordine, in $\\dbinom nk=\\dfrac{n!}{k!\\,(n-k)!}$ modi se l'ordine non conta.<br><b>Binomiale</b>: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\\frac12$, $P(k)=\\dbinom nk\\dfrac1{2^n}$.</p>"
+"html": "<p><b>Eventi equiprobabili</b>: $P(E)=\\dfrac{|E|}{|\\mathcal S|}$ (casi favorevoli su casi possibili).<br><b>Incompatibili</b>: $E_1\\cap E_2=\\emptyset$, e allora $P(E_1\\cup E_2)=P(E_1)+P(E_2)$. <b>Opposto</b>: $E^c=\\mathcal S\\setminus E$, $P(E^c)=1-P(E)$. In generale $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$.<br><b>Indipendenti</b>: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$. <b>Condizionata</b>: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$; nel caso equiprobabile $P(E_B\\mid E_A)=\\dfrac{|E_A\\cap E_B|}{|E_A|}$. Indipendenti $\\iff P(E_B\\mid E_A)=P(E_B)$.<br><b>Contare</b>: $n$ oggetti si ordinano in $n!$ modi; $k$ oggetti fra $n$ si scelgono in $\\dfrac{n!}{(n-k)!}$ modi se conta l'ordine, in $\\dbinom nk=\\dfrac{n!}{k!\\,(n-k)!}$ modi se l'ordine non conta.<br><b>Binomiale</b>: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\\frac12$, $P(k)=\\dbinom nk\\dfrac1{2^n}$.<br><b>Media</b>: media empirica $m_N=\\frac1N\\sum_iX_i$; valore atteso $\\langle X\\rangle=\\sum_kx_k\\,P(X=x_k)$, $\\langle f(X)\\rangle=\\sum_kf(x_k)\\,P(X=x_k)$. <b>Varianza</b>: $\\sigma^2=\\sum_k(x_k-\\langle X\\rangle)^2P(X=x_k)=\\langle X^2\\rangle-\\langle X\\rangle^2$; deviazione standard $\\sigma=\\sqrt{\\sigma^2}$. Binomiale: $\\langle X\\rangle=np$, $\\sigma^2=np(1-p)$.</p>"
 },
 {
 "k": "attenzione",
@@ -2444,6 +2444,35 @@ window.INDICE = {
 {
 "k": "es",
 "n": 24
+}
+]
+},
+{
+"title": "Media, varianza e deviazione standard (L33)",
+"items": [
+{
+"k": "es",
+"n": 25
+},
+{
+"k": "es",
+"n": 26
+},
+{
+"k": "es",
+"n": 27
+},
+{
+"k": "es",
+"n": 28
+},
+{
+"k": "es",
+"n": 29
+},
+{
+"k": "es",
+"n": 30
 }
 ]
 }
@@ -2964,7 +2993,7 @@ window.INDICE = {
 "key": "seconda-prova",
 "title": "Seconda prova (lezioni 22–33)",
 "minuti": 120,
-"desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Media, varianza, normale e statistica si aggiungono con la prossima scheda.",
+"desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Variabili continue, normale e statistica si aggiungono con la prossima scheda.",
 "slots": [
 {
 "label": "Teoremi del calcolo differenziale",
@@ -3098,6 +3127,15 @@ window.INDICE = {
 "sec": 3
 }
 ]
+},
+{
+"label": "Media e varianza",
+"pool": [
+{
+"cap": "11",
+"sec": 4
+}
+]
 }
 ]
 },
@@ -3201,7 +3239,7 @@ window.INDICE = {
 "key": "probabilita",
 "title": "Probabilità",
 "minuti": 45,
-"desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale.",
+"desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale, media e varianza.",
 "slots": [
 {
 "label": "Eventi e probabilità",
@@ -3229,10 +3267,19 @@ window.INDICE = {
 "sec": 3
 }
 ]
+},
+{
+"label": "Media e varianza",
+"pool": [
+{
+"cap": "11",
+"sec": 4
+}
+]
 }
 ]
 }
 ],
-"totale": 447
+"totale": 453
 };
 window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda11", "scheda-recupero-1"];

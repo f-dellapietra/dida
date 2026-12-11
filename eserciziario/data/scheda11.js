@@ -94,10 +94,10 @@ capitolo("11", [
 {
 "n": 3,
 "level": 1,
-"text": "<p>Si lancia un dado $20$ volte e si ottiene <span class=\"dm\">$$3,\\ 6,\\ 1,\\ 6,\\ 2,\\ 5,\\ 6,\\ 4,\\ 1,\\ 3,\\ 6,\\ 2,\\ 5,\\ 1,\\ 4,\\ 6,\\ 3,\\ 2,\\ 6,\\ 5 .$$</span> (a) Calcolare la frequenza assoluta e la frequenza relativa del risultato $6$. (b) La frequenza relativa è lontana da $\\frac16$: si può concludere che il dado è truccato?</p>",
+"text": "<p>Si lancia un dado $20$ volte e si ottiene <span class=\"dm\">$$3,\\ 6,\\ 1,\\ 6,\\ 2,\\ 5,\\ 6,\\ 4,\\ 1,\\ 3,\\ 6,\\ 2,\\ 5,\\ 1,\\ 4,\\ 6,\\ 3,\\ 2,\\ 6,\\ 5 .$$</span> (a) Calcolare la frequenza assoluta e la frequenza relativa del risultato $6$. (b) Calcolare la frequenza relativa dei risultati pari e confrontarla con la probabilità di ottenere un numero pari.</p>",
 "steps": [
 "<p>(a) $F(6)=6$, $f(6)=\\frac6{20}=0{,}3$.</p>",
-"<p>(b) No: la legge dei grandi numeri dice che la frequenza relativa si avvicina alla probabilità quando il numero di prove è grande; su $20$ lanci scarti di questo tipo sono normali. Per decidere servono molti più lanci.</p>"
+"<p>(b) I pari sono $6,6,2,6,4,6,2,4,6,2,6$: $F=11$, $f=\\frac{11}{20}=0{,}55$, vicina ma non uguale alla probabilità $\\frac36=\\frac12$. Frequenza (osservata) e probabilità (del modello) sono cose diverse.</p>"
 ],
 "sec": 1,
 "id": "11-3",
@@ -126,12 +126,12 @@ capitolo("11", [
 },
 {
 "t": "mc",
-"p": "(b)",
+"p": "(b) frequenza relativa dei pari:",
 "o": [
-"no: su $20$ lanci scarti così sono normali; la legge dei grandi numeri riguarda un gran numero di prove",
-"sì: la frequenza relativa è quasi il doppio di $\\frac16$",
-"sì: in $20$ lanci il $6$ dovrebbe uscire esattamente $3$ o $4$ volte",
-"no: la frequenza relativa del $6$ è sempre uguale a $\\frac16$"
+"$0{,}55$",
+"$0{,}5$",
+"$0{,}45$",
+"$0{,}6$"
 ],
 "k": 0
 }
@@ -934,6 +934,228 @@ capitolo("11", [
 "sì: la probabilità di germinare di ogni seme resta $0{,}9$",
 "no: con $10$ semi la binomiale non si può usare",
 "sì: basta che i semi vengano dallo stesso lotto"
+],
+"k": 0
+}
+],
+"mode": "scritta"
+},
+{
+"n": 25,
+"level": 1,
+"text": "<p>In $8$ vaschette con $10$ semi ciascuna germinano rispettivamente $7$, $9$, $8$, $6$, $8$, $10$, $7$, $9$ semi. Sia $X$ il numero di semi germinati in una vaschetta. (a) Calcolare la media empirica $m_8$. (b) Calcolare le frequenze relative $f_8(7)$, $f_8(8)$, $f_8(9)$ e verificare che $m_8=\\sum_kk\\,f_8(k)$.</p>",
+"steps": [
+"<p>(a) $m_8=\\frac{7+9+8+6+8+10+7+9}8=\\frac{64}8=8$.</p>",
+"<p>(b) $f_8(7)=f_8(8)=f_8(9)=\\frac28=\\frac14$, $f_8(6)=f_8(10)=\\frac18$; $6\\cdot\\frac18+7\\cdot\\frac14+8\\cdot\\frac14+9\\cdot\\frac14+10\\cdot\\frac18=\\frac{6+14+16+18+10}8=8$.</p>"
+],
+"sec": 4,
+"id": "11-25",
+"q": [
+{
+"t": "num",
+"r": "8",
+"p": "(a) $m_8=$"
+},
+{
+"t": "num",
+"r": "1/4",
+"p": "(b) $f_8(7)=$"
+},
+{
+"t": "num",
+"r": "1/4",
+"p": "$f_8(8)=$"
+},
+{
+"t": "num",
+"r": "1/4",
+"p": "$f_8(9)=$"
+}
+],
+"mode": "scritta"
+},
+{
+"n": 26,
+"level": 1,
+"text": "<p>Una variabile aleatoria $X$ assume i valori $0$, $1$, $2$ con probabilità $0{,}5$, $0{,}3$, $0{,}2$. Calcolare $\\langle X\\rangle$, $\\langle X^2\\rangle$ e la varianza.</p>",
+"steps": [
+"<p>$\\langle X\\rangle=0\\cdot0{,}5+1\\cdot0{,}3+2\\cdot0{,}2=0{,}7$; $\\langle X^2\\rangle=0{,}3+4\\cdot0{,}2=1{,}1$; $\\sigma^2=1{,}1-0{,}7^2=0{,}61$ (e $\\sigma\\approx0{,}78$).</p>"
+],
+"sec": 4,
+"id": "11-26",
+"q": [
+{
+"t": "mc",
+"p": "$\\langle X\\rangle=$",
+"o": [
+"$0{,}7$",
+"$1$",
+"$0{,}5$",
+"$1{,}1$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\langle X^2\\rangle=$",
+"o": [
+"$1{,}1$",
+"$0{,}49$",
+"$0{,}7$",
+"$1{,}4$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\sigma^2=$",
+"o": [
+"$0{,}61$",
+"$0{,}4$",
+"$1{,}1$",
+"$0{,}21$"
+],
+"k": 0
+}
+],
+"mode": "mc"
+},
+{
+"n": 27,
+"level": 2,
+"text": "<p>Per giocare si pagano $2$ euro; si lancia un dado e si ricevono tanti euro quanto è il numero uscito. Sia $V$ la vincita netta. Calcolare il valore atteso di $V$. Il gioco conviene al giocatore?</p>",
+"steps": [
+"<p>$V=X-2$, con $X$ il risultato del dado: $\\langle V\\rangle=\\sum_{k=1}^6(k-2)\\frac16=\\frac72-2=\\frac32$. Sì: in media il giocatore guadagna $1{,}50$ euro a partita.</p>"
+],
+"sec": 4,
+"id": "11-27",
+"q": [
+{
+"t": "mc",
+"p": "$\\langle V\\rangle=$",
+"o": [
+"$\\frac{3}{2}$",
+"$\\frac{7}{2}$",
+"$- \\frac{1}{2}$",
+"$\\frac{1}{2}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "Il gioco",
+"o": [
+"conviene al giocatore",
+"non conviene al giocatore",
+"è equo"
+],
+"k": 0
+}
+],
+"mode": "mc"
+},
+{
+"n": 28,
+"level": 2,
+"text": "<p>In una popolazione di anfibi il $30\\%$ degli individui è infetto da un fungo. Si catturano $20$ individui (le catture sono indipendenti); sia $X$ il numero di infetti. Calcolare il valore atteso, la varianza e la deviazione standard di $X$.</p>",
+"steps": [
+"<p>Binomiale con $n=20$, $p=0{,}3$: $\\langle X\\rangle=np=6$, $\\sigma^2=np(1-p)=4{,}2$, $\\sigma=\\sqrt{4{,}2}\\approx2{,}05$.</p>"
+],
+"sec": 4,
+"id": "11-28",
+"q": [
+{
+"t": "num",
+"r": "6",
+"p": "$\\langle X\\rangle=$"
+},
+{
+"t": "num",
+"r": "4.2",
+"p": "$\\sigma^2=$"
+},
+{
+"t": "num",
+"r": "sqrt(4.2)",
+"p": "$\\sigma\\approx$ (due cifre decimali)",
+"tol": 0.01
+}
+],
+"mode": "scritta"
+},
+{
+"n": 29,
+"level": 2,
+"text": "<p>Si lancia un dado a quattro facce, numerate da $1$ a $4$, tutte con la stessa probabilità; sia $X$ il risultato. Calcolare $\\langle X\\rangle$, $\\langle X^2\\rangle$ e la varianza $\\sigma^2$.</p>",
+"steps": [
+"<p>$\\langle X\\rangle=\\frac{1+2+3+4}4=\\frac52$; $\\langle X^2\\rangle=\\frac{1+4+9+16}4=\\frac{15}2$; $\\sigma^2=\\frac{15}2-\\frac{25}4=\\frac54$.</p>"
+],
+"sec": 4,
+"id": "11-29",
+"q": [
+{
+"t": "mc",
+"p": "$\\langle X\\rangle=$",
+"o": [
+"$\\frac{5}{2}$",
+"$2$",
+"$3$",
+"$\\frac{10}{3}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\langle X^2\\rangle=$",
+"o": [
+"$\\frac{15}{2}$",
+"$\\frac{25}{4}$",
+"$30$",
+"$\\frac{5}{4}$"
+],
+"k": 0
+},
+{
+"t": "mc",
+"p": "$\\sigma^2=$",
+"o": [
+"$\\frac{5}{4}$",
+"$\\frac{5}{2}$",
+"$\\frac{1}{2}$",
+"$\\frac{15}{2}$"
+],
+"k": 0
+}
+],
+"mode": "mc"
+},
+{
+"n": 30,
+"level": 3,
+"text": "<p>La variabile $X$ vale $-1$ e $1$, ciascuno con probabilità $\\frac12$; la variabile $Y$ vale $-3$, $0$, $3$ con probabilità $\\frac16$, $\\frac23$, $\\frac16$. Verificare che $\\langle X\\rangle=\\langle Y\\rangle$ e calcolare le due varianze. Quale delle due variabili è più dispersa intorno alla media?</p>",
+"steps": [
+"<p>$\\langle X\\rangle=\\langle Y\\rangle=0$. $\\sigma_X^2=\\frac12+\\frac12=1$; $\\sigma_Y^2=9\\cdot\\frac16+0+9\\cdot\\frac16=3$. È più dispersa $Y$: assume spesso il valore $0$, ma quando se ne allontana lo fa di molto.</p>"
+],
+"sec": 4,
+"id": "11-30",
+"q": [
+{
+"t": "num",
+"r": "1",
+"p": "$\\sigma_X^2=$"
+},
+{
+"t": "num",
+"r": "3",
+"p": "$\\sigma_Y^2=$"
+},
+{
+"t": "mc",
+"p": "È più dispersa",
+"o": [
+"$Y$",
+"$X$",
+"nessuna delle due: hanno la stessa media"
 ],
 "k": 0
 }

@@ -488,13 +488,14 @@ def simulazioni(capitoli):
         ("Eventi e probabilità", S("11", "Eventi e probabilità")),
         ("Indipendenza e probabilità condizionata", S("11", "indipendenti")),
         ("Distribuzione e binomiale", S("11", "binomiale")),
+        ("Media e varianza", S("11", "Media, varianza")),
     ]
     return [
         {"key": "prima-prova", "title": "Prima prova (lezioni 1–21)", "minuti": 120,
          "desc": "Un esercizio per ciascun tipo di quesito della prova dell'11 novembre, nello stesso ordine.",
          "slots": [{"label": a, "pool": b} for a, b in prima]},
         {"key": "seconda-prova", "title": "Seconda prova (lezioni 22–33)", "minuti": 120,
-         "desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Media, varianza, normale e statistica si aggiungono con la prossima scheda.",
+         "desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Variabili continue, normale e statistica si aggiungono con la prossima scheda.",
          "slots": [{"label": a, "pool": b} for a, b in seconda]},
         {"key": "analisi", "title": "Derivate e integrali", "minuti": 60,
          "desc": "Teoremi del calcolo differenziale, Taylor, primitive, funzioni razionali e aree.",
@@ -503,7 +504,7 @@ def simulazioni(capitoli):
          "desc": "Vettori e rette, piani e matrici, determinante e Cramer, rango e Rouché–Capelli.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[6:10]]},
         {"key": "probabilita", "title": "Probabilità", "minuti": 45,
-         "desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale.",
+         "desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale, media e varianza.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[10:]]},
     ]
 

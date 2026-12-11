@@ -11,8 +11,8 @@
 
 \begin{vuoto}[Argomenti svolti]{}
 \begin{itemize}
-\item[\bul] \textbf{Lezione 32 (seconda ora) --- Introduzione alla probabilità}. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\frac{|E|}{|\mathcal S|}$; legge dei grandi numeri; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili.
-\item[\bul] \textbf{Lezione 33 --- Indipendenza, probabilità condizionata, distribuzione binomiale}. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\mid E_A)$; distribuzione di probabilità e variabile aleatoria; permutazioni, $n!$, coefficiente binomiale; distribuzione binomiale (o di Bernoulli); la macchina di Galton.
+\item[\bul] \textbf{Lezione 32 (seconda ora) --- Introduzione alla probabilità}. Fenomeni casuali, prove ripetute, frequenza assoluta e relativa; il modello probabilistico: spazio degli eventi $\mathcal S$, probabilità degli eventi elementari; eventi equiprobabili, $P(E)=\frac{|E|}{|\mathcal S|}$; eventi composti, due dadi; operazioni fra eventi, eventi incompatibili.
+\item[\bul] \textbf{Lezione 33 --- Indipendenza, probabilità condizionata, binomiale, media e varianza}. Eventi opposti, $P(E^c)=1-P(E)$; eventi indipendenti (moneta e dado); eventi non indipendenti (l'urna) e probabilità condizionata $P(E_B\mid E_A)$; distribuzione di probabilità e variabile aleatoria; richiamo di permutazioni e coefficiente binomiale (L2); distribuzione binomiale (o di Bernoulli); la macchina di Galton; media empirica, valore atteso, varianza e deviazione standard.
 \end{itemize}
 \end{vuoto}
 
@@ -23,7 +23,8 @@ Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (
 \textbf{Incompatibili}: $E_1\cap E_2=\emptyset$, e allora $P(E_1\cup E_2)=P(E_1)+P(E_2)$. \textbf{Opposto}: $E^c=\mathcal S\setminus E$, $P(E^c)=1-P(E)$. In generale $P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$.\\[2pt]
 \textbf{Indipendenti}: $P(E_1\cap E_2)=P(E_1)\,P(E_2)$. \textbf{Condizionata}: $P(E_B\mid E_A)=\dfrac{P(E_A\cap E_B)}{P(E_A)}$; nel caso equiprobabile $P(E_B\mid E_A)=\dfrac{|E_A\cap E_B|}{|E_A|}$. Indipendenti $\iff P(E_B\mid E_A)=P(E_B)$.\\[2pt]
 \textbf{Contare}: $n$ oggetti si ordinano in $n!$ modi; $k$ oggetti fra $n$ si scelgono in $\dfrac{n!}{(n-k)!}$ modi se conta l'ordine, in $\dbinom nk=\dfrac{n!}{k!\,(n-k)!}$ modi se l'ordine non conta.\\[2pt]
-\textbf{Binomiale}: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\frac12$, $P(k)=\dbinom nk\dfrac1{2^n}$.
+\textbf{Binomiale}: $n$ prove indipendenti, ciascuna con successo $S$ di probabilità $p$ (e $q=1-p$); $X$ = numero di successi: $P(X=k)=\dbinom nkp^kq^{n-k}$. Moneta e macchina di Galton: $p=q=\frac12$, $P(k)=\dbinom nk\dfrac1{2^n}$.\\[2pt]
+\textbf{Media}: media empirica $m_N=\frac1N\sum_iX_i$; valore atteso $\langle X\rangle=\sum_kx_k\,P(X=x_k)$, $\langle f(X)\rangle=\sum_kf(x_k)\,P(X=x_k)$. \textbf{Varianza}: $\sigma^2=\sum_k(x_k-\langle X\rangle)^2P(X=x_k)=\langle X^2\rangle-\langle X\rangle^2$; deviazione standard $\sigma=\sqrt{\sigma^2}$. Binomiale: $\langle X\rangle=np$, $\sigma^2=np(1-p)$.
 \end{vuoto}
 
 \boxr{\emergencystretch=1.5em \textbf{Errore da evitare.} Confondere incompatibili e indipendenti: due eventi incompatibili con probabilità positiva non sono mai indipendenti, perché se si verifica uno l'altro non può verificarsi.}
@@ -46,9 +47,9 @@ Si lancia un dado $20$ volte e si ottiene
 \[
 3,\ 6,\ 1,\ 6,\ 2,\ 5,\ 6,\ 4,\ 1,\ 3,\ 6,\ 2,\ 5,\ 1,\ 4,\ 6,\ 3,\ 2,\ 6,\ 5 .
 \]
-(a) Calcolare la frequenza assoluta e la frequenza relativa del risultato $6$. (b) La frequenza relativa è lontana da $\frac16$: si può concludere che il dado è truccato?
+(a) Calcolare la frequenza assoluta e la frequenza relativa del risultato $6$. (b) Calcolare la frequenza relativa dei risultati pari e confrontarla con la probabilità di ottenere un numero pari.
 \end{esercizio}
-\risp{(a) $F(6)=6$, $f(6)=\frac6{20}=0{,}3$. (b) No: la legge dei grandi numeri dice che la frequenza relativa si avvicina alla probabilità quando il numero di prove è grande; su $20$ lanci scarti di questo tipo sono normali. Per decidere servono molti più lanci.}
+\risp{(a) $F(6)=6$, $f(6)=\frac6{20}=0{,}3$. (b) I pari sono $6,6,2,6,4,6,2,4,6,2,6$: $F=11$, $f=\frac{11}{20}=0{,}55$, vicina ma non uguale alla probabilità $\frac36=\frac12$. Frequenza (osservata) e probabilità (del modello) sono cose diverse.}
 
 \begin{esercizio}[\liv{2}]
 Si lanciano $3$ monete. Scrivere lo spazio degli eventi e calcolare la probabilità di: (a) ottenere esattamente due teste; (b) ottenere almeno una testa (usare l'evento opposto); (c) ottenere tre risultati uguali.
@@ -160,5 +161,38 @@ Una macchina di Galton ha $5$ file di chiodi e le scatole $0,1,\dots,5$. (a) Qua
 I semi di un lotto germinano ciascuno con probabilità $0{,}9$. Se ne seminano $10$ in vaschette separate. (a) Qual è la probabilità che germinino tutti? (b) Qual è la probabilità che ne germinino almeno $9$? (c) Se i $10$ semi fossero nella stessa vaschetta, il modello binomiale sarebbe ancora adatto? Perché?
 \end{esercizio}
 \risp{(a) $0{,}9^{10}\approx0{,}349$. (b) $0{,}9^{10}+10\cdot0{,}9^9\cdot0{,}1\approx0{,}349+0{,}387=0{,}736$. (c) Meno: la binomiale richiede prove indipendenti; semi della stessa vaschetta condividono terra, acqua e luce, e possono fallire tutti insieme (per esempio se la vaschetta si secca).}
+
+%-------------------------------------------------------------------
+\section{Media, varianza e deviazione standard (L33)}
+
+\begin{esercizio}[\liv{1}]
+In $8$ vaschette con $10$ semi ciascuna germinano rispettivamente $7$, $9$, $8$, $6$, $8$, $10$, $7$, $9$ semi. Sia $X$ il numero di semi germinati in una vaschetta. (a) Calcolare la media empirica $m_8$. (b) Calcolare le frequenze relative $f_8(7)$, $f_8(8)$, $f_8(9)$ e verificare che $m_8=\sum_kk\,f_8(k)$.
+\end{esercizio}
+\risp{(a) $m_8=\frac{7+9+8+6+8+10+7+9}8=\frac{64}8=8$. (b) $f_8(7)=f_8(8)=f_8(9)=\frac28=\frac14$, $f_8(6)=f_8(10)=\frac18$; $6\cdot\frac18+7\cdot\frac14+8\cdot\frac14+9\cdot\frac14+10\cdot\frac18=\frac{6+14+16+18+10}8=8$.}
+
+\begin{esercizio}[\liv{1}]
+Una variabile aleatoria $X$ assume i valori $0$, $1$, $2$ con probabilità $0{,}5$, $0{,}3$, $0{,}2$. Calcolare $\langle X\rangle$, $\langle X^2\rangle$ e la varianza.
+\end{esercizio}
+\risp{$\langle X\rangle=0\cdot0{,}5+1\cdot0{,}3+2\cdot0{,}2=0{,}7$; $\langle X^2\rangle=0{,}3+4\cdot0{,}2=1{,}1$; $\sigma^2=1{,}1-0{,}7^2=0{,}61$ (e $\sigma\approx0{,}78$).}
+
+\begin{esercizio}[\liv{2}]
+Per giocare si pagano $2$ euro; si lancia un dado e si ricevono tanti euro quanto è il numero uscito. Sia $V$ la vincita netta. Calcolare il valore atteso di $V$. Il gioco conviene al giocatore?
+\end{esercizio}
+\risp{$V=X-2$, con $X$ il risultato del dado: $\langle V\rangle=\sum_{k=1}^6(k-2)\frac16=\frac72-2=\frac32$. Sì: in media il giocatore guadagna $1{,}50$ euro a partita.}
+
+\begin{esercizio}[\liv{2}]
+In una popolazione di anfibi il $30\%$ degli individui è infetto da un fungo. Si catturano $20$ individui (le catture sono indipendenti); sia $X$ il numero di infetti. Calcolare il valore atteso, la varianza e la deviazione standard di $X$.
+\end{esercizio}
+\risp{Binomiale con $n=20$, $p=0{,}3$: $\langle X\rangle=np=6$, $\sigma^2=np(1-p)=4{,}2$, $\sigma=\sqrt{4{,}2}\approx2{,}05$.}
+
+\begin{esercizio}[\liv{2}]
+Si lancia un dado a quattro facce, numerate da $1$ a $4$, tutte con la stessa probabilità; sia $X$ il risultato. Calcolare $\langle X\rangle$, $\langle X^2\rangle$ e la varianza $\sigma^2$.
+\end{esercizio}
+\risp{$\langle X\rangle=\frac{1+2+3+4}4=\frac52$; $\langle X^2\rangle=\frac{1+4+9+16}4=\frac{15}2$; $\sigma^2=\frac{15}2-\frac{25}4=\frac54$.}
+
+\begin{esercizio}[\liv{3}]
+La variabile $X$ vale $-1$ e $1$, ciascuno con probabilità $\frac12$; la variabile $Y$ vale $-3$, $0$, $3$ con probabilità $\frac16$, $\frac23$, $\frac16$. Verificare che $\langle X\rangle=\langle Y\rangle$ e calcolare le due varianze. Quale delle due variabili è più dispersa intorno alla media?
+\end{esercizio}
+\risp{$\langle X\rangle=\langle Y\rangle=0$. $\sigma_X^2=\frac12+\frac12=1$; $\sigma_Y^2=9\cdot\frac16+0+9\cdot\frac16=3$. È più dispersa $Y$: assume spesso il valore $0$, ma quando se ne allontana lo fa di molto.}
 
 \stampasoluzioni
