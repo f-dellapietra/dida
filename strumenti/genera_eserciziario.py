@@ -489,13 +489,15 @@ def simulazioni(capitoli):
         ("Indipendenza e probabilità condizionata", S("11", "indipendenti")),
         ("Distribuzione e binomiale", S("11", "binomiale")),
         ("Media e varianza", S("11", "Media, varianza")),
+        ("Variabili continue e normale", S("12", "Variabili continue") + S("12", "normale")),
+        ("Statistica", S("12", "Statistica")),
     ]
     return [
         {"key": "prima-prova", "title": "Prima prova (lezioni 1–21)", "minuti": 120,
          "desc": "Un esercizio per ciascun tipo di quesito della prova dell'11 novembre, nello stesso ordine.",
          "slots": [{"label": a, "pool": b} for a, b in prima]},
-        {"key": "seconda-prova", "title": "Seconda prova (lezioni 22–33)", "minuti": 120,
-         "desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Variabili continue, normale e statistica si aggiungono con la prossima scheda.",
+        {"key": "seconda-prova", "title": "Seconda prova (lezioni 22–35)", "minuti": 120,
+         "desc": "Calcolo differenziale, integrali, algebra lineare, probabilità e statistica.",
          "slots": [{"label": a, "pool": b} for a, b in seconda]},
         {"key": "analisi", "title": "Derivate e integrali", "minuti": 60,
          "desc": "Teoremi del calcolo differenziale, Taylor, primitive, funzioni razionali e aree.",
@@ -503,8 +505,8 @@ def simulazioni(capitoli):
         {"key": "algebra-lineare", "title": "Algebra lineare", "minuti": 60,
          "desc": "Vettori e rette, piani e matrici, determinante e Cramer, rango e Rouché–Capelli.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[6:10]]},
-        {"key": "probabilita", "title": "Probabilità", "minuti": 45,
-         "desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale, media e varianza.",
+        {"key": "probabilita", "title": "Probabilità e statistica", "minuti": 60,
+         "desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, variabili continue e normale, statistica.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[10:]]},
     ]
 

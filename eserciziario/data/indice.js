@@ -2479,6 +2479,298 @@ window.INDICE = {
 ]
 },
 {
+"key": "12",
+"label": "Scheda 12",
+"title": "Lezioni 34–35 (14–16 dicembre 2026)",
+"topics": [],
+"file": "scheda12",
+"count": 56,
+"levels": [
+16,
+28,
+12
+],
+"auto": 56,
+"mc": 28,
+"intro": [
+{
+"k": "box",
+"title": "Argomenti",
+"html": "<ul><li><b>Lezione 34 — Variabili continue e distribuzione normale</b>. Variabili aleatorie continue; distribuzione uniforme; densità di probabilità $\\rho$, probabilità come integrale, valore atteso e varianza di una variabile continua; la distribuzione normale $N_{m,\\sigma}$ e le probabilità $0{,}6826$, $0{,}9544$, $0{,}9973$; il teorema del limite centrale. </li><li><b>Lezione 35 — Statistica</b>. Popolazione e campione; frequenze, classi e istogrammi, classe modale e moda; media campionaria, mediana, quartili; varianza e deviazione standard campionarie; media e varianza di una popolazione. </li><li><b>Ripasso della probabilità (L32–L33)</b>. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata. </li></ul>"
+},
+{
+"k": "box",
+"title": "Promemoria",
+"html": "<p><b>Probabilità</b>: $P(E^c)=1-P(E)$; $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$; indipendenti: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$; condizionata: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$. Binomiale: $P(X=k)=\\dbinom nkp^k(1-p)^{n-k}$, $\\langle X\\rangle=np$, $\\sigma^2=np(1-p)$.<br><b>Variabili continue</b>: $P\\bigl(X\\in[x_1,x_2]\\bigr)=\\displaystyle\\int_{x_1}^{x_2}\\rho(x)\\,dx$, con $\\rho\\ge0$ e $\\displaystyle\\int_a^b\\rho(x)\\,dx=1$; $\\langle X\\rangle=\\displaystyle\\int_a^bx\\,\\rho(x)\\,dx$, $\\sigma^2=\\displaystyle\\int_a^b\\bigl(x-\\langle X\\rangle\\bigr)^2\\rho(x)\\,dx$. Uniforme su $[a,b]$: $\\rho(x)=\\frac1{b-a}$.<br><b>Normale</b> $N_{m,\\sigma}(x)=\\frac1{\\sqrt{2\\pi\\sigma^2}}e^{-(x-m)^2/(2\\sigma^2)}$: $P(|X-m|\\le\\sigma)\\simeq0{,}6826$, $P(|X-m|\\le2\\sigma)\\simeq0{,}9544$, $P(|X-m|\\le3\\sigma)\\simeq0{,}9973$. <b>Limite centrale</b>: per $N$ grande $m_N$ è approssimativamente normale con media $\\langle X\\rangle$ e deviazione standard $\\frac\\sigma{\\sqrt N}$.<br><b>Statistica</b>: $m_X=\\frac1N\\sum_kX_k=\\sum_ix_if_i$; mediana: il dato centrale (la media dei due centrali se $N$ è pari); moda: il valore (o la classe) di frequenza massima; $s_X^2=\\frac1{N-1}\\sum_k(X_k-m_X)^2$, $s_X=\\sqrt{s_X^2}$. Popolazione: $\\mu=\\frac1M\\sum_iy_i$, $\\sigma^2=\\frac1M\\sum_i(y_i-\\mu)^2$.</p>"
+},
+{
+"k": "attenzione",
+"html": "<p><b>Errore da evitare.</b> Confondere la densità con una probabilità: $\\rho(x)$ può essere maggiore di $1$, e per una variabile continua $P(X=x_0)=0$. Le probabilità sono le aree sotto il grafico di $\\rho$.</p>"
+}
+],
+"sections": [
+{
+"title": "Eventi e valore atteso (ripasso)",
+"items": [
+{
+"k": "es",
+"n": 1
+},
+{
+"k": "es",
+"n": 2
+},
+{
+"k": "es",
+"n": 3
+},
+{
+"k": "es",
+"n": 4
+},
+{
+"k": "es",
+"n": 5
+},
+{
+"k": "es",
+"n": 6
+},
+{
+"k": "es",
+"n": 7
+},
+{
+"k": "es",
+"n": 8
+},
+{
+"k": "es",
+"n": 9
+},
+{
+"k": "es",
+"n": 10
+},
+{
+"k": "es",
+"n": 11
+}
+]
+},
+{
+"title": "Contare: urne, lotto e carte (ripasso)",
+"items": [
+{
+"k": "es",
+"n": 12
+},
+{
+"k": "es",
+"n": 13
+},
+{
+"k": "es",
+"n": 14
+},
+{
+"k": "es",
+"n": 15
+},
+{
+"k": "es",
+"n": 16
+},
+{
+"k": "es",
+"n": 17
+},
+{
+"k": "es",
+"n": 18
+}
+]
+},
+{
+"title": "Distribuzione binomiale (ripasso)",
+"items": [
+{
+"k": "es",
+"n": 19
+},
+{
+"k": "es",
+"n": 20
+},
+{
+"k": "es",
+"n": 21
+},
+{
+"k": "es",
+"n": 22
+},
+{
+"k": "es",
+"n": 23
+},
+{
+"k": "es",
+"n": 24
+},
+{
+"k": "es",
+"n": 25
+},
+{
+"k": "es",
+"n": 26
+},
+{
+"k": "es",
+"n": 27
+},
+{
+"k": "es",
+"n": 28
+},
+{
+"k": "es",
+"n": 29
+}
+]
+},
+{
+"title": "Probabilità condizionata (ripasso)",
+"items": [
+{
+"k": "es",
+"n": 30
+},
+{
+"k": "es",
+"n": 31
+},
+{
+"k": "es",
+"n": 32
+},
+{
+"k": "es",
+"n": 33
+},
+{
+"k": "es",
+"n": 34
+},
+{
+"k": "es",
+"n": 35
+},
+{
+"k": "es",
+"n": 36
+},
+{
+"k": "es",
+"n": 37
+}
+]
+},
+{
+"title": "Variabili continue (L34)",
+"items": [
+{
+"k": "es",
+"n": 38
+},
+{
+"k": "es",
+"n": 39
+},
+{
+"k": "es",
+"n": 40
+},
+{
+"k": "es",
+"n": 41
+},
+{
+"k": "es",
+"n": 42
+},
+{
+"k": "es",
+"n": 43
+}
+]
+},
+{
+"title": "Distribuzione normale e limite centrale (L34)",
+"items": [
+{
+"k": "es",
+"n": 44
+},
+{
+"k": "es",
+"n": 45
+},
+{
+"k": "es",
+"n": 46
+},
+{
+"k": "es",
+"n": 47
+},
+{
+"k": "es",
+"n": 48
+}
+]
+},
+{
+"title": "Statistica (L35)",
+"items": [
+{
+"k": "es",
+"n": 49
+},
+{
+"k": "es",
+"n": 50
+},
+{
+"k": "es",
+"n": 51
+},
+{
+"k": "es",
+"n": 52
+},
+{
+"k": "es",
+"n": 53
+},
+{
+"k": "es",
+"n": 54
+},
+{
+"k": "es",
+"n": 55
+},
+{
+"k": "es",
+"n": 56
+}
+]
+}
+]
+},
+{
 "key": "R1",
 "label": "Scheda di recupero R1",
 "title": "Recupero della prima prova",
@@ -2991,9 +3283,9 @@ window.INDICE = {
 },
 {
 "key": "seconda-prova",
-"title": "Seconda prova (lezioni 22–33)",
+"title": "Seconda prova (lezioni 22–35)",
 "minuti": 120,
-"desc": "Calcolo differenziale, integrali, algebra lineare, probabilità. Variabili continue, normale e statistica si aggiungono con la prossima scheda.",
+"desc": "Calcolo differenziale, integrali, algebra lineare, probabilità e statistica.",
 "slots": [
 {
 "label": "Teoremi del calcolo differenziale",
@@ -3136,6 +3428,28 @@ window.INDICE = {
 "sec": 4
 }
 ]
+},
+{
+"label": "Variabili continue e normale",
+"pool": [
+{
+"cap": "12",
+"sec": 5
+},
+{
+"cap": "12",
+"sec": 6
+}
+]
+},
+{
+"label": "Statistica",
+"pool": [
+{
+"cap": "12",
+"sec": 7
+}
+]
 }
 ]
 },
@@ -3237,9 +3551,9 @@ window.INDICE = {
 },
 {
 "key": "probabilita",
-"title": "Probabilità",
-"minuti": 45,
-"desc": "Eventi, indipendenza e probabilità condizionata, distribuzione binomiale, media e varianza.",
+"title": "Probabilità e statistica",
+"minuti": 60,
+"desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, variabili continue e normale, statistica.",
 "slots": [
 {
 "label": "Eventi e probabilità",
@@ -3276,10 +3590,32 @@ window.INDICE = {
 "sec": 4
 }
 ]
+},
+{
+"label": "Variabili continue e normale",
+"pool": [
+{
+"cap": "12",
+"sec": 5
+},
+{
+"cap": "12",
+"sec": 6
+}
+]
+},
+{
+"label": "Statistica",
+"pool": [
+{
+"cap": "12",
+"sec": 7
+}
+]
 }
 ]
 }
 ],
-"totale": 453
+"totale": 509
 };
-window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda11", "scheda-recupero-1"];
+window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda11", "scheda12", "scheda-recupero-1"];
