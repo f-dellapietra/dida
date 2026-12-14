@@ -2496,7 +2496,7 @@ window.INDICE = {
 {
 "k": "box",
 "title": "Argomenti",
-"html": "<ul><li><b>Lezione 34 — Variabili continue e distribuzione normale</b>. Variabili aleatorie continue; distribuzione uniforme; densità di probabilità $\\rho$, probabilità come integrale, valore atteso e varianza di una variabile continua; la distribuzione normale $N_{m,\\sigma}$ e le probabilità $0{,}6826$, $0{,}9544$, $0{,}9973$; il teorema del limite centrale. </li><li><b>Lezione 35 — Statistica</b>. Popolazione e campione; frequenze, classi e istogrammi, classe modale e moda; media campionaria, mediana, quartili; varianza e deviazione standard campionarie; media e varianza di una popolazione. </li><li><b>Ripasso della probabilità (L32–L33)</b>. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata. </li></ul>"
+"html": "<ul><li><b>Lezione 34 — Esercizi di probabilità, variabili continue, inizio della statistica</b>. Esercizi di probabilità; cenni sulle variabili aleatorie continue: densità di probabilità $\\rho$ e probabilità come integrale, distribuzione uniforme, distribuzione normale $N_{m,\\sigma}$ e limite centrale; popolazione e campione, frequenze, classi e istogrammi, classe modale e moda. </li><li><b>Lezione 35 — Statistica ed esercizi di probabilità</b>. Media campionaria, mediana, quartili; varianza e deviazione standard campionarie; media e varianza di una popolazione. </li><li><b>Ripasso della probabilità (L32–L33)</b>. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata. </li></ul>"
 },
 {
 "k": "box",

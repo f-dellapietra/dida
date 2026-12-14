@@ -25,7 +25,7 @@
 \usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric}
 \usepackage{flowfram}  % colonne vere dalla pagina 3: i riquadri si spezzano a fine colonna
 
-\newcommand{\fatte}{34}   % ultima fermata percorsa: 34 = L33 (11/12)
+\newcommand{\fatte}{35}   % ultima fermata percorsa: 35 = L34 (14/12)
 
 % ---------------------------------------------------------------- caratteri
 \newcommand{\hf}{\fontfamily{Montserrat-LF}\selectfont}          % titoli
@@ -304,7 +304,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \textcolor{alge}{5} & Potenze e radici & \textcolor{deri}{15} & Estremi, ottimizzazione & \textcolor{line}{24} & Matrici\\
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & Sistemi lineari\\
 \textcolor{funz}{7} & Funzioni & \textcolor{deri}{17} & Studio di funzione & \textcolor{prob}{26} & Probabilità\\
-\textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & \bp{Variabili aleatorie \clessidra}\\
+\textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & Variabili aleatorie\\
 \textcolor{trig}{9} & Trigonometria, domini & \textcolor{inte}{19} & L'integrale & \textcolor{prob}{28} & \bp{Statistica \clessidra}\\
 \textcolor{succ}{10} & Successioni & & & &
 \end{tabular}
@@ -990,21 +990,22 @@ Galton: \ $P(k)=\dbinom nk\dfrac1{2^n}$}
 \voce{Lettura}{formula del prodotto, probabilità totale e Bayes, test diagnostico: Approfondimento 33.1}
 \occhio{Incompatibili $\ne$ indipendenti. La binomiale richiede prove indipendenti e $p$ costante. L'equiprobabilità è un'ipotesi del modello: la verifica è sperimentale.}
 \end{blocco}
-\begin{bloccop}{prob}{27}{Variabili aleatorie}{L33, L34 \textperiodcentered\ 11--14/12}
+\begin{blocco}{prob}{27}{Variabili aleatorie}{L33, L34 \textperiodcentered\ 11--14/12}
 \formula{media empirica $m_N=\dfrac1N\sum_iX_i=\sum_kx_k\,f_N(x_k)$\\[3pt]
 $\langle X\rangle=\sum_kx_k\,P(X=x_k)$ \qquad $\langle f(X)\rangle=\sum_kf(x_k)\,P(X=x_k)$\\[3pt]
 $\sigma^2=\bigl\langle(X-\langle X\rangle)^2\bigr\rangle=\langle X^2\rangle-\langle X\rangle^2$, \ $\sigma=\sqrt{\sigma^2}$\\[3pt]
 binomiale: \ $\langle X\rangle=np$, \ $\sigma^2=np(1-p)$}
 \voce{Continue}{\kw{densità} $\rho$: $P(X\in[x_1,x_2])=\int_{x_1}^{x_2}\rho(x)\,dx$ (blocco 19) \textperiodcentered\ uniforme: $\rho=\frac1{b-a}$ \textperiodcentered\ normale $N_{m,\sigma}$: entro $\sigma$, $2\sigma$, $3\sigma$: $0{,}6826$, $0{,}9544$, $0{,}9973$}
-\occhio{Media e varianza (L33) sono svolte; il caso continuo è in L34. Limite centrale: $m_N$ è circa gaussiana, con deviazione standard $\frac\sigma{\sqrt N}$.}
-\end{bloccop}
-\begin{bloccop}{prob}{28}{Statistica}{L34, L35 \textperiodcentered\ 14--16/12}
+\occhio{Il caso continuo è un cenno (L34). La densità non è una probabilità: le probabilità sono aree. Limite centrale: $m_N$ è circa gaussiana, con deviazione standard $\frac\sigma{\sqrt N}$.}
+\end{blocco}
+\begin{bloccop}{prob}{28}{Statistica}{L34, L35 \textperiodcentered\ 14--16/12 (iniziata il 14/12)}
 \voce{Dati}{popolazione, campione casuale \textperiodcentered\ descrittiva e inferenziale \textperiodcentered\ $k\approx\sqrt N$ classi, classe modale}
 \formula{$m_X=\dfrac1N\sum_kX_k$ \qquad $\sum_k(X_k-m_X)=0$ \dimo\\[2pt]
 $s_X^2=\dfrac1{N-1}\sum_i(X_i-m_X)^2$}
 \voce{Posizione}{mediana $Me$, quartili $Q_1$, $Q_2$, $Q_3$, scarto interquartile, box plot}
-\voce{Campioni}{$\langle m_N\rangle=\mu$ (non distorto); $\langle s_N^2\rangle=\sigma^2$ solo con $N-1$ \textperiodcentered\ $\mu\in\bigl(m_N\pm1{,}96\frac\sigma{\sqrt N}\bigr)$, livello di fiducia $95\%$}
-\occhio{La media risente dei valori anomali, la mediana no. $\mu$ non è aleatoria: livello di fiducia, non probabilità.}
+\voce{Campioni}{$\langle m_N\rangle=\mu$ (non distorto); $\langle s_N^2\rangle=\sigma^2$ solo con $N-1$}
+\voce{Lettura}{legge della media e intervalli di confidenza: Approfondimento 35.1}
+\occhio{La media risente dei valori anomali, la mediana no.}
 \end{bloccop}
 
 \end{document}
