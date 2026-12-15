@@ -1,0 +1,158 @@
+<!--
+id: a1-medie
+anno: 1
+ordine: 3
+tipo: opzione
+dopo: a1-3
+etichetta: Opzione dell'incontro 3
+titolo: Archita e le tre medie
+corto: Le tre medie
+breve: Dal frammento di Archita sulle tre medie si ricavano le formule, e si scopre che 8 e 9 sono la media armonica e la media aritmetica di 6 e 12. Poi si dimostra che un intervallo superparticolare non si divide in due parti uguali, e quindi che il tono non ha una metà razionale.
+durata: 70 minuti
+percorso: al posto della seconda parte dell'incontro 3, dopo la tavoletta
+prerequisiti: frazioni e proporzioni, un'equazione letterale di primo grado; per il semicerchio, i teoremi di Euclide
+lab:
+parole: Archita, Taranto, Porfirio, media aritmetica, media geometrica, media armonica, superparticolare, teorema di Archita, tono, semitono, semicerchio, teoremi di Euclide, Boezio, Sectio Canonis, quadrati consecutivi
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Fra 6 e 12, perché proprio 8 e 9?<span class="mini">Si pone appena la classe ha dato un nome ai rapporti della tavoletta. Le prime risposte («sono in mezzo», «8 e 9 fanno il tono») vanno scritte alla lavagna; il frammento di Archita le mette in ordine.</span></p>
+<p>Nella tavoletta i numeri 8 e 9 hanno una ragione precisa. Il 9 è la media aritmetica di 6 e 12, l'8 è la media armonica. Le due medie tagliano l'ottava negli stessi due pezzi, quinta e quarta, in ordine inverso, e la relazione \(6\cdot12=8\cdot9\) lo esprime in una riga. Gli studenti partono da un testo antico, lo traducono in formule e dimostrano una proprietà generale.</p>
+<p>La seconda metà affronta una domanda che sembra tecnica. Si può dividere il tono in due semitoni uguali? La risposta è no, se si vogliono rapporti razionali, ed è la prima dimostrazione di impossibilità del modulo. Nell'<a href="#/u/a1-5">incontro 5</a> la stessa idea, la fattorizzazione unica, dimostra che le quinte non si chiudono.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>Dal frammento alle formule.</b> Si legge il frammento nel riquadro della scheda M e i gruppi traducono le tre definizioni in uguaglianze (attività 1a-c). La media armonica è la più difficile. Conviene leggerla sui numeri prima che in lettere. L'8 supera il 6 di un terzo di 6, e il 12 supera l'8 di un terzo di 12.</div></li>
+<li><span class="min">15'</span><div><b>Il prodotto delle medie.</b> I gruppi controllano le terne 6, 9, 12 e 6, 8, 12 e 3, 6, 12 (attività 1d), poi dividono quinta, quarta e tono con le due medie (attività 2). Le parti date dalla media aritmetica e da quella armonica sono le stesse, in ordine inverso. Si dimostra \(A\cdot H=ac\) e se ne ricava \(\frac Aa=\frac cH\). Nella tavoletta è \(6\cdot12=8\cdot9\).</div></li>
+<li><span class="min">15'</span><div><b>Si può dividere il tono a metà?</b> Le due medie dividono il tono \(\frac98\) in \(\frac{17}{16}\) e \(\frac{18}{17}\), quasi uguali. Si lascia cercare ai gruppi una frazione \(x\) con \(x\cdot x=\frac98\), con la calcolatrice. Poi si guida la dimostrazione per il tono (attività 5a-b): se \(\frac{p^2}{q^2}=\frac98\) con la frazione ridotta, allora \(p^2=9\) e \(q^2=8\), e 8 non è un quadrato.</div></li>
+<li><span class="min">25'</span><div><b>Il teorema di Archita.</b> Si definiscono gli intervalli superparticolari, \(\frac{n+1}{n}\), e si ripete il ragionamento in generale (attività 5c-e). Si arriva a due quadrati consecutivi, e la tabella delle differenze fra quadrati mostra che due quadrati di interi positivi differiscono almeno di 3. Si chiude con l'attività 5f. Il teorema riguarda i superparticolari, e due quinte, \(\frac94\), si dividono a metà senza problemi.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Si spezza fra il prodotto delle medie e la domanda sul tono, cioè fra le attività 1-2 e l'attività 5. Le attività 3 (medie di lunghezze e di frequenze) e 4 (le tre medie nel semicerchio) si danno per casa; la 4 usa i teoremi di Euclide e si può rinviare.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Le tre medie</h3>
+<p>Archita definisce le medie con le parole, e la traduzione in formule è il primo esercizio. Siano \(a\lt c\) due numeri positivi e \(b\) un numero compreso fra loro.</p>
+<ul>
+<li>\(b\) è media aritmetica se \(b-a=c-b\), cioè \(b=\dfrac{a+c}2\);</li>
+<li>\(b\) è media geometrica se \(\dfrac ab=\dfrac bc\), cioè \(b^2=ac\) e \(b=\sqrt{ac}\);</li>
+<li>\(b\) è media armonica se \(\dfrac{b-a}{a}=\dfrac{c-b}{c}\), cioè \(b=\dfrac{2ac}{a+c}\).</li>
+</ul>
+<p>In parole, \(b\) supera \(a\) di una certa frazione di \(a\), e \(c\) supera \(b\) della stessa frazione di \(c\). La formula si ricava togliendo i denominatori. Si ha \(c(b-a)=a(c-b)\), cioè \(bc-ac=ac-ab\), quindi \(b(a+c)=2ac\). Con \(a=6\) e \(c=12\) la media aritmetica è 9, l'armonica è 8, la geometrica è \(\sqrt{72}\), che non è un intero. Archita osserva anche che nella terna aritmetica il rapporto fra i due termini maggiori è il più piccolo (\(\frac{12}9=\frac43\) contro \(\frac96=\frac32\)) e che nella terna armonica succede il contrario.</p>
+
+<div class="teor"><b>Proposizione.</b> Siano \(a,c>0\) e siano \(A\), \(G\), \(H\) le loro medie aritmetica, geometrica e armonica. Allora \(A\cdot H=G^2=ac\) e \(H\le G\le A\), con uguaglianze solo se \(a=c\).</div>
+<div class="dim"><i>Dimostrazione.</i> Il prodotto si calcola direttamente.
+\[ A\cdot H=\frac{a+c}2\cdot\frac{2ac}{a+c}=ac=G^2 . \]
+Per la disuguaglianza fra \(A\) e \(G\) basta scrivere \(A-G=\dfrac{a+c}2-\sqrt{ac}=\dfrac{\left(\sqrt a-\sqrt c\right)^2}2\ge0\), con l'uguaglianza solo se \(a=c\). Infine \(H=\dfrac{G^2}{A}\le G\), perché \(G\le A\).</div>
+
+<p>Da \(A\cdot H=a\cdot c\), dividendo per \(a\cdot H\), si ottiene \(\frac Aa=\frac cH\), e dividendo per \(a\cdot A\) si ottiene \(\frac Ha=\frac cA\). Se \(a\) e \(c\) sono le frequenze degli estremi di un intervallo, le due medie lo dividono negli stessi due pezzi, in ordine inverso. È ciò che gli studenti vedono nella tabella dell'attività 2.</p>
+
+<div class="tabella"><table class="dati">
+<tr><th>intervallo</th><th>\(a:c\)</th><th>\(A\)</th><th>parti con \(A\)</th><th>\(H\)</th><th>parti con \(H\)</th></tr>
+<tr><td>ottava</td><td>\(1:2\)</td><td>\(\frac32\)</td><td>\(\frac32\), \(\frac43\)</td><td>\(\frac43\)</td><td>\(\frac43\), \(\frac32\)</td></tr>
+<tr><td>quinta</td><td>\(2:3\)</td><td>\(\frac52\)</td><td>\(\frac54\), \(\frac65\)</td><td>\(\frac{12}5\)</td><td>\(\frac65\), \(\frac54\)</td></tr>
+<tr><td>quarta</td><td>\(3:4\)</td><td>\(\frac72\)</td><td>\(\frac76\), \(\frac87\)</td><td>\(\frac{24}7\)</td><td>\(\frac87\), \(\frac76\)</td></tr>
+<tr><td>tono</td><td>\(8:9\)</td><td>\(\frac{17}2\)</td><td>\(\frac{17}{16}\), \(\frac{18}{17}\)</td><td>\(\frac{144}{17}\)</td><td>\(\frac{18}{17}\), \(\frac{17}{16}\)</td></tr>
+</table></div>
+<p>Dividendo la quinta compaiono la terza maggiore \(\frac54\) e la terza minore \(\frac65\). Dividendo la quarta compare \(\frac87\), che ritorna nei tetracordi di Archita. Dividendo il tono si ottengono \(\frac{17}{16}=1{,}0625\) e \(\frac{18}{17}\approx1{,}0588\), due semitoni quasi uguali. Il loro quoziente è \(\frac{289}{288}\), diverso da 1 (esercizio 6).</p>
+
+<h3>Lunghezze e frequenze</h3>
+<p>Nella tavoletta compaiono entrambe le medie per via della proporzionalità inversa fra lunghezze e frequenze. Se due corde lunghe \(L_1\) e \(L_2\) hanno frequenze \(\frac k{L_1}\) e \(\frac k{L_2}\), la corda lunga quanto la media aritmetica delle lunghezze ha frequenza</p>
+\[ \frac{k}{(L_1+L_2)/2}=\frac{2\,\frac k{L_1}\cdot\frac k{L_2}}{\frac k{L_1}+\frac k{L_2}}, \]
+<p>cioè la media armonica delle frequenze. Su una corda di 100 cm, con la metà di 50 cm, la media aritmetica delle lunghezze, 75 cm, dà il Fa \(\left(\frac43\right)\); la media armonica, circa 66,7 cm, dà il Sol \(\left(\frac32\right)\). Passando dalle lunghezze alle frequenze le due medie si scambiano i ruoli (attività 3).</p>
+
+<h3>Le tre medie nel semicerchio</h3>
+<p>Su un segmento \(PQ\) lungo \(a+c\) si prende \(B\) con \(PB=a\) e \(BQ=c\), e \(O\) punto medio. La perpendicolare in \(B\) incontra la semicirconferenza di diametro \(PQ\) in \(D\), ed \(E\) è il piede della perpendicolare da \(B\) a \(OD\).</p>
+<div class="teor"><b>Proposizione.</b> \(OD\), \(BD\) e \(DE\) sono le medie aritmetica, geometrica e armonica di \(a\) e \(c\).</div>
+<div class="dim"><i>Dimostrazione.</i> \(OD\) è un raggio, metà del diametro \(a+c\). Il triangolo \(PDQ\) è inscritto in una semicirconferenza, quindi è rettangolo in \(D\), e \(DB\) è l'altezza relativa all'ipotenusa. Per il secondo teorema di Euclide \(BD^2=PB\cdot BQ=ac\). Il triangolo \(OBD\) è rettangolo in \(B\) e \(BE\) è l'altezza relativa all'ipotenusa \(OD\). Per il primo teorema di Euclide \(BD^2=DE\cdot DO\), quindi \(DE=\dfrac{ac}{(a+c)/2}=\dfrac{2ac}{a+c}\).</div>
+<p>La figura mostra anche \(H\le G\le A\), perché in un triangolo rettangolo l'ipotenusa supera ogni cateto. Con \(a=4\) cm e \(c=9\) cm si misurano \(OD=6{,}5\) cm, \(BD=6\) cm e \(DE=\frac{72}{13}\approx5{,}54\) cm.</p>
+
+<h3>Il teorema di Archita</h3>
+<p>Dividere un intervallo di rapporto \(r\) in due parti uguali vuol dire trovare \(x\) con \(x\cdot x=r\). Fra le frequenze \(a\) e \(c\) serve la media geometrica \(\sqrt{ac}\), l'unica delle tre che non compare nella tavoletta. Un intervallo si dice superparticolare se il suo rapporto è \(\frac{n+1}n\) con \(n\) intero positivo. Ottava, quinta, quarta e tono lo sono, con \(n=1,2,3,8\).</p>
+<div class="teor"><b>Teorema (Archita).</b> Un intervallo superparticolare non si divide in due parti uguali di rapporto razionale. Per ogni intero \(n\ge1\), \(\sqrt{\frac{n+1}n}\) è irrazionale.</div>
+<div class="dim"><i>Dimostrazione.</i> Supponiamo \(\left(\frac pq\right)^2=\frac{n+1}n\), con \(p\) e \(q\) interi positivi senza fattori comuni. Le frazioni \(\frac{p^2}{q^2}\) e \(\frac{n+1}n\) sono entrambe ridotte ai minimi termini. La prima perché i fattori primi di \(p^2\) e di \(q^2\) sono quelli di \(p\) e di \(q\). La seconda perché un fattore comune a \(n\) e \(n+1\) dividerebbe la loro differenza, che è 1. Una frazione si riduce ai minimi termini in un modo solo, quindi \(p^2=n+1\) e \(q^2=n\). Ma \(p>q\), quindi \(p\ge q+1\) e
+\[ p^2-q^2\ge(q+1)^2-q^2=2q+1\ge3 . \]
+Due quadrati di interi positivi diversi differiscono almeno di 3, mentre qui \(p^2-q^2=1\). Assurdo.</div>
+<p>Con \(n=8\) il teorema dice che il tono non ha una metà razionale. Con \(n=1\) ritrova l'irrazionalità di \(\sqrt2\), la metà dell'ottava, che sul pianoforte moderno è il Fa♯ sopra il Do.</p>
+<p>Il teorema riguarda la divisione in due parti e i soli rapporti superparticolari. Un intervallo che non è superparticolare può avere una metà razionale. Con la stessa dimostrazione, una frazione ridotta \(\frac pq\) ha una radice quadrata razionale se e solo se \(p\) e \(q\) sono entrambi quadrati. Così \(\frac94\) ha metà \(\frac32\), \(\frac{81}{64}\) ha metà \(\frac98\), mentre \(\frac{256}{243}\) non ha una metà razionale. Chi vuole può osservare che lo stesso argomento, con i cubi al posto dei quadrati, esclude anche la divisione del tono in tre parti uguali, perché 8 e 9 non sono due cubi. Questa estensione non va attribuita ad Archita.</p>
+
+<div class="storia"><span class="tit">Archita di Taranto</span>
+Archita (circa 430-350 a.C.) fu matematico e filosofo, sette volte stratego di Taranto e amico di Platone. Di Pitagora non ci resta nemmeno una riga; di Archita sono arrivati alcuni frammenti, fra cui quello sulle tre medie (il frammento B2), citato dal filosofo Porfirio. La dimostrazione del teorema ci è arrivata attraverso Boezio (VI secolo), e il caso del tono si ritrova nella <em>Sectio Canonis</em>, un breve trattato greco attribuito a Euclide.</div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>La media armonica come «media delle armoniche».</b> Il nome inganna. La media armonica è un numero costruito con gli estremi, e qui le armoniche di una corda non c'entrano. Si risponde calcolandola su 6 e 12 e mostrando che dà 8.</li>
+<li><b>La media dei rapporti al posto della media dei numeri.</b> Per dividere l'ottava alcuni fanno la media di quinta e quarta, \(\frac12\left(\frac32+\frac43\right)=\frac{17}{12}\), un numero senza significato musicale. Le medie si fanno fra i due numeri che rappresentano le note estreme, 6 e 12 oppure 1 e 2.</li>
+<li><b>La frase di Archita sulla media armonica.</b> «Della stessa parte di sé» si fraintende facilmente. Si legge sui numeri 6, 8, 12 prima di scrivere la formula.</li>
+<li><b>Le frazioni non ridotte.</b> Nella dimostrazione si dimentica di richiedere che \(\frac pq\) sia ridotta. Senza questa ipotesi il passaggio a \(p^2=n+1\) non vale, e un controesempio si trova subito, perché \(\frac{6^2}{4^2}=\frac94\) mentre \(6^2\ne9\).</li>
+<li><b>«Il teorema dice che nessun intervallo si divide a metà».</b> L'attività 5f serve a questo. Due quinte e due ottave si dividono a metà, perché \(\frac94\) e 4 non sono superparticolari.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Calcolate le medie aritmetica, geometrica e armonica di 8 e 9, e verificate che \(A\cdot H=G^2\).</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(A=\frac{17}2\), \(H=\frac{2\cdot72}{17}=\frac{144}{17}\), \(G=\sqrt{72}\). Il prodotto è \(A\cdot H=\frac{17}2\cdot\frac{144}{17}=72=G^2\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Dividete la terza maggiore \(4:5\) con la media aritmetica e con la media armonica. Che intervalli ottenete?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(A=\frac92\) e \(H=\frac{40}9\). Con \(A\) le parti sono \(\frac{9/2}4=\frac98\) e \(\frac5{9/2}=\frac{10}9\); con \(H\) sono \(\frac{40/9}4=\frac{10}9\) e \(\frac5{40/9}=\frac98\). La terza maggiore si divide in due toni diversi, \(\frac98\) e \(\frac{10}9\), e il prodotto \(\frac98\cdot\frac{10}9=\frac54\) lo conferma.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che la media aritmetica delle frequenze di due corde corrisponde alla media armonica delle loro lunghezze.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(f_i=\frac k{L_i}\), la corda di lunghezza \(\frac{2L_1L_2}{L_1+L_2}\) ha frequenza</p>
+\[ \frac{k(L_1+L_2)}{2L_1L_2}=\frac12\left(\frac k{L_1}+\frac k{L_2}\right)=\frac{f_1+f_2}2 . \]
+<p>È la media aritmetica delle frequenze.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che una frazione ridotta \(\frac pq\), con \(p>q\ge1\), rappresenta un intervallo che si divide in due parti uguali di rapporto razionale se e solo se \(p\) e \(q\) sono entrambi quadrati. Quali fra \(\frac94\), \(\frac{81}{64}\), \(\frac{256}{243}\), \(\frac65\) si dividono a metà?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(p=s^2\) e \(q=t^2\), la metà è \(\frac st\). Viceversa, se \(\left(\frac st\right)^2=\frac pq\) con \(\frac st\) ridotta, allora anche \(\frac{s^2}{t^2}\) è ridotta, e per l'unicità della forma ridotta \(p=s^2\) e \(q=t^2\). Si dividono a metà \(\frac94\) (metà \(\frac32\)) e \(\frac{81}{64}\) (metà \(\frac98\): la terza pitagorica è fatta di due toni). Non si dividono \(\frac{256}{243}\), perché 243 non è un quadrato, e \(\frac65\). Il teorema di Archita è il caso \(p=q+1\), dove due quadrati dovrebbero essere consecutivi.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Si può dividere il tono in tre parti uguali di rapporto razionale? Adattate la dimostrazione.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(\left(\frac pq\right)^3=\frac98\) con \(\frac pq\) ridotta, anche \(\frac{p^3}{q^3}\) è ridotta, quindi \(p^3=9\) e \(q^3=8\). 8 è il cubo di 2, ma 9 non è un cubo. In generale due cubi di interi positivi diversi differiscono almeno di \(2^3-1^3=7\). Il ragionamento è quello di Archita, ma il teorema che porta il suo nome riguarda la divisione in due parti.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">argomentazione</span>
+<p>Le due medie dividono il tono in \(\frac{17}{16}\) e \(\frac{18}{17}\). Calcolate il quoziente fra i due semitoni. Perché era inevitabile ottenere un numero diverso da 1?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(\frac{17}{16}:\frac{18}{17}=\frac{289}{288}\approx1{,}0035\). Se il quoziente fosse 1, i due semitoni sarebbero uguali e razionali, e il tono sarebbe diviso a metà con una frazione, contro il teorema di Archita.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">calcolo</span>
+<p>Sul monocordo la corda intera, lunga 90 cm, dà il Do. Calcolate la media aritmetica e la media armonica fra 90 cm e la metà della corda, e dite quali note danno.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La media aritmetica di 90 e 45 è 67,5 cm, cioè \(\frac34\) della corda, e dà il Fa. La media armonica è \(\frac{2\cdot90\cdot45}{135}=60\) cm, cioè \(\frac23\) della corda, e dà il Sol.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di storia dell'arte o di disegno può guidare la costruzione delle tre medie con riga e compasso, che si presta a un cartellone. Il collega di filosofia può presentare Archita, amico di Platone, e il posto delle medie nel pensiero pitagorico.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="pdf/scheda-archita-medie.pdf"><span class="ico">PDF</span><span>Scheda M, Archita e le tre medie<small>una copia per gruppo</small></span></a>
+<a href="pdf/scheda-archita-medie-soluzioni.pdf"><span class="ico">PDF</span><span>Scheda M con le soluzioni<small>per il docente</small></span></a>
+<a href="anno1/suoni-anno1.html#s3" target="_blank" rel="noopener"><span class="ico">♪</span><span>Suoni, sezione 3, la tavoletta<small>6, 8, 9, 12: si cliccano due numeri e si sente l'intervallo</small></span></a>
+<a href="pdf/fascicolo-docente-anno1.pdf"><span class="ico">PDF</span><span>Fascicolo del docente<small>sequenza e percorsi</small></span></a>
+</div>
+<p class="mini muted">Per l'attività 4 servono riga e compasso.</p>
+</section>

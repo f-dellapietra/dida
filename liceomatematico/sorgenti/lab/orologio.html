@@ -1,0 +1,23 @@
+<!-- -->
+<p>Il laboratorio ha due parti, che si scelgono con i pulsanti in alto. Nella prima si gira sull'orologio delle dodici note con un passo fisso e si conta quante note si toccano prima di tornare al Do. Nella seconda si prende un insieme di note, un accordo, una scala o l'inizio di una melodia, e lo si sposta con la trasposizione \(T_n\).</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Il passo e la tabella.</b> Si sceglie un passo, per esempio 4, e prima di premere si chiede quante note verranno toccate. Poi si preme «Disegna e ascolta il giro». La stella si disegna un lato alla volta e ogni vertice suona. Ogni passo provato riempie una colonna della tabella sotto il disegno. Conviene provare i passi in ordine sparso e lasciare che la classe cerchi la regola; solo alla fine si preme «Completa la tabella».</li>
+<li><b>Il circolo delle quinte.</b> Il pulsante dedicato sceglie il passo 7 e fa sentire le dodici note nell'ordine Do, Sol, Re, La, Mi, Si, Fa♯, Do♯, La♭, Mi♭, Si♭, Fa. Subito dopo si prova il passo 5, che percorre lo stesso cerchio al contrario.</li>
+<li><b>Trasporre una melodia.</b> Nella seconda parte si sceglie dal menu l'inizio di Fra Martino, Do Re Mi Do Do Re Mi Do. Con \(n=7\) lo si sente una quinta sopra, con \(n=10\) dieci semitoni sopra, e la lettura scrive le note trasposte. Sull'orologio la trasposizione è una rotazione di \(30n\) gradi, e la figura tratteggiata è quella piena ruotata.</li>
+<li><b>Insiemi che ricadono su sé stessi.</b> Si sceglie la triade aumentata e si fa avanzare \(n\) di un semitono alla volta con «+ 1». La classe dice ad alta voce quando la figura tratteggiata coincide con quella piena. Prima di premere «Quante trasposizioni diverse?» si fa prevedere il numero. Poi si ripete con la triade maggiore, che ricade su sé stessa solo con \(n=0\) e ha quindi dodici trasposizioni diverse.</li>
+<li><b>I modi di Messiaen.</b> Per l'opzione sui modi a trasposizione limitata i sette modi sono nel menu. Si possono anche costruire a mano toccando le note sull'orologio.</li>
+</ol>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Le note si numerano da 0 (Do) a 11 (Si) e si contano modulo 12, cosicché un Do grave e un Do acuto sono la stessa classe di altezza. Con il passo \(k\) si visitano \(0,k,2k,\dots\) modulo 12. Se \(d=\mathrm{MCD}(k,12)\), il primo ritorno a 0 avviene dopo \(12/d\) passi e le note toccate sono i multipli di \(d\). Il passo tocca tutte le note solo per \(k=1,5,7,11\), i generatori. I passi che non generano danno figure note ai musicisti. Il passo 2 dà la scala esatonale, il 3 la settima diminuita, il 4 la triade aumentata, il 6 il tritono. Il passo 5 rifà il giro del 7 all'indietro perché \(5\equiv-7\pmod{12}\).</p>
+<p>La trasposizione è \(T_n(x)=x+n\) modulo 12. Gli \(n\) per cui \(T_n(A)=A\) formano lo stabilizzatore di \(A\), un sottogruppo di \(\Z_{12}\). Le trasposizioni diverse di \(A\) sono 12 diviso il numero degli elementi dello stabilizzatore. La scala esatonale ne ha 2, la settima diminuita 3, la triade aumentata 4; per i sette modi di Messiaen i numeri sono 2, 3, 4, 6, 6, 6, 6.</p>
+<p>I suoni sono quelli del temperamento equabile, con il Do a 262 Hz. Il giro delle quinte si chiude perché il modello è quello della tastiera, che divide l'ottava in dodici semitoni uguali. Con le quinte pure dell'Anno I dodici quinte superano sette ottave di un comma pitagorico, e il cerchio resterebbe aperto.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>I nomi sono quelli della tastiera. Do♯ e Re♭ sono lo stesso numero, 1, e l'orologio scrive Do♯; nella catena delle quinte pure dell'Anno I erano due note diverse.</li>
+<li>Toccando una nota sull'orologio la melodia di Fra Martino si cancella e resta l'insieme. Un insieme di quattro note o meno suona come arpeggio e poi come accordo; uno più grande suona come scala, a partire dalla nota con il numero più basso.</li>
+<li>«Ascolta \(T_n(A)\)» alza davvero le altezze di \(n\) semitoni, mentre il disegno riporta tutto sull'orologio, modulo 12. Con \(n=10\) la melodia sale, anche se sull'orologio la figura sembra tornare indietro di due ore.</li>
+</ul>

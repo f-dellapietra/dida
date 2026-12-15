@@ -1,0 +1,27 @@
+<!-- -->
+<p>Il laboratorio costruisce un suono periodico sommando sinusoidi di frequenze \(f, 2f, 3f, \dots\), le armoniche. Le ampiezze delle prime dieci si regolano trascinando le aste dello spettro, oppure con i cursori nel riquadro in fondo. Sopra si vede la forma d'onda per due periodi, sotto la lettura dice quali armoniche ci sono e qual è il periodo della somma.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Sinusoide e onda quadra.</b> Si ascolta la sinusoide. Poi si mostra solo lo spettro dell'onda quadra, con le aste 1, 1/3, 1/5 sulle armoniche dispari, e si chiede di prevedere la forma. «Mostra le componenti» fa vedere le singole sinusoidi sotto la somma.</li>
+<li><b>Dente di sega.</b> Tutte le armoniche, con ampiezze 1/n. Si confronta con l'onda quadra a orecchio: stessa altezza, timbro diverso.</li>
+<li><b>«Clarinetto».</b> Il clarinetto si comporta come un tubo chiuso da una parte e ha soprattutto le armoniche dispari. Il preset ne è una caricatura, costruita su questo solo fatto, e non una misura di uno strumento.</li>
+<li><b>La fondamentale mancante.</b> Il preset «Solo 3, 4, 5» suona 600, 800 e 1000 Hz. Si chiede a quale altezza sembra stare il suono, poi si preme «Prima la sinusoide, poi questo»: la sinusoide a 200 Hz e il suono senza i 200 Hz hanno la stessa altezza. Lo stesso si fa con il dente di sega e il pulsante «Togli la prima armonica».</li>
+<li><b>Il periodo di una somma.</b> Si lascia solo l'armonica 2, poi le armoniche 2, 4 e 6. La lettura dice che il periodo si dimezza e il suono sale di un'ottava.</li>
+</ol>
+<p>Nell'incontro della mostra per le classi prime il laboratorio funziona bene come gioco. Uno studente sceglie un preset senza farlo vedere, gli altri ascoltano a occhi chiusi e indovinano guardando poi gli spettri.</p>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Il suono è</p>
+\[ s(t) = \sum_{n=1}^{10} a_n \sin(2\pi n f t). \]
+<p>Il termine \(n\) ha periodo \(1/(nf)\). Se \(g\) è il massimo comune divisore degli indici \(n\) con \(a_n \neq 0\), ogni termine si ripete dopo \(1/(gf)\) e la somma ha proprio questo periodo. Con le armoniche 3, 4, 5 di 200 Hz si ha \(g = 1\), e il periodo resta 5 ms, quello di 200 Hz. L'orecchio cerca la frequenza di cui le componenti sono armoniche e la sente come altezza, anche se nello spettro a quella frequenza non c'è nulla.</p>
+<p>L'onda quadra ha \(a_n = 1/n\) per \(n\) dispari e zero per \(n\) pari, il dente di sega \(a_n = 1/n\) per ogni \(n\). Con dieci armoniche le due forme si riconoscono, con delle increspature vicino ai salti. Una proprietà si dimostra in classe. Se \(x(t + T/2) = -x(t)\), cioè se la seconda metà del periodo è la prima capovolta, i coefficienti delle armoniche pari sono nulli; vale anche il viceversa, perché \(\sin\bigl(n(\theta + \pi)\bigr) = (-1)^n \sin(n\theta)\).</p>
+<p>Tornano qui gli esercizi tipo dell'anno, come il periodo di \(\sin 3t + \sin 2t\) e la dimostrazione che \(\sin t + \sin(\sqrt2\,t)\) non è periodica.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Ogni suono è normalizzato allo stesso valore massimo. Il volume percepito cambia comunque un poco da un timbro all'altro.</li>
+<li>Per la fondamentale mancante servono casse di buona qualità a volume moderato. Casse che distorcono creano davvero la frequenza di 200 Hz e falsano l'esperimento.</li>
+<li>Il piccolo altoparlante di un portatile o di un telefono riproduce male i suoni sotto i 200-300 Hz. Con una nota bassa, per esempio 110 Hz, la prima armonica può quasi non uscire, eppure l'altezza si sente. È la stessa ragione per cui al telefono riconosciamo la voce di un uomo alla giusta altezza.</li>
+<li>Tutte le armoniche partono da zero, come seni. È una scelta del laboratorio: con altre fasi le stesse ampiezze danno forme d'onda diverse.</li>
+</ul>

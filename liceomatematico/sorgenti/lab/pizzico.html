@@ -1,0 +1,27 @@
+<!-- -->
+<p>Una corda tesa fra due ponticelli viene alzata in un punto e lasciata andare. Prima del rilascio ha la forma di un triangolo con il vertice nel punto di pizzico, a una frazione \(p\) della lunghezza. Il laboratorio mostra quanto vale ciascuna armonica in quel suono, ricostruisce il triangolo con le prime \(N\) armoniche e fa ascoltare il risultato.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Prima la previsione.</b> Si preme «Nascondi lo spettro» e si sceglie \(p = 1/2\). Si chiede quali armoniche mancheranno pizzicando a metà, poi si mostra lo spettro: mancano le pari. Si fa lo stesso con 1/3 e 1/4.</li>
+<li><b>La regola.</b> Con 2/5 mancano i multipli di 5, come con 1/5. La classe formula la regola: se \(p = a/q\) ridotta ai minimi termini, mancano le armoniche multiple di \(q\). È l'esercizio 2 dell'incontro 3.</li>
+<li><b>Il perché.</b> Un'armonica \(n\) ha nodi nei punti \(1/n, 2/n, \dots\) Se il punto di pizzico è uno di questi nodi, l'armonica non viene messa in moto. È il rovescio della dimostrazione del dito sulla corda, dove sfiorare a \(1/k\) lascia solo i multipli di \(k\).</li>
+<li><b>La somma di Fourier.</b> Con \(N = 1, 2, 3, 5, 10, 40\) la curva colorata si avvicina al triangolo tratteggiato. Lontano dal vertice basta poco, il vertice richiede molti termini.</li>
+<li><b>L'ascolto.</b> «In fila» suona i pizzichi a 1/2, 1/3, 1/4, 1/10 e sposta il punto a ogni nota. Pizzicando vicino al ponticello le armoniche acute pesano di più.</li>
+<li><b>Il calo.</b> «Scala log-log» mostra le stesse ampiezze in scala doppiamente logaritmica. I punti stanno sotto una retta di pendenza −2.</li>
+</ol>
+<p>Dopo il laboratorio si fa la verifica sperimentale, pizzicando una chitarra a L/2, L/3 e L/4 e guardando lo spettro con phyphox.</p>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Sia la corda lunga 1, alzata di \(h\) nel punto \(p\). La forma iniziale è \(u_0(x) = hx/p\) per \(x \le p\) e \(u_0(x) = h(1-x)/(1-p)\) per \(x \ge p\). Il suo sviluppo in seni è</p>
+\[ u_0(x) = \sum_{n \ge 1} b_n \sin(n\pi x), \qquad b_n = 2\int_0^1 u_0(x)\sin(n\pi x)\,dx = \frac{2h\,\sin(n\pi p)}{n^2\pi^2\,p(1-p)}. \]
+<p>L'integrale si fa per parti sui due tratti rettilinei. Il fattore \(\sin(n\pi p)\) si annulla esattamente quando \(np\) è intero; con \(p = a/q\) e \(a, q\) primi fra loro questo succede se e solo se \(q\) divide \(n\). Il fattore \(1/n^2\) dà il calo delle ampiezze, che nel grafico log-log diventa una pendenza −2.</p>
+<p>Il suono del laboratorio ha fondamentale 196 Hz e le prime 40 armoniche con ampiezze \(b_n\). Il punto trascinato si aggancia alle frazioni con denominatore 2, 3, 4, 5, 6, 8 o 10 quando ci passa vicino, entro 0,004.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Il modello è la corda ideale, perfettamente flessibile e fissata agli estremi. Un dito o un plettro veri non fanno uno spigolo vivo, e le armoniche più acute risultano più deboli del modello.</li>
+<li>Nel suono del laboratorio tutte le armoniche si smorzano insieme. In una corda vera le acute si spengono prima; il laboratorio <a href="#/lab/karplus">Karplus-Strong</a> fa sentire proprio questo.</li>
+<li>Un'armonica «che manca» manca nel modello. Sulla chitarra il punto di pizzico non è mai esatto e le armoniche previste nulle risultano solo molto più deboli delle vicine: è ciò che si cerca nello spettro.</li>
+<li>Gli studenti confondono spesso il pizzico in un punto con il dito che sfiora quel punto. Conviene metterli a confronto con la stessa frazione.</li>
+</ul>

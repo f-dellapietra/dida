@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematica e Musica · atlante per i docenti</title>
+<meta name="description" content="Il modulo Matematica e Musica del Liceo Matematico, anno per anno: incontri, matematica per il docente, esercizi con soluzioni, laboratori sonori, esperimenti e materiali.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='12' cy='22' rx='8' ry='6' fill='%23b8322a' transform='rotate(-20 12 22)'/%3E%3Crect x='18' y='3' width='2.6' height='19' fill='%23b8322a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/atlante.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="toprow">
+      <a class="brand" href="#/" aria-label="Torna alla mappa">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><line x1="0" x2="32" y1="9" y2="9" stroke="currentColor" stroke-width=".8" opacity=".35"/><line x1="0" x2="32" y1="15" y2="15" stroke="currentColor" stroke-width=".8" opacity=".35"/><line x1="0" x2="32" y1="21" y2="21" stroke="currentColor" stroke-width=".8" opacity=".35"/><ellipse cx="12" cy="22" rx="6.5" ry="4.8" fill="currentColor" transform="rotate(-20 12 22)"/><rect x="17.2" y="4" width="2" height="18" fill="currentColor"/></svg>
+        <span>Matematica e Musica<small>Liceo Matematico · atlante per i docenti</small></span>
+      </a>
+      <nav class="main" aria-label="Sezioni">
+        <a href="#/" data-nav="mappa">Mappa</a>
+        <a href="#/p/progetto" data-nav="progetto">Il progetto</a>
+        <a href="#/lab" data-nav="lab">Laboratori</a>
+        <a href="#/p/esperimenti" data-nav="esperimenti">Esperimenti</a>
+        <a href="#/esercizi" data-nav="esercizi">Esercizi</a>
+        <a href="#/p/materiali" data-nav="materiali">Materiali</a>
+        <a href="#/p/valutare" data-nav="valutare">Valutare</a>
+        <a href="#/p/glossario" data-nav="glossario">Glossario</a>
+        <a href="#/p/cronologia" data-nav="cronologia">Cronologia</a>
+      </nav>
+      <div class="cerca">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><line x1="11" y1="11" x2="15" y2="15" stroke="currentColor" stroke-width="1.8"/></svg>
+        <input id="q" type="search" placeholder="Cerca: comma, Gersonide, decibel…" autocomplete="off" aria-label="Cerca nell'atlante">
+        <div class="risultati" id="risultati"></div>
+      </div>
+      <span class="mini muted" id="conteggio" title="Pagine segnate come svolte in classe"></span>
+      <button class="btn grigio piccolo" id="tema" title="Tema chiaro o scuro" aria-label="Cambia tema chiaro o scuro">◐</button>
+    </div>
+    <div class="chiprow" id="chips"></div>
+  </div>
+</header>
+<main id="vista"><div class="wrap"><p class="muted">Caricamento…</p>
+<noscript><p>L'atlante ha bisogno di JavaScript. Le schede e il fascicolo del docente sono comunque nella cartella <a href="pdf/">pdf</a>.</p></noscript></div></main>
+<footer class="piede"><div class="wrap">
+  <p>Matematica e Musica nel Liceo Matematico (DM 104/2026): materiali per i docenti delle scuole della rete, a cura di Francesco Della Pietra (Università di Napoli Federico II). Il percorso nasce dal PLS <em>Matematica e Musica</em> e dagli appunti scritti con C.&nbsp;Nitsch.</p>
+  <p>I materiali non sono ancora stati provati in classe: i tempi sono stime e ogni riscontro dei docenti serve a migliorarli. Le pagine segnate come svolte e le vostre note restano solo in questo browser.</p>
+</div></footer>
+<button class="ferma" id="ferma" aria-label="Ferma il suono">■ Ferma il suono</button>
+<div class="tooltip" id="tip" role="tooltip"></div>
+<script src="js/suono.js"></script>
+<script src="js/lab/battimenti.js"></script>
+<script src="js/lab/campionamento.js"></script>
+<script src="js/lab/cassetti.js"></script>
+<script src="js/lab/chladni.js"></script>
+<script src="js/lab/decibel.js"></script>
+<script src="js/lab/karplus.js"></script>
+<script src="js/lab/mesotonico.js"></script>
+<script src="js/lab/orologio.js"></script>
+<script src="js/lab/pendoli.js"></script>
+<script src="js/lab/pizzico.js"></script>
+<script src="js/lab/retta.js"></script>
+<script src="js/lab/ritmi.js"></script>
+<script src="js/lab/riverbero.js"></script>
+<script src="js/lab/shepard.js"></script>
+<script src="js/lab/specchio.js"></script>
+<script src="js/lab/tazza.js"></script>
+<script src="js/lab/temperamenti.js"></script>
+<script src="js/lab/timbro.js"></script>
+<script src="js/dati.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

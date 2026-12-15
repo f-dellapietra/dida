@@ -1,0 +1,160 @@
+<!--
+id: a4-pendoli
+anno: 4
+ordine: 1
+tipo: opzione
+dopo: a4-1
+etichetta: Opzione dell'incontro 1
+titolo: Pendoli accoppiati e onda di pendoli
+corto: I pendoli
+breve: Quindici pendoli con periodi calcolati formano onde, file e gruppi e dopo un minuto tornano allineati. Due pendoli legati alla stessa corda si passano il moto. La formula dei battimenti, questa volta, si vede.
+durata: 100 minuti
+percorso: al posto di un incontro, di solito il 6
+prerequisiti: prostaferesi e battimenti (incontro 1), periodo del pendolo, frazioni e resti
+lab: pendoli
+parole: onda di pendoli, pendoli accoppiati, modi normali, battimenti, prostaferesi, periodo del pendolo, tolleranza, resti, aliasing, campionamento
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Quindici pendoli fanno, in un minuto, 52, 53, 54 e così via fino a 66 oscillazioni. Partono allineati. Che cosa si vede dopo 30 secondi? E dopo 60?<span class="mini">La previsione si scrive prima di far partire i pendoli. Aiuta dire che in 30 secondi il primo pendolo fa 26 oscillazioni e il secondo 26 e mezza.</span></p>
+<p>L'opzione fa vedere ciò che nell'incontro 1 si ascoltava. L'onda di pendoli fa vedere periodi, frazioni e resti, e anticipa il campionamento dell'incontro 5, perché la fila di pendoli è una sinusoide guardata solo in quindici punti. I due pendoli accoppiati fanno vedere la formula dei battimenti: il moto passa da un pendolo all'altro con la stessa legge con cui il volume di due diapason va e viene. Gran parte del materiale è spago, pesi e due sedie.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>L'onda di pendoli.</b> Con l'apparecchio costruito dalla classe, o con il <a href="#/lab/pendoli">laboratorio dei pendoli</a>, si raccolgono le previsioni e si fanno partire i pendoli. Si vedono un'onda che scorre, file, gruppi, un apparente disordine, poi le due file a 30 secondi e la linea a 60.</div></li>
+<li><span class="min">25'</span><div><b>Perché.</b> Si compila la tabella dell'attività 1: dopo 30 secondi i pendoli con un numero pari di oscillazioni al minuto sono tornati al punto di partenza, gli altri sono dalla parte opposta. Si generalizza agli istanti \(60\cdot\frac pq\) secondi, in cui i pendoli si dividono in \(q\) gruppi secondo il resto della divisione per \(q\). Si osserva che dopo 30 secondi le onde scorrono all'indietro, e si dice che è lo stesso fenomeno del ventilatore filmato, che l'incontro 5 spiegherà.</div></li>
+<li><span class="min">15'</span><div><b>Le lunghezze.</b> Dalla formula del periodo, \(T=2\pi\sqrt{L/g}\), si ricava \(L=g\bigl(\frac{T}{2\pi}\bigr)^2\). Si calcolano le lunghezze del primo e dell'ultimo pendolo e del pendolo che batte il secondo (attività 2). Si stima quanto devono essere precise, circa un millimetro.</div></li>
+<li><span class="min">35'</span><div><b>Due pendoli accoppiati.</b> Si tende uno spago fra gli schienali di due sedie, non troppo teso, e vi si appendono due pendoli uguali di 50 cm. Si sposta solo il primo, perpendicolarmente allo spago: il moto passa al secondo e poi torna. Si misura il tempo di passaggio. Poi si fanno oscillare i due pendoli insieme (in fase) e in versi opposti, e si misurano i due periodi su 20 oscillazioni. Con la formula si prevede il tempo di passaggio e lo si confronta con quello misurato (attività 3 e 4).</div></li>
+<li><span class="min">10'</span><div><b>La stessa formula.</b> Si scrivono accanto la formula dei battimenti e quella dei pendoli accoppiati. Sono la stessa prostaferesi, con frequenze di centinaia di hertz in un caso e di meno di un hertz nell'altro.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora è dedicata all'onda di pendoli, con le prime tre voci (55 minuti nel piano: si accorciano le lunghezze, calcolando solo il primo e l'ultimo pendolo). La seconda ora è tutta per i pendoli accoppiati, che richiedono di montare lo spago e di misurare con calma. Preparate le due sedie e lo spago prima che la classe entri: il montaggio da solo può prendere dieci minuti.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>L'onda di pendoli</h3>
+<p>Il pendolo \(k\), per \(k=1,\dots,15\), compie \(51+k\) oscillazioni in 60 secondi. Il suo periodo è \(T_k=\frac{60}{51+k}\) secondi e la sua lunghezza, dal punto di sospensione al centro del peso, è \(L_k=g\bigl(\frac{T_k}{2\pi}\bigr)^2\) con \(g=9{,}81\) m/s².</p>
+<div class="tabella"><table class="dati">
+<tr><th class="n">\(k\)</th><th class="n">oscill./min</th><th class="n">\(T\) (s)</th><th class="n">\(L\) (cm)</th><th class="n">20 oscill. (s)</th><th class="n">tolleranza su \(L\)</th></tr>
+<tr><td class="n">1</td><td class="n">52</td><td class="n">1,1538</td><td class="n">33,08</td><td class="n">23,08</td><td class="n">±1,3 mm</td></tr>
+<tr><td class="n">3</td><td class="n">54</td><td class="n">1,1111</td><td class="n">30,68</td><td class="n">22,22</td><td class="n">±1,1 mm</td></tr>
+<tr><td class="n">5</td><td class="n">56</td><td class="n">1,0714</td><td class="n">28,53</td><td class="n">21,43</td><td class="n">±1,0 mm</td></tr>
+<tr><td class="n">7</td><td class="n">58</td><td class="n">1,0345</td><td class="n">26,59</td><td class="n">20,69</td><td class="n">±0,9 mm</td></tr>
+<tr><td class="n">9</td><td class="n">60</td><td class="n">1,0000</td><td class="n">24,85</td><td class="n">20,00</td><td class="n">±0,8 mm</td></tr>
+<tr><td class="n">11</td><td class="n">62</td><td class="n">0,9677</td><td class="n">23,27</td><td class="n">19,35</td><td class="n">±0,8 mm</td></tr>
+<tr><td class="n">13</td><td class="n">64</td><td class="n">0,9375</td><td class="n">21,84</td><td class="n">18,75</td><td class="n">±0,7 mm</td></tr>
+<tr><td class="n">15</td><td class="n">66</td><td class="n">0,9091</td><td class="n">20,54</td><td class="n">18,18</td><td class="n">±0,6 mm</td></tr>
+</table></div>
+<p>La tabella completa, con i quindici pendoli e le istruzioni per il montaggio con la sospensione a due fili, è nel documento <a href="pdf/esperimenti-tazza-metronomi-pendoli.pdf">tazza, metronomi, pendoli</a>, scheda 3C. La tolleranza è l'errore sulla lunghezza che, dopo 60 secondi, sposta il pendolo di un decimo di oscillazione. Viene dalla formula del periodo. Poiché \(T\) è proporzionale a \(\sqrt L\), un errore relativo sulla lunghezza dà un errore relativo metà sul periodo, \(\frac{\Delta T}{T}\approx\frac12\frac{\Delta L}{L}\). In 60 secondi il pendolo compie \(n=51+k\) oscillazioni, e l'errore sul loro numero è circa \(n\frac{\Delta T}T=\frac n2\frac{\Delta L}L\). Imponendo che sia al più 0,1 si ha \(\Delta L\le\frac{0{,}2\,L}{n}\), per il primo pendolo \(\frac{0{,}2\cdot330{,}8}{52}\approx1{,}3\) mm.</p>
+<p>Dopo \(t\) secondi il pendolo \(k\) ha compiuto \(\frac{(51+k)t}{60}\) oscillazioni, e la sua fase è la parte frazionaria di questo numero. Due pendoli vicini differiscono di \(\frac t{60}\) di oscillazione.</p>
+<div class="teor"><b>Proposizione.</b> Sia \(t=60\cdot\frac pq\) con \(\frac pq\) frazione ridotta, \(0\lt\frac pq\lt1\). Due pendoli \(k\) e \(k'\) hanno la stessa fase se e solo se \(q\) divide \(k-k'\). Se \(q\le15\), i pendoli formano \(q\) gruppi che si muovono insieme.</div>
+<div class="dim"><i>Dimostrazione.</i> Le fasi coincidono se e solo se \(\frac{(51+k)p}{q}-\frac{(51+k')p}{q}=\frac{(k-k')p}{q}\) è intero, cioè se \(q\mid(k-k')p\). Poiché \(p\) e \(q\) sono primi fra loro, questo equivale a \(q\mid k-k'\). I pendoli si dividono quindi secondo il resto di \(k\) nella divisione per \(q\), e i resti presenti fra 1 e 15 sono \(q\) se \(q\le15\).</div>
+<p>A 30 secondi (\(\frac pq=\frac12\)) due gruppi: i pendoli con \(51+k\) pari sono al punto di partenza, gli altri dalla parte opposta, e si vedono due file alternate. A 20 e a 40 secondi tre gruppi, a 15 e a 45 secondi quattro, a 60 secondi tutti hanno compiuto un numero intero di oscillazioni e sono di nuovo allineati. Il termine 51 è uguale per tutti e non cambia la forma della fila. Per lo stesso motivo un insieme di pendoli che facesse da 50 a 64 oscillazioni al minuto si riallineerebbe ancora dopo 60 secondi.</p>
+<p>La fila è anche un segnale campionato. All'istante \(t\) la posizione del pendolo \(k\) è \(x_k=A\cos\bigl(2\pi\frac{51t}{60}+2\pi k s\bigr)\) con \(s=\frac t{60}\). Come funzione di \(k\) è una sinusoide con \(s\) oscillazioni per pendolo, guardata solo nei punti interi \(k=1,\dots,15\). Quando \(s\) si avvicina a \(\frac12\), a 30 secondi, un pendolo è da una parte e il successivo dall'altra: è il limite, come la metà della frequenza di campionamento. Oltre, la fila mostra un'onda con \(1-s\) oscillazioni per pendolo che scorre all'indietro, perché \(\cos(2\pi k(1-s)-c)=\cos(2\pi ks+c)\) per ogni intero \(k\). Ciò che si vede a \(t\) e a \(60-t\) secondi è lo stesso disegno, rovesciato.</p>
+<p>Le ampiezze devono essere piccole. Il periodo cresce un poco con l'ampiezza angolare \(\theta_0\), circa del fattore \(1+\frac{\theta_0^2}{16}\). Se tutti i pendoli partono spostati di 3 cm, i più corti partono con un angolo più grande (da 5,2° a 8,4°), e in 60 secondi accumulano circa 0,06 oscillazioni di ritardo in più rispetto ai più lunghi. Con 5 cm il ritardo sale a 0,18 oscillazioni e l'allineamento finale si guasta.</p>
+
+<h3>Due pendoli accoppiati</h3>
+<p>Due pendoli uguali appesi allo stesso spago orizzontale hanno due modi di oscillare in cui nulla cambia nel tempo. Nel modo in fase lo spago fra i due non viene tirato, e la frequenza \(f_1\) è quasi quella del pendolo da solo. Nel modo in opposizione lo spago aggiunge una forza di richiamo, e la frequenza \(f_2\) è un po' più alta. Per piccole oscillazioni ogni moto è somma dei due modi. Se si sposta solo il primo pendolo di \(A\) e lo si lascia da fermo, il moto è metà del modo in fase più metà del modo in opposizione.</p>
+\[ x_1(t)=\tfrac A2(\cos\omega_1t+\cos\omega_2t),\qquad x_2(t)=\tfrac A2(\cos\omega_1t-\cos\omega_2t). \]
+<div class="teor"><b>Proposizione.</b> Con \(\Delta\omega=\omega_2-\omega_1\) e \(\bar\omega=\frac{\omega_1+\omega_2}2\) si ha
+\[ x_1(t)=A\cos\Bigl(\frac{\Delta\omega}{2}t\Bigr)\cos(\bar\omega t),\qquad x_2(t)=A\sin\Bigl(\frac{\Delta\omega}{2}t\Bigr)\sin(\bar\omega t). \]
+Il primo pendolo si ferma per la prima volta all'istante \(t^*=\frac{\pi}{\Delta\omega}=\frac{1}{2(f_2-f_1)}\).</div>
+<div class="dim"><i>Dimostrazione.</i> La prima è la prostaferesi \(\cos a+\cos b=2\cos\frac{a-b}2\cos\frac{a+b}2\), con il coseno pari. La seconda segue da \(\cos a-\cos b=-2\sin\frac{a+b}2\sin\frac{a-b}2\) con \(a=\omega_1t\), \(b=\omega_2t\), per cui \(\frac{a-b}2=-\frac{\Delta\omega}2t\) e il segno meno si compensa. L'ampiezza del primo pendolo è \(A|\cos(\frac{\Delta\omega}2t)|\), che si annulla la prima volta per \(\frac{\Delta\omega}2t=\frac\pi2\).</div>
+<p>Le ampiezze dei due pendoli sono \(|\cos(\frac{\Delta\omega}2t)|\) e \(|\sin(\frac{\Delta\omega}2t)|\), e quando una è massima l'altra è nulla. La somma dei loro quadrati vale 1 in ogni istante, e l'energia, a parte l'attrito, si sposta da un pendolo all'altro senza perdersi. Con pendoli di 50 cm il periodo in fase è \(T_1=2\pi\sqrt{0{,}5/9{,}81}\approx1{,}4185\) s. Se il periodo in opposizione è \(T_2=1{,}390\) s, allora \(f_2-f_1\approx0{,}0145\) Hz, \(t^*\approx35\) s, e il moto torna al primo pendolo dopo circa 69 s. Con \(T_2=1{,}40\) s si ha \(t^*\approx54\) s, con \(T_2=1{,}38\) s \(t^*\approx25\) s. La differenza fra i periodi è di pochi centesimi di secondo, e va misurata su 20 oscillazioni o con un video. Spago più lento significa accoppiamento più forte e scambio più rapido. Se i pendoli hanno lunghezze un po' diverse lo scambio è incompleto, e il primo non si ferma mai del tutto.</p>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · I pendoli</span>
+<ol>
+<li>Il pendolo \(k\) compie \(51+k\) oscillazioni al minuto. Completate la tabella per l'istante \(t=30\) s e scrivete se il pendolo è al punto di partenza (P) o dalla parte opposta (O).
+<div class="tabella"><table class="dati">
+<tr><th>\(k\)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><td>oscillazioni in 30 s</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>P oppure O</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Che cosa si vede a 20 secondi? E a 15? Spiegate con i resti.<span class="spazio"></span><span class="spazio"></span></li>
+<li>Calcolate la lunghezza del primo e dell'ultimo pendolo con \(L=g\bigl(\frac T{2\pi}\bigr)^2\), \(g=9{,}81\) m/s². Quanto è lungo il pendolo che impiega 1 secondo per un'oscillazione completa? E quello che ne impiega 2?<span class="spazio"></span><span class="spazio"></span></li>
+<li>Due pendoli accoppiati. Misurate il tempo per 20 oscillazioni in fase e in opposizione.
+<div class="tabella"><table class="dati">
+<tr><th></th><th>20 oscillazioni (s)</th><th>periodo (s)</th><th>frequenza (Hz)</th></tr>
+<tr><td>in fase</td><td></td><td></td><td></td></tr>
+<tr><td>in opposizione</td><td></td><td></td><td></td></tr>
+</table></div>
+Prevedete il tempo di passaggio \(t^*=\frac1{2(f_2-f_1)}\) e confrontatelo con quello misurato.<span class="spazio"></span><span class="spazio"></span></li>
+<li>Dimostrate che \(\frac A2(\cos\omega_1t-\cos\omega_2t)=A\sin\bigl(\frac{\omega_2-\omega_1}2t\bigr)\sin\bigl(\frac{\omega_1+\omega_2}2t\bigr)\). Quando il secondo pendolo ha la massima ampiezza, che cosa fa il primo?<span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+<details class="sol"><summary>Soluzioni della scheda</summary><div>
+<p>1. Oscillazioni in 30 s: 26; 26,5; 27; 27,5; 28; 28,5. Quindi P, O, P, O, P, O. A 20 s tre gruppi, secondo il resto di \(k\) nella divisione per 3; a 15 s quattro gruppi, secondo il resto nella divisione per 4.</p>
+<p>2. Circa 33,08 cm e 20,54 cm. Il pendolo che batte il secondo è lungo circa 24,85 cm, quello con periodo 2 s circa 99,4 cm: periodo doppio, lunghezza quadrupla.</p>
+<p>3. Dipende dal montaggio. Con pendoli di 50 cm il periodo in fase è circa 1,42 s; con un periodo in opposizione di 1,39 s il tempo di passaggio è circa 35 s.</p>
+<p>4. Si usa \(\cos a-\cos b=-2\sin\frac{a+b}2\sin\frac{a-b}2\). Quando \(|\sin(\frac{\Delta\omega}2t)|=1\) si ha \(\cos(\frac{\Delta\omega}2t)=0\), e il primo pendolo è fermo.</p>
+</div></details>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>«Dopo 30 secondi sono tutti a metà».</b> Molti pensano che tutti i pendoli abbiano fatto mezza oscillazione. Si fa contare: 26 per il primo, 26 e mezza per il secondo.</li>
+<li><b>La lunghezza proporzionale al periodo.</b> Per raddoppiare il periodo qualcuno raddoppia la lunghezza. La formula ha una radice, e serve la lunghezza quadrupla.</li>
+<li><b>La lunghezza del filo.</b> Nella sospensione a due fili la lunghezza efficace è la distanza verticale dal sostegno al centro del peso, non la lunghezza dei fili.</li>
+<li><b>Lo scambio come attrito.</b> Vedendo il primo pendolo fermarsi, la classe pensa che l'energia si sia persa. Poi il moto torna indietro. Si fa notare che l'ampiezza del secondo cresce mentre quella del primo cala.</li>
+<li><b>Misurare un solo periodo.</b> I due periodi differiscono di pochi centesimi di secondo, meno dell'errore di un cronometro azionato a mano. Si misurano 20 oscillazioni, o si usa il video.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Nell'onda di pendoli il \(k\)-esimo compie \(51+k\) oscillazioni al minuto. Che cosa si vede dopo 30 secondi?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>In 30 secondi il pendolo \(k\) compie \(\frac{51+k}2\) oscillazioni. Se \(51+k\) è pari, cioè \(k\) dispari, è un numero intero e il pendolo è al punto di partenza. Se \(k\) è pari ha compiuto mezza oscillazione in più ed è dalla parte opposta. Si vedono due file alternate, in opposizione.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che a \(t=20\) s i pendoli formano tre gruppi, e che a \(t=24\) s formano cinque gruppi. Quali pendoli stanno nel gruppo del pendolo 1 a 24 s?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>A 20 s si ha \(\frac t{60}=\frac13\), quindi per la proposizione i pendoli \(k\) e \(k'\) sono in fase se e solo se \(3\mid k-k'\): tre gruppi, secondo il resto di \(k\) modulo 3. A 24 s si ha \(\frac{24}{60}=\frac25\), frazione ridotta con \(q=5\): cinque gruppi, secondo il resto modulo 5. Il gruppo del pendolo 1 contiene i pendoli 1, 6, 11.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">calcolo</span>
+<p>Calcolate la lunghezza del pendolo 9 (60 oscillazioni al minuto) e la tolleranza sulla sua lunghezza, se dopo 60 s l'errore deve essere al più un decimo di oscillazione.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il periodo è 1 s, quindi \(L=\frac{9{,}81}{4\pi^2}\approx0{,}2485\) m, circa 24,85 cm. Con \(n=60\) la tolleranza è \(\Delta L\le\frac{0{,}2\,L}{60}\approx0{,}83\) mm.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">modello</span>
+<p>Se il primo pendolo facesse 50 oscillazioni al minuto e gli altri una in più ciascuno, fino a 64, dopo quanto tempo si riallineerebbero? Che cosa cambierebbe nella costruzione?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Dopo 60 secondi ogni pendolo ha compiuto un numero intero di oscillazioni (da 50 a 64), e i pendoli sono di nuovo allineati; prima no, perché due pendoli vicini differiscono di \(\frac t{60}\) di oscillazione. Il disegno delle file è lo stesso, perché dipende solo dalla differenza di un'oscillazione al minuto fra pendoli vicini. I pendoli sarebbero più lunghi: il primo, con periodo 1,2 s, circa 35,8 cm.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Due pendoli accoppiati di 50 cm hanno periodo in fase 1,4185 s e periodo in opposizione 1,40 s. Dopo quanto tempo il moto passa tutto al secondo pendolo? Dopo quanto torna al primo?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(f_1=\frac1{1{,}4185}\approx0{,}70497\) Hz e \(f_2=\frac1{1{,}40}\approx0{,}71429\) Hz, con differenza circa 0,00932 Hz. Il tempo di passaggio è \(\frac1{2\cdot0{,}00932}\approx54\) s, e il moto torna al primo pendolo dopo il doppio, circa 107 s.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">argomentazione</span>
+<p>Spiegate perché i battimenti fra due diapason e lo scambio fra due pendoli accoppiati sono descritti dalla stessa formula. Che cosa si somma nei due casi, e dove?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>In entrambi i casi due oscillazioni di frequenze vicine si sommano, e la prostaferesi scrive la somma come un'oscillazione veloce dentro un'ampiezza lenta. Per i diapason le frequenze sono centinaia di hertz, la somma avviene nell'aria all'orecchio, e si sente il volume che pulsa. Per i pendoli le frequenze sono i due modi normali, meno di un hertz, la somma è il moto di ciascun pendolo, e si vede l'ampiezza che passa da uno all'altro. Nei pendoli c'è una formula per il primo e una per il secondo, sfasate di un quarto del ciclo lento.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>La costruzione dell'onda di pendoli è un buon progetto da fare con il collega di fisica: le lunghezze le calcolano gli studenti, le regolano con viti a occhiello e le controllano con il video. Il collega di fisica può aggiungere i pendoli di Barton, con un pendolo pesante e pendoli leggeri di lunghezze diverse, per parlare di risonanza.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/pendoli"><span class="ico">♪</span><span>Laboratorio dei pendoli<small>l'onda di pendoli in tempo reale</small></span></a>
+<a href="pdf/esperimenti-tazza-metronomi-pendoli.pdf"><span class="ico">PDF</span><span>Tazza, metronomi, pendoli<small>scheda 3, montaggio, tabella completa, pendoli di Barton</small></span></a>
+<a href="#/lab/battimenti"><span class="ico">♪</span><span>Laboratorio dei battimenti<small>per il confronto con il suono</small></span></a>
+</div>
+</section>

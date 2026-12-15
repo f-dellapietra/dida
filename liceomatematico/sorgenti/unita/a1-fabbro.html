@@ -1,0 +1,144 @@
+<!--
+id: a1-fabbro
+anno: 1
+ordine: 3
+tipo: opzione
+dopo: a1-3
+etichetta: Opzione dell'incontro 3
+titolo: La leggenda del fabbro
+corto: Il fabbro
+breve: Si mette alla prova la leggenda dei martelli di Pitagora appendendo bottiglie d'acqua a una corda. Con pesi in rapporto 2 a 1 l'ottava non si sente, perché la frequenza cresce come la radice quadrata del peso; alla fine si dimostra che √2 non è una frazione.
+durata: 70 minuti
+percorso: al posto della seconda parte dell'incontro 3, dopo la tavoletta
+prerequisiti: frazioni, potenze, proporzioni, radice quadrata con la calcolatrice
+lab:
+parole: fabbro, martelli, Pitagora, Nicomaco, Boezio, Vincenzo Galilei, Ippaso, pesi, tensione, radice quadrata, radice cubica, irrazionalità, radice di 2, bottiglie, phyphox, esperimento
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Se appendo 12 kg a una corda e 6 kg a una corda uguale, le due corde suonano a distanza di un'ottava?<span class="mini">Si racconta prima la leggenda, con i numeri 12, 9, 8, 6 appena ritrovati sulla tavoletta. Poi ognuno scrive la sua previsione con una riga di motivazione, prima di qualsiasi misura.</span></p>
+<p>La classe ha appena riconosciuto nella tavoletta di Raffaello i rapporti delle consonanze. Una leggenda antica dice che Pitagora li scoprì ascoltando i martelli di un fabbro, e che li ritrovò appendendo gli stessi pesi a corde uguali. I numeri sono quelli giusti, e quasi tutti gli studenti prevedono che la leggenda funzioni. La corda li smentisce. Con pesi 2 e 1 la frequenza cresce di circa 1,41 volte, e per avere l'ottava il peso va quadruplicato.</p>
+<p>L'opzione insegna due cose che tornano in tutto il modulo. Una regola tramandata da autori illustri si controlla con un esperimento. E il numero che salta fuori, \(\sqrt2\), non è una frazione, con una dimostrazione per parità che anticipa quella dell'<a href="#/u/a1-5">incontro 5</a>.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">10'</span><div><b>La leggenda e la previsione.</b> Si legge il riquadro iniziale della scheda F. Con l'ipotesi della leggenda, frequenza proporzionale al peso, i gruppi calcolano i rapporti delle sei coppie e ritrovano ottava, quinte, quarte e tono (attività 1). Poi ognuno scrive se 12 kg e 6 kg daranno un'ottava. Si fa ascoltare il primo pulsante della sezione 6 della <a href="anno1/suoni-anno1.html#s6" target="_blank" rel="noopener">pagina dei suoni</a>, che suona ciò che la leggenda promette.</div></li>
+<li><span class="min">25'</span><div><b>L'esperimento con le bottiglie.</b> Con il protocollo del fascicolo si tende la corda con 4 kg (due bottiglie da due litri), poi con 2 kg e con 1 kg, e si misura la frequenza con <em>phyphox</em>. Con una corda d'acciaio da 0,25 mm e 60 cm di parte vibrante si ottengono circa 262, 185 e 131 Hz. La classe compila la tabella della scheda (attività 2) e calcola \(f:P\), che cambia, e \(f^2:P\), che resta quasi costante. Dimezzando il peso la frequenza si divide per circa 1,41. Con un quarto del peso si divide per 2, ed è l'ottava.</div></li>
+<li><span class="min">15'</span><div><b>I pesi giusti.</b> Se \(f\) è proporzionale a \(\sqrt P\), il rapporto dei pesi è il quadrato del rapporto delle frequenze (attività 3). Con i pesi della leggenda si ottengono rapporti di frequenza 1,414, 1,225, 1,155 e 1,061, lontani da 2, 1,5, 1,333 e 1,125. Si fa ascoltare il secondo pulsante della sezione 6, che suona ciò che fanno davvero le corde tese da quei pesi. I pesi che avrebbero funzionato sono 144, 81, 64 e 36, i quadrati di 12, 9, 8 e 6.</div></li>
+<li><span class="min">10'</span><div><b>Chi aveva ragione.</b> Vincenzo Galilei scrisse nel 1589 che per l'ottava servono pesi in rapporto \(4:1\). Si discute la tabella dell'attività 4. I numeri della leggenda funzionano per le lunghezze delle corde e per gli spessori dei dischi di Ippaso, non per i pesi. Per i martelli il suono dipende dalla forma, dal materiale e dall'incudine. Con una classe che regge il conto si aggiunge il caso dei martelli simili, dove compare la radice cubica (vedi <a href="#martelli">sotto</a>).</div></li>
+<li><span class="min">10'</span><div><b>\(\sqrt2\) non è una frazione.</b> Con l'approfondimento d della scheda si suppone \(\sqrt2=\frac pq\), si eleva al quadrato e si contano i fattori 2 nelle due parti di \(p^2=2q^2\). La dimostrazione si scrive per intero alla lavagna.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Si spezza dopo l'esperimento, con la tabella compilata e \(f^2:P\) già calcolato. La seconda ora comincia dai pesi giusti. Se manca il materiale per l'esperimento, l'opzione si fa con i soli conti (attività 1 e 3) e con la sezione 6 della pagina dei suoni.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>La legge della radice</h3>
+<p>Una corda di lunghezza fissata, tesa da un peso \(P\), vibra con una frequenza proporzionale alla radice quadrata del peso. La fisica della corda lo spiega con la velocità delle onde, \(v=\sqrt{\tau/\mu}\), dove \(\tau\) è la tensione e \(\mu\) la massa per unità di lunghezza. Qui la tensione è il peso appeso, e a lunghezza fissata la frequenza è proporzionale a \(v\). In classe la legge si ricava dai dati, e basta questo.</p>
+\[ \frac{f'}{f}=\sqrt{\frac{P'}{P}},\qquad\text{cioè}\qquad \frac{f^2}{P}=\text{costante}. \]
+<p>Con i dati attesi del protocollo i quozienti \(f^2:P\) valgono \(262^2/4\approx17\,161\), \(185^2/2\approx17\,113\) e \(131^2/1=17\,161\). Lo scarto è sotto lo 0,3%, mentre \(f:P\) passa da 65,5 a 131. La scheda propone valori attesi diversi, per una corda che con 2 kg suona a 196 Hz, e anche lì \(f^2:P\) vale sempre 19 208. Ogni corda ha la sua costante; ciò che conta è che non cambi con il peso.</p>
+<p>Il rapporto dei pesi è quindi il quadrato del rapporto delle frequenze. Per l'ottava servono pesi \(4:1\), per la quinta \(9:4\), per la quarta \(16:9\), per il tono \(81:64\). Se il peso leggero è 1 kg, il pesante è 4 kg, 2,25 kg, circa 1,78 kg e circa 1,27 kg.</p>
+
+<div class="tabella"><table class="dati">
+<tr><th>pesi</th><th>rapporto promesso</th><th>rapporto vero \(\sqrt{P'/P}\)</th><th>che cosa si sente</th></tr>
+<tr><td>\(12:6\)</td><td>2 (ottava)</td><td>1,414</td><td>il tritono, lo stesso intervallo di Do e Fa♯ sul pianoforte</td></tr>
+<tr><td>\(12:8\) e \(9:6\)</td><td>1,5 (quinta)</td><td>1,225</td><td>nessuna consonanza</td></tr>
+<tr><td>\(12:9\) e \(8:6\)</td><td>1,333 (quarta)</td><td>1,155</td><td>nessuna consonanza</td></tr>
+<tr><td>\(9:8\)</td><td>1,125 (tono)</td><td>1,061</td><td>circa un semitono</td></tr>
+</table></div>
+
+<p>Perché la leggenda funzionasse con le corde, i pesi dovrebbero essere 144, 81, 64 e 36. Sono i quadrati dei numeri della tavoletta, e infatti \(\sqrt{144/36}=2\), \(\sqrt{144/64}=\frac32\), \(\sqrt{144/81}=\frac43\), \(\sqrt{81/64}=\frac98\).</p>
+
+<div class="teor"><b>Proposizione.</b> Due corde uguali, tese dai pesi \(P\) e \(P'\), danno un intervallo di rapporto razionale se e solo se \(P'/P\) è il quadrato di una frazione.</div>
+<div class="dim"><i>Dimostrazione.</i> Il rapporto delle frequenze è \(\sqrt{P'/P}\). Se vale \(\frac pq\), elevando al quadrato si ha \(\frac{P'}{P}=\frac{p^2}{q^2}=\left(\frac pq\right)^2\). Viceversa, se \(\frac{P'}{P}=\left(\frac pq\right)^2\) con \(p,q>0\), la radice è \(\frac pq\).</div>
+
+<h3>La radice di 2 non è una frazione</h3>
+<p>Con i pesi 12 e 6 il rapporto delle frequenze è \(\sqrt2\). La proposizione precedente dice che è razionale solo se 2 è il quadrato di una frazione, e la dimostrazione dell'approfondimento d esclude anche questo.</p>
+<div class="teor"><b>Proposizione.</b> Non esistono interi positivi \(p\), \(q\) con \(\left(\frac pq\right)^2=2\).</div>
+<div class="dim"><i>Dimostrazione.</i> Se \(\frac{p^2}{q^2}=2\), allora \(p^2=2q^2\). Scomponiamo i due membri in fattori primi. Se il fattore 2 compare \(k\) volte in \(p\), compare \(2k\) volte in \(p^2\), un numero pari (anche quando \(k=0\), perché zero è pari). Per la stessa ragione 2 compare un numero pari di volte in \(q^2\), e quindi un numero dispari di volte in \(2q^2\). La scomposizione in fattori primi di un intero è unica, quindi lo stesso numero non può contenere il fattore 2 un numero pari e un numero dispari di volte. L'uguaglianza è impossibile.</div>
+<p>Conviene far notare la parentela con l'incontro 5. Là l'uguaglianza impossibile è \(3^m=2^{m+n}\), qui è \(p^2=2q^2\), e in tutti e due i casi si conclude con la fattorizzazione unica e con la parità. Ne segue anche che pesi in rapporto \(2:1\) non danno nessun intervallo esprimibile con due interi, per quanto grandi.</p>
+
+<h3 id="martelli">Martelli simili e radice cubica</h3>
+<p>Questa parte è per chi vuole andare oltre la scheda. Per un martello che vibra quando viene percosso conta l'oggetto intero. Prendiamo oggetti dello stesso materiale e della stessa forma, ingranditi di un fattore \(k\). La loro frequenza propria è divisa per \(k\), mentre la massa è moltiplicata per \(k^3\). Quindi</p>
+\[ \frac{f'}{f}=\sqrt[3]{\frac{m}{m'}} . \]
+<p>Il martello più leggero dà la nota più acuta. Due martelli simili di massa 12 e 6 darebbero \(\sqrt[3]2\approx1{,}26\), un intervallo vicino alla terza maggiore \(\frac54=1{,}25\). Per l'ottava servirebbero masse \(8:1\), per la quinta \(27:8\), per la quarta \(64:27\). Anche \(\sqrt[3]2\) è irrazionale, con la stessa dimostrazione. Da \(p^3=2q^3\) si conta il fattore 2, che a sinistra compare un multiplo di 3 di volte e a destra un numero di volte che diviso per 3 dà resto 1.</p>
+<p>Pesi o masse, la conclusione è la stessa. I numeri 12, 9, 8, 6 funzionano se sono lunghezze di corde, con la stessa tensione, oppure spessori di dischi con lo stesso diametro. Nel primo caso la frequenza è inversamente proporzionale alla lunghezza, e la corda di 12 dà la nota più grave. Nel secondo è proporzionale allo spessore, e il disco di 12 dà la nota più acuta. Il rapporto è 2 in tutti e due i casi.</p>
+
+<div class="storia"><span class="tit">Una leggenda lunga quindici secoli</span>
+La storia la racconta Nicomaco di Gerasa (II secolo d.C.) nel <em>Manuale di armonica</em>, e la riprende Boezio (VI secolo) nel <em>De institutione musica</em>, che per mille anni fu il testo di riferimento sulla musica nelle università europee. Vincenzo Galilei, liutista e teorico, padre di Galileo, nel 1589 scrisse che per l'ottava servono pesi in rapporto 4 a 1. Lo sostenne in polemica con il suo maestro Gioseffo Zarlino: i rapporti delle consonanze valgono per le lunghezze delle corde, e per i pesi servono i quadrati. Esiste anche un racconto più antico, riferito da Aristosseno, su Ippaso di Metaponto (V secolo a.C.), che avrebbe fatto costruire dischi di bronzo dello stesso diametro con spessori in rapporto \(4:3\), \(3:2\) e \(2:1\). Percossi, davano quarta, quinta e ottava.</div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>«Peso doppio, frequenza doppia».</b> È la previsione di quasi tutti, ed è bene che sia scritta prima della misura. La si smonta con la tabella, mostrando che passando da 2 kg a 1 kg la frequenza scende da circa 185 a circa 131 Hz, cioè di 1,41 volte.</li>
+<li><b>Fermarsi a \(f:P\).</b> Visto che \(f:P\) non è costante, molti gruppi non sanno che cosa provare. Si suggerisce di guardare la coppia 4 kg e 1 kg, dove la frequenza si dimezza, e di chiedersi quale operazione trasforma 4 in 2. Da lì arriva \(f^2:P\).</li>
+<li><b>Il telefono che legge un'armonica.</b> Se una misura risulta doppia o tripla delle altre, phyphox ha preso un picco successivo. Si controlla che il picco scelto sia il primo a sinistra.</li>
+<li><b>L'attrito sul bordo.</b> Se la corda scorre su uno spigolo ruvido, la tensione è minore del peso appeso e le frequenze escono basse. Un bordo liscio o una carrucola riducono il problema; la costanza di \(f^2:P\) resta comunque visibile.</li>
+<li><b>Lunghezze e pesi confusi.</b> Lo studente ricorda che 12 e 6 danno l'ottava sul monocordo e non capisce perché qui no. Si risponde con la tabella dell'attività 4, che distingue le grandezze. Per le lunghezze la proporzionalità è inversa e semplice, per i pesi passa per la radice.</li>
+<li><b>«In \(p^2\) il 2 non c'è».</b> Se \(p\) è dispari il fattore 2 compare zero volte in \(p^2\), e alcuni pensano che il ragionamento non valga. Zero è pari, e va detto esplicitamente.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Nella leggenda le coppie \(12:9\) e \(12:8\) danno quarta e quinta. Se fossero pesi appesi a due corde uguali, quali rapporti di frequenza darebbero? Sono consonanze?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I rapporti sono le radici dei rapporti dei pesi, \(\sqrt{12/9}=\sqrt{4/3}\approx1{,}155\) e \(\sqrt{12/8}=\sqrt{3/2}\approx1{,}225\). La quarta vale 1,333 e la quinta 1,5, quindi nessuno dei due è la consonanza promessa. Non sono nemmeno rapporti di interi, perché \(\frac43\) e \(\frac32\) non sono quadrati di frazioni (esercizio 4).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Una corda tesa da 4 kg suona a 262 Hz. Quale peso la fa scendere di una quinta? Quale di un'ottava? A quali frequenze?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Scendere di una quinta vuol dire moltiplicare la frequenza per \(\frac23\), e quindi il peso per \(\left(\frac23\right)^2=\frac49\). Il peso è \(4\cdot\frac49=\frac{16}9\approx1{,}78\) kg e la frequenza \(262\cdot\frac23\approx174{,}7\) Hz. Per l'ottava il peso si moltiplica per \(\frac14\), cioè 1 kg, e la frequenza è 131 Hz, come nel protocollo.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">modello</span>
+<p>Un gruppo misura queste frequenze con la stessa corda: 131 Hz con 1 kg, 185 Hz con 2 kg, 227 Hz con 3 kg, 262 Hz con 4 kg. Calcolate \(f:P\) e \(f^2:P\). Quale legge suggeriscono i dati? Che frequenza prevedete con 5 kg?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I quozienti \(f:P\) valgono 131, 92,5, circa 75,7 e 65,5, e calano. I quozienti \(f^2:P\) valgono 17 161, circa 17 113, circa 17 176 e circa 17 161, costanti entro lo 0,4%. La legge è \(f^2=kP\), cioè \(f=\sqrt{k}\,\sqrt P\), con \(\sqrt k\approx131\). Con 5 kg si prevede \(131\cdot\sqrt5\approx293\) Hz. Prima di provarlo davvero va controllato che la corda regga quel peso.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che pesi in rapporto \(3:2\) non danno nessun intervallo di rapporto razionale.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per la proposizione della pagina basta mostrare che \(\frac32\) non è il quadrato di una frazione. Se \(\frac{p^2}{q^2}=\frac32\), allora \(2p^2=3q^2\). Contiamo il fattore 2. In \(p^2\) compare un numero pari di volte, quindi in \(2p^2\) un numero dispari. In \(q^2\) compare un numero pari di volte, e moltiplicare per 3 non lo cambia, quindi in \(3q^2\) il numero è pari. Per l'unicità della scomposizione l'uguaglianza è impossibile. Lo stesso ragionamento, contando il fattore 3, esclude \(\frac43\), perché \(3p^2=4q^2\) ha il fattore 3 un numero dispari di volte a sinistra e pari a destra.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">modello</span>
+<p>Due martelli dello stesso materiale e della stessa forma hanno masse in rapporto \(12:6\), \(12:8\), \(12:9\). Quali rapporti di frequenza darebbero? Quali masse servirebbero per ottava, quinta e quarta?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per oggetti simili \(\frac{f'}{f}=\sqrt[3]{m/m'}\), con il martello leggero più acuto. Si ottiene \(\sqrt[3]2\approx1{,}260\), \(\sqrt[3]{3/2}\approx1{,}145\) e \(\sqrt[3]{4/3}\approx1{,}101\), lontani da 2, 1,5 e 1,333. Le masse giuste sono i cubi dei rapporti, \(8:1\) per l'ottava, \(27:8\) per la quinta e \(64:27\) per la quarta.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">calcolo</span>
+<p>Accordando una chitarra si gira la chiavetta e la tensione della corda aumenta del 10%. Di quanto aumenta, circa, la frequenza?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La frequenza si moltiplica per \(\sqrt{1{,}1}\approx1{,}049\), quindi aumenta di circa il 4,9%, la metà della variazione della tensione. Per piccoli aumenti vale in generale questa regola della metà, perché \(\sqrt{1+x}\approx1+\frac x2\) quando \(x\) è piccolo.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Sulla chitarra, per salire di un'ottava, non si tira la corda. La si accorcia, premendo il dodicesimo tasto. Spiegate perché, con la legge trovata in classe.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Dimezzando la lunghezza la frequenza raddoppia e la tensione resta la stessa. Per raddoppiare la frequenza tirando la corda servirebbe una tensione quattro volte più grande, perché \(f\) è proporzionale a \(\sqrt P\). Ogni corda ha una tensione massima oltre la quale si spezza, e una tensione quadrupla la supererebbe facilmente.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di fisica può condurre l'esperimento e, nel triennio, riprenderlo con sei o più pesi e il grafico di \(\log f\) contro \(\log P\), dove i punti stanno su una retta di pendenza vicina a \(\frac12\). Il collega di storia o di filosofia può partire da Vincenzo Galilei e dal suo modo di contestare un'autorità con una misura.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="pdf/scheda-fabbro.pdf"><span class="ico">PDF</span><span>Scheda F, La leggenda del fabbro<small>una copia per gruppo</small></span></a>
+<a href="pdf/scheda-fabbro-soluzioni.pdf"><span class="ico">PDF</span><span>Scheda F con le soluzioni<small>per il docente</small></span></a>
+<a href="anno1/suoni-anno1.html#s6" target="_blank" rel="noopener"><span class="ico">♪</span><span>Suoni, sezione 6, il fabbro<small>la leggenda e le corde vere, coppia per coppia</small></span></a>
+<a href="pdf/fascicolo-docente-anno1.pdf"><span class="ico">PDF</span><span>Fascicolo del docente<small>protocollo dei pesi e sicurezza</small></span></a>
+</div>
+<p class="mini muted">Per l'esperimento servono il monocordo con un'estremità libera che scende oltre il bordo del tavolo, due bottiglie da 2 litri con un gancio, acqua, una bilancia da cucina e un telefono con phyphox. Un cuscino sotto le bottiglie, piedi lontani, gancio ben chiuso, e nessuno avvicina il viso alla corda tesa.</p>
+</section>

@@ -1,0 +1,172 @@
+<!--
+id: a3-3
+anno: 3
+ordine: 3
+tipo: incontro
+etichetta: Incontro 3
+titolo: La formula di Sabine
+corto: La formula di Sabine
+breve: Dal modello delle riflessioni si ricava una formula che prevede il tempo di riverbero di una stanza dal suo volume, dalla sua superficie e da quanto assorbono le pareti. La si mette alla prova sulle misure dell'incontro precedente, e la si inverte per stimare l'assorbimento.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: il riverbero e T60 (incontro 2), logaritmi, area e volume di un parallelepipedo
+lab: riverbero
+parole: formula di Sabine, tempo di riverbero, cammino libero medio, coefficiente di assorbimento, area di assorbimento equivalente, logaritmo naturale, approssimazione, disuguaglianza di Bernoulli, formula inversa
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Si può prevedere il riverbero di una stanza prima di scoppiare il palloncino, solo con il metro?<span class="mini">Mettete alla lavagna i tempi di riverbero misurati nell'incontro 2, ognuno accanto alle dimensioni approssimate dell'ambiente. La domanda nasce guardando la tabella.</span></p>
+<p>Nell'incontro precedente la classe ha misurato il riverbero e lo ha descritto con un esponenziale. Qui si fa il passo inverso, che è quello di chi progetta una sala. Si costruisce una formula che dice quanto dura il riverbero a partire dalla forma della stanza e dai materiali, senza misure acustiche. La formula si ricava in classe. La derivazione usa ciò che gli studenti sanno su esponenziali e logaritmi, più una sola approssimazione, \(\ln(1-\alpha)\approx-\alpha\), che va giustificata.</p>
+<p>Il risultato è la formula di Sabine, \(T_{60}\approx0{,}16\,V/(\alpha S)\). La mappa acustica degli incontri 6 e 7 la usa per fare previsioni, per stimare quanto assorbono le aule e per calcolare l'effetto di un intervento.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">10'</span><div><b>I dati e la domanda.</b> Si guarda la tabella dei tempi misurati. Gli ambienti grandi hanno più riverbero, ma non sempre, e i materiali contano. Si fissano le grandezze da cui la previsione dovrà dipendere: volume \(V\), superficie interna \(S\), assorbimento delle pareti.</div></li>
+<li><span class="min">30'</span><div><b>Il modello, a passi guidati.</b> Con la scheda, a coppie. Primo passo, il percorso medio fra due riflessioni, \(\ell=4V/S\), che si dà come risultato e si controlla su un cubo. Secondo passo, il numero di riflessioni al secondo, \(\nu=c/\ell\). Terzo passo, a ogni riflessione l'energia si moltiplica per \(1-\alpha\). Quarto passo, il tempo per perdere 60 dB. Il docente raccoglie alla lavagna la formula esatta del modello.</div></li>
+<li><span class="min">15'</span><div><b>L'approssimazione.</b> Con la calcolatrice si confrontano \(\alpha\) e \(-\ln(1-\alpha)\) per alcuni valori. Per \(\alpha\) piccolo sono quasi uguali. Sostituendo si ottiene la formula di Sabine, con la costante \(24\ln10/c\approx0{,}16\) s/m. Si mostra che l'approssimazione allunga sempre il riverbero previsto.</div></li>
+<li><span class="min">20'</span><div><b>Alla prova.</b> Si misurano le dimensioni dell'aula. Con \(\alpha=0{,}1\) si calcola la previsione e la si confronta con la misura dell'incontro 2. Poi si fa il conto per l'aula di riferimento \(8\times6\times3\) m, che dà circa 1,3 s.</div></li>
+<li><span class="min">15'</span><div><b>La formula inversa.</b> Si ricava \(\alpha=0{,}16\,V/(S\,T_{60})\) e si stima l'assorbimento medio dell'aula dalla misura. Si discute come stimare l'assorbimento della classe stessa, con una misura ad aula vuota e una ad aula piena, da fare nell'incontro 6.</div></li>
+<li><span class="min">10'</span><div><b>Dove il modello non regge.</b> Si confrontano previsioni e misure per corridoio e scale, se ci sono. Il modello suppone che il suono si distribuisca in tutte le direzioni allo stesso modo, e in un corridoio lungo e stretto non è così.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Si spezza dopo l'approssimazione, cioè con la formula di Sabine scritta alla lavagna. Sono 55 minuti, e i cinque in più si recuperano accorciando la prima voce. Per la seconda ora, che comincia dalla misura dell'aula, assegnate per casa le dimensioni di un ambiente di casa propria, la cameretta o la cucina, e la relativa previsione con \(\alpha=0{,}1\). La seconda ora si apre confrontando quelle previsioni, che con \(\alpha=0{,}1\) vengono vicine a un secondo, con il riverbero che si sente a casa, dove mobili, tende e letti assorbono molto più delle pareti.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Quante riflessioni al secondo</h3>
+<p>Il modello è quello dell'incontro 2. L'energia sonora viaggia alla velocità del suono \(c\approx343\) m/s, rimbalza sulle pareti e a ogni rimbalzo perde una frazione \(\alpha\) della sua energia. Il numero \(\alpha\), fra 0 e 1, è il coefficiente di assorbimento medio delle superfici. Serve sapere quanti rimbalzi avvengono in un secondo. Si suppone che il suono sia distribuito in modo uniforme nella stanza e che viaggi in tutte le direzioni allo stesso modo. Sotto questa ipotesi il percorso medio fra due riflessioni consecutive è</p>
+\[ \ell=\frac{4V}{S}, \]
+<p>dove \(V\) è il volume e \(S\) la superficie interna totale. Per un cubo di lato \(a\) si ottiene \(\ell=4a^3/(6a^2)=\tfrac23 a\), più piccolo del lato, perché molti percorsi vanno da una parete a una parete vicina. Le riflessioni al secondo sono</p>
+\[ \nu=\frac{c}{\ell}=\frac{c\,S}{4V}. \]
+<p>Per l'aula \(8\times6\times3\) m si ha \(V=144\) m³, \(S=2(48+24+18)=180\) m², \(\ell=3{,}2\) m e \(\nu\approx107\) riflessioni al secondo.</p>
+
+<div class="mate"><span class="tit">Da dove viene il 4</span>
+Si può spiegare a una classe che conosce la sfera, ed è un buon approfondimento. Si guarda quanta energia arriva su un pezzo di parete di area \(\Delta S\) in un tempo \(\Delta t\). Arriva l'energia che viaggia verso la parete e che le è abbastanza vicina. Se la direzione forma con la perpendicolare alla parete un angolo \(\theta\), la distanza utile è \(c\,\Delta t\cos\theta\). L'area di una zona sferica è proporzionale alla sua altezza, quindi, se le direzioni sono distribuite uniformemente sulla sfera, il numero \(z=\cos\theta\) è distribuito uniformemente fra \(-1\) e \(1\). La media di \(z\) sulle sole direzioni rivolte verso la parete è \(\tfrac12\), e quelle direzioni sono metà del totale, quindi l'energia che arriva è \(E\,c\,\Delta t\,\Delta S\cdot\tfrac12\cdot\tfrac12\), con \(E\) energia per unità di volume. Su tutte le pareti, in un secondo, arriva \(cES/4\). Diviso per l'energia totale \(EV\), questo dà il numero di urti al secondo, \(cS/(4V)\).</div>
+
+<h3>La formula del modello</h3>
+<p>A ogni riflessione l'energia si moltiplica per \(x=1-\alpha\). Dall'incontro 2 il livello scende di \(k=10\,\nu\log_{10}\frac{1}{1-\alpha}\) decibel al secondo, e \(T_{60}=60/k\). Scrivendo il logaritmo decimale con quello naturale, \(\log_{10}y=\ln y/\ln10\), si ottiene</p>
+\[ T_{60}=\frac{6\ln10}{\nu\,\bigl(-\ln(1-\alpha)\bigr)}=\frac{24\ln10}{c}\cdot\frac{V}{S\,\bigl(-\ln(1-\alpha)\bigr)} . \]
+<p>È una formula completa, che dipende solo da \(V\), \(S\), \(\alpha\) e dalla velocità del suono. Per l'aula di riferimento con \(\alpha=0{,}1\) dà \(T_{60}\approx1{,}22\) s.</p>
+
+<h3>L'approssimazione e la formula di Sabine</h3>
+<p>Per \(\alpha\) piccolo, \(-\ln(1-\alpha)\) è molto vicino ad \(\alpha\). La tabella si fa fare con la calcolatrice.</p>
+<div class="tabella"><table class="dati">
+<tr><th>\(\alpha\)</th><td>0,05</td><td>0,1</td><td>0,2</td><td>0,3</td><td>0,5</td></tr>
+<tr><th>\(-\ln(1-\alpha)\)</th><td>0,0513</td><td>0,1054</td><td>0,2231</td><td>0,3567</td><td>0,6931</td></tr>
+<tr><th>\(-\ln(1-\alpha)/\alpha\)</th><td>1,026</td><td>1,054</td><td>1,116</td><td>1,189</td><td>1,386</td></tr>
+</table></div>
+<p>Sostituendo \(-\ln(1-\alpha)\) con \(\alpha\) e \(c\) con 343 m/s si ottiene la formula di Sabine.</p>
+\[ T_{60}\approx\frac{24\ln10}{c}\cdot\frac{V}{\alpha S}\approx0{,}16\,\frac{V}{\alpha S}\qquad(V\ \text{in m}^3,\ S\ \text{in m}^2,\ T_{60}\ \text{in s}). \]
+<p>La costante vale \(24\ln10/343\approx0{,}161\) s/m. La velocità del suono cambia un poco con la temperatura. Con \(c=331\) m/s la costante diventerebbe 0,167, con 346 m/s 0,160. Le differenze sono di qualche per cento, molto meno dell'incertezza su \(\alpha\). Per l'aula \(8\times6\times3\) con \(\alpha=0{,}1\) la formula dà \(0{,}16\cdot144/18=1{,}28\) s, circa 1,3 s.</p>
+
+<div class="teor"><b>Proposizione.</b> Per \(0&lt;\alpha&lt;1\) vale \(\alpha\le-\ln(1-\alpha)\). Quindi la formula di Sabine prevede un tempo di riverbero maggiore o uguale a quello del modello, e lo scarto relativo è il numero \(-\ln(1-\alpha)/\alpha-1\) della tabella.</div>
+<div class="dim"><i>Dimostrazione.</i> Serve la disuguaglianza \(e^{y}\ge1+y\) per \(y\ge-1\). La si ottiene dalla disuguaglianza di Bernoulli, \((1+t)^n\ge1+nt\) per \(t\ge-1\) e \(n\) intero positivo, che si dimostra per induzione. Per \(n=1\) è un'uguaglianza. Se vale per \(n\), allora \((1+t)^{n+1}=(1+t)^n(1+t)\ge(1+nt)(1+t)=1+(n+1)t+nt^2\ge1+(n+1)t\), dove si è usato \(1+t\ge0\). Con \(t=y/n\) si ha \(\left(1+\frac yn\right)^n\ge1+y\) per ogni \(n\ge1\), e passando al limite \(e^y\ge1+y\). Ponendo \(y=-\alpha\) si ottiene \(e^{-\alpha}\ge1-\alpha>0\), e prendendo il logaritmo, che è crescente, \(-\alpha\ge\ln(1-\alpha)\).</div>
+<p>Per le aule di una scuola, con \(\alpha\) dell'ordine di 0,1, la formula di Sabine allunga il riverbero di circa il 5%. Per una stanza molto assorbente l'errore cresce, e conviene usare la formula del modello. In classe basta far vedere la tabella e la disuguaglianza.</p>
+
+<h3>Superfici diverse</h3>
+<p>Pavimento, pareti, finestre e soffitto assorbono in modo diverso. Se la superficie \(S_i\) ha coefficiente \(\alpha_i\), e il suono colpisce ogni superficie in proporzione alla sua area, l'assorbimento medio per riflessione è la media pesata \(\bar\alpha=\sum_i\alpha_iS_i/S\). Il prodotto \(\bar\alpha S\) diventa</p>
+\[ A=\sum_i \alpha_i S_i,\qquad T_{60}\approx0{,}16\,\frac{V}{A}. \]
+<p>Il numero \(A\), in metri quadrati, si chiama area di assorbimento equivalente. È l'area di una finestra aperta, che non rimanda indietro niente, che assorbirebbe quanto tutta la stanza. Gli oggetti e le persone si trattano allo stesso modo, ciascuno con il proprio contributo ad \(A\).</p>
+
+<h3>La formula inversa</h3>
+<p>Misurato \(T_{60}\), la formula si risolve rispetto all'assorbimento.</p>
+\[ A\approx0{,}16\,\frac{V}{T_{60}},\qquad \bar\alpha\approx0{,}16\,\frac{V}{S\,T_{60}} . \]
+<p>Se nell'aula di riferimento si misura \(T_{60}=1{,}1\) s, si ottiene \(A\approx20{,}9\) m² e \(\bar\alpha\approx0{,}12\). Con due misure, aula vuota e aula piena, si stima l'assorbimento della classe. Per esempio, con 1,3 s a vuoto e 0,9 s con 24 studenti, \(A_{\text{classe}}=0{,}16\,V\left(\frac1{0{,}9}-\frac1{1{,}3}\right)\approx7{,}9\) m², cioè circa 0,33 m² a studente. I due tempi sono di esempio. La misura vera si fa nell'incontro 6.</p>
+
+<h3>I limiti del modello</h3>
+<p>La derivazione suppone che l'energia sia distribuita uniformemente e che viaggi in tutte le direzioni. In un'aula quasi cubica, con superfici che assorbono poco, l'ipotesi è accettabile. In un corridoio lungo e stretto il suono corre lungo il corridoio, e la previsione può sbagliare molto. Nella tromba delle scale gli spazi comunicano con altri piani. Lo scarto fra previsione e misura in questi ambienti è un risultato, e nella mappa acustica va riportato e commentato.</p>
+<p>Il racconto di Sabine e della sala da concerto di Boston è nella <a href="#/p/cronologia">Cronologia</a>.</p>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · La formula di Sabine</span>
+<ol>
+<li>Il percorso medio fra due riflessioni è \(\ell=4V/S\). Calcolatelo per una stanza cubica di lato 4 m. Quante riflessioni avvengono in un secondo, se \(c=343\) m/s? <span class="spazio"></span></li>
+<li>A ogni riflessione l'energia si moltiplica per \(1-\alpha\). Scrivete l'intensità dopo \(t\) secondi, se le riflessioni sono \(\nu\) al secondo. <span class="spazio"></span></li>
+<li>Imponete che l'intensità si sia divisa per un milione e ricavate \(T_{60}\) in funzione di \(V\), \(S\), \(\alpha\) e \(c\). <span class="spazio"></span><span class="spazio"></span></li>
+<li>Completate con la calcolatrice.
+<div class="tabella"><table class="dati">
+<tr><th>\(\alpha\)</th><td>0,05</td><td>0,1</td><td>0,2</td><td>0,3</td><td>0,5</td></tr>
+<tr><th>\(-\ln(1-\alpha)\)</th><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>\(-\ln(1-\alpha)/\alpha\)</th><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Per quali valori di \(\alpha\) l'approssimazione \(-\ln(1-\alpha)\approx\alpha\) sbaglia meno del 10%? <span class="spazio"></span></li>
+<li>Sostituite e ricavate la formula di Sabine. Quanto vale la costante? <span class="spazio"></span></li>
+<li>Un'aula di \(8\times6\times3\) m ha assorbimento medio \(\alpha=0{,}1\). Che cosa prevede Sabine? <span class="spazio"></span></li>
+<li>La vostra aula. Lunghezza … larghezza … altezza … \(V=\) … \(S=\) … Previsione con \(\alpha=0{,}1\): … Tempo misurato nell'incontro 2: … Assorbimento medio ricavato dalla misura: … <span class="spazio"></span></li>
+<li>Come si potrebbe misurare quanto assorbe la classe, cioè le persone sedute nell'aula? Scrivete il procedimento. <span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>La superficie del pavimento al posto della superficie totale.</b> \(S\) è la somma delle sei facce, e per l'aula di riferimento vale 180 m², non 48. Conviene far disegnare lo sviluppo del parallelepipedo.</li>
+<li><b>Il logaritmo decimale e quello naturale mescolati.</b> Nel passaggio da \(k\) a \(T_{60}\) compaiono tutti e due. Si scrive una volta, alla lavagna, \(\log_{10}y=\ln y/\ln10\), e lo si lascia lì per tutto l'incontro.</li>
+<li><b>Il segno di \(\ln(1-\alpha)\).</b> È negativo, e chi lo dimentica trova un tempo di riverbero negativo. È un buon momento per ricordare che il logaritmo di un numero fra 0 e 1 è negativo.</li>
+<li><b>La formula presa come legge esatta.</b> Quando la previsione non coincide con la misura alcuni pensano di aver sbagliato i conti. Si distingue l'errore di calcolo, da cercare, dallo scarto dovuto al modello, da spiegare.</li>
+<li><b>L'assorbimento come proprietà dell'aula.</b> \(\alpha\) dipende dai materiali, \(A\) dipende anche dalle aree. Una stanza più grande con gli stessi materiali ha lo stesso \(\alpha\) e una \(A\) più grande.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Un'aula di \(8\times6\times3\) m ha assorbimento medio \(\alpha=0{,}1\). Che cosa prevede Sabine? E la formula del modello, senza approssimazione?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(V=144\) m³, \(S=2(8\cdot6+8\cdot3+6\cdot3)=180\) m², \(\alpha S=18\) m². Sabine dà \(T_{60}\approx0{,}16\cdot144/18=1{,}28\) s, circa 1,3 s (con la costante 0,161 si ottiene 1,29 s). La formula del modello sostituisce \(\alpha\) con \(-\ln0{,}9\approx0{,}1054\) e dà circa 1,22 s, il 5% in meno.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Nella stessa aula si misura \(T_{60}=1{,}1\) s. Quanto valgono l'area di assorbimento equivalente e l'assorbimento medio?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(A\approx0{,}16\cdot144/1{,}1\approx20{,}9\) m² e \(\bar\alpha=A/S\approx20{,}9/180\approx0{,}12\). L'aula assorbe un po' più del valore 0,1 usato nella previsione.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">modello</span>
+<p>Nella stessa aula si ricopre il soffitto con pannelli che, supponiamo, hanno coefficiente 0,6, mentre tutte le altre superfici hanno coefficiente 0,05. I valori sono di esempio. Che cosa prevede Sabine?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il soffitto ha 48 m², le altre superfici \(180-48=132\) m². \(A=48\cdot0{,}6+132\cdot0{,}05=28{,}8+6{,}6=35{,}4\) m², e \(T_{60}\approx0{,}16\cdot144/35{,}4\approx0{,}65\) s. L'assorbimento medio è \(35{,}4/180\approx0{,}20\), già nella zona in cui l'approssimazione di Sabine sbaglia di circa il 10%.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Due stanze hanno la stessa forma e gli stessi materiali, ma tutte le dimensioni della seconda sono \(k\) volte quelle della prima. Dimostrate che, secondo Sabine, anche il tempo di riverbero è \(k\) volte più lungo.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Moltiplicando le lunghezze per \(k\) il volume si moltiplica per \(k^3\) e ogni superficie per \(k^2\). I coefficienti \(\alpha_i\) non cambiano, quindi \(A=\sum\alpha_iS_i\) si moltiplica per \(k^2\). Il rapporto \(V/A\) si moltiplica per \(k^3/k^2=k\), e con lui \(T_{60}\). Per esempio, un ambiente con le stesse proporzioni e gli stessi materiali dell'aula di riferimento ma dimensioni doppie avrebbe \(T_{60}\approx2{,}56\) s. Una palestra ha più riverbero di un'aula anche solo perché è più grande.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate per induzione la disuguaglianza di Bernoulli, \((1+t)^n\ge1+nt\) per \(t\ge-1\) e \(n\ge1\) intero. Dove serve l'ipotesi \(t\ge-1\)? Mostrate con un esempio che senza quell'ipotesi la disuguaglianza può essere falsa.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per \(n=1\) vale l'uguaglianza. Se \((1+t)^n\ge1+nt\), moltiplicando per \(1+t\ge0\) il verso si conserva: \((1+t)^{n+1}\ge(1+nt)(1+t)=1+(n+1)t+nt^2\ge1+(n+1)t\). L'ipotesi serve proprio in quella moltiplicazione, perché moltiplicando per un numero negativo il verso si invertirebbe. Con \(t=-4\) e \(n=3\) si ha \((1+t)^3=(-3)^3=-27\), mentre \(1+3\cdot(-4)=-11\), e \(-27&lt;-11\). Il controesempio richiede un esponente dispari, perché con \(n=2\) la disuguaglianza \((1+t)^2\ge1+2t\) equivale a \(t^2\ge0\) e vale sempre.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">calcolo</span>
+<p>Nell'aula di riferimento si misura \(T_{60}=1{,}3\) s ad aula vuota e \(T_{60}=0{,}9\) s con 24 studenti seduti (valori di esempio). Quanto assorbe uno studente, in metri quadrati di area equivalente?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(A_{\text{vuota}}=0{,}16\cdot144/1{,}3\approx17{,}7\) m², \(A_{\text{piena}}=0{,}16\cdot144/0{,}9=25{,}6\) m². La differenza, circa 7,9 m², è l'assorbimento della classe. Diviso per 24 dà circa 0,33 m² a studente. Una persona seduta assorbe quanto un terzo di metro quadrato di finestra aperta.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Un corridoio di \(30\times2{,}5\times3\) m, con \(\alpha=0{,}1\), secondo Sabine ha \(T_{60}\approx1{,}0\) s. Il gruppo misura un valore diverso e chiede quale dei due sia giusto. Che cosa rispondete?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(V=225\) m³, \(S=345\) m², e la previsione è \(0{,}16\cdot225/34{,}5\approx1{,}04\) s. Il valore misurato descrive il corridoio, la previsione descrive un modello che suppone il suono distribuito in modo uniforme e in tutte le direzioni. In un corridoio lungo dieci volte la sua larghezza questa ipotesi è discutibile, e \(\alpha=0{,}1\) è solo una stima. Prima di dare torto al modello vanno controllati i conti e il valore di \(\alpha\). Se lo scarto resta, è un'informazione sui limiti del modello, e va riportata così nella mappa acustica.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Con il collega di fisica la derivazione del cammino medio \(4V/S\) si può ripetere con una piccola simulazione al computer, lanciando percorsi casuali in una scatola e misurando la lunghezza media fra due urti. Con il collega di storia dell'arte o di tecnologia si può leggere la pianta di un teatro o di un'aula magna e calcolarne il volume.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<p>I tempi di riverbero misurati nell'incontro 2, un metro a nastro (o un misuratore laser), calcolatrici scientifiche, un foglio di calcolo.</p>
+<div class="materiali">
+<a href="#/lab/riverbero"><span class="ico">♪</span><span>Laboratorio «Riverbero»<small>Sabine per un'aula</small></span></a>
+<a href="#/p/cronologia"><span class="ico">↗</span><span>Cronologia<small>Sabine e la sala di Boston</small></span></a>
+</div>
+</section>

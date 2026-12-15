@@ -1,0 +1,176 @@
+<!--
+id: a4-6
+anno: 4
+ordine: 6
+tipo: incontro
+etichetta: Incontro 6
+titolo: Chladni e la tazza col manico
+corto: Chladni e la tazza
+breve: Una tazza col manico, colpita in punti diversi del bordo, dà due note. La classe spiega perché con la simmetria e una formula di addizione, poi guarda le figure di Chladni come modi di vibrazione di un quadrato e arriva alla domanda di Kac.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: funzioni goniometriche, formule di addizione e prostaferesi, isometrie del piano (Anno II), battimenti (incontro 1)
+lab: tazza, chladni
+parole: tazza col manico, modi di vibrazione, ovalizzazione, nodi, ventri, simmetria, rottura della simmetria, modi degeneri, figure di Chladni, piastra quadrata, membrana, linee nodali, Kac, forma di un tamburo
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Se colpisco il bordo di una tazza in un punto o in un altro, cambia la nota?<span class="mini">Quasi tutti rispondono di no. Si raccolgono le risposte prima di colpire, e si colpisce a 90° dal manico e poi a 45°.</span></p>
+<p>Gli incontri precedenti parlavano di corde, che hanno armoniche multiple intere della fondamentale. Gli oggetti a due dimensioni, il bordo di una tazza, una piastra, un tamburo, vibrano in modi più complicati, e la forma decide le frequenze. Qui serve la matematica delle simmetrie, che la classe ha incontrato nell'Anno II. Una tazza perfettamente rotonda avrebbe due modi di vibrare con la stessa frequenza; il manico rompe la simmetria e le due frequenze si separano. Una formula di addizione dice quale nota si sente in ogni punto. La piastra di Chladni mostra lo stesso fenomeno sul quadrato, e la domanda di Kac porta a un problema che la matematica ha risolto solo nel 1992.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">20'</span><div><b>La tazza.</b> Si tiene la tazza dal fondo, non dal bordo, e la si colpisce leggermente con un cucchiaino a 90° dal manico, poi a 45°, con phyphox su «Spettro audio» a 10-20 cm dal bordo. Si annotano le due frequenze, \(f_1\) e \(f_2\). Si colpisce sul manico, di fronte e a 135°, poi a 22,5°: nello spettro compaiono entrambi i picchi, di altezza simile (scheda, attività 1). Si calcola l'intervallo in cent. Chi non ha una tazza adatta usa il <a href="#/lab/tazza">laboratorio della tazza</a>, che parte da 1650 e 1850 Hz.</div></li>
+<li><span class="min">25'</span><div><b>Perché due note.</b> Si disegna il bordo che si ovalizza, con quattro ventri e quattro nodi. Due ovalizzazioni ruotate di 45° sono lo stesso movimento girato, e in una tazza rotonda avrebbero la stessa frequenza. Il manico sta su un ventre in una e su un nodo nell'altra. Con la formula di addizione si ricavano le ampiezze \(|\cos2\theta|\) e \(|\sin2\theta|\) (attività 2). A 22,5° le due note suonano insieme, e si chiede se si sentono battimenti: 200 Hz di differenza sono troppi, si sentono due note. Si sfiora il bordo a 45° dopo un colpo a 90°, e il suono continua, perché lì c'è un nodo.</div></li>
+<li><span class="min">30'</span><div><b>Le figure di Chladni.</b> Se c'è una piastra con un altoparlante si sparge sale fine e si sale piano in frequenza; altrimenti si usa il <a href="#/lab/chladni">laboratorio delle figure di Chladni</a>. Il sale si raccoglie sulle linee che non si muovono. Si contano le simmetrie delle figure e si trovano coppie di figure ruotate di 90° che compaiono alla stessa frequenza. Con il modello della membrana quadrata (attività 3) si dimostra che la somma di due modi con la stessa frequenza ha una diagonale come linea nodale.</div></li>
+<li><span class="min">15'</span><div><b>Rompere la simmetria apposta.</b> Si colpisce un calice o una tazza senza manico: una nota sola, che spesso ondeggia lentamente. Si attacca sul bordo una pallina di plastilina e si colpisce accanto alla pallina e a 45°. Prima si sentono battimenti più rapidi, poi, aumentando la plastilina, due note. Il manico è una plastilina di cui non si sceglie la massa.</div></li>
+<li><span class="min">10'</span><div><b>Si può sentire la forma?</b> Dalle frequenze si risale alla forma dell'oggetto? Si raccoglie la risposta della classe, che di solito è sì, e si racconta la domanda di Kac e la risposta del 1992.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora è tutta sulla tazza, con le prime due voci (45 minuti) e la plastilina sul calice nei cinque minuti finali, solo come ascolto. La seconda ora riparte dalla plastilina, ne trae la conclusione sulla simmetria che si rompe, e prosegue con Chladni e la domanda di Kac. Chiedete agli studenti di provare a casa con le proprie tazze e di portare le due frequenze: la seconda ora si apre confrontando gli intervalli in cent delle tazze di tutti.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>I due modi del bordo</h3>
+<p>Il modo di vibrare più grave del bordo di una tazza è un'ovalizzazione. Il cerchio diventa un'ellisse allungata in una direzione, poi un'ellisse allungata nella direzione perpendicolare, e così via. Misurando la posizione sul bordo con l'angolo \(\varphi\), lo spostamento del bordo è proporzionale a \(\cos2(\varphi-\alpha)\), dove \(\alpha\) indica dove stanno i ventri. Ci sono quattro ventri e, a 45° da questi, quattro nodi in cui il bordo non va avanti e indietro. Dalla formula di addizione</p>
+\[ \cos2(\varphi-\alpha)=\cos2\alpha\,\cos2\varphi+\sin2\alpha\,\sin2\varphi, \]
+<p>quindi ogni ovalizzazione è una combinazione delle due forme \(\cos2\varphi\) e \(\sin2\varphi\). Viceversa \(a\cos2\varphi+b\sin2\varphi=R\cos2(\varphi-\alpha)\), con \(R=\sqrt{a^2+b^2}\), è ancora un'ovalizzazione, ruotata. La rotazione di 45° trasforma una forma nell'altra, perché \(\cos2(\varphi-45°)=\cos(2\varphi-90°)=\sin2\varphi\).</p>
+<div class="teor"><b>Principio di simmetria.</b> Se un'isometria trasforma l'oggetto in sé, trasforma ogni modo di vibrazione in un modo con la stessa frequenza.</div>
+<p>Non lo si dimostra in generale; si accetta come un fatto fisico, perché ruotare o riflettere l'oggetto non cambia né il materiale né i vincoli. Una tazza perfettamente rotonda è invariante per tutte le rotazioni attorno al suo asse. La rotazione di 45° porta il modo \(\cos2\varphi\) nel modo \(\sin2\varphi\), e quindi i due modi hanno la stessa frequenza. Si dice che sono degeneri. Colpendo in qualunque punto si eccita una combinazione dei due, che è un'ovalizzazione con un ventre nel punto colpito, e la nota è una sola.</p>
+
+<h3>Il manico</h3>
+<p>Con il manico in \(\varphi=0\) la tazza non è più invariante per rotazione. Resta una simmetria, la riflessione rispetto al piano che passa per l'asse e per il manico, cioè \(\varphi\mapsto-\varphi\). Per questa riflessione \(\cos2\varphi\) è pari e \(\sin2\varphi\) è dispari, e i due modi si distinguono. Nel modo \(\cos2\varphi\) il manico sta su un ventre e deve muoversi; è massa in più da trascinare, e la frequenza scende, \(f_1\). Nel modo \(\sin2\varphi\) il manico sta su un nodo e quasi non si muove, e la frequenza resta vicina a quella della tazza senza manico, \(f_2\). Con i valori di esempio delle slide, \(f_1\approx1650\) Hz e \(f_2\approx1850\) Hz, l'intervallo è \(1200\log_2\frac{1850}{1650}\approx198\) cent, quasi un tono. Ogni tazza ha i suoi valori.</p>
+<div class="teor"><b>Proposizione.</b> Colpendo il bordo all'angolo \(\theta\) dal manico, il modo grave (\(f_1\)) riceve un'ampiezza proporzionale a \(|\cos2\theta|\) e il modo acuto (\(f_2\)) un'ampiezza proporzionale a \(|\sin2\theta|\).</div>
+<div class="dim"><i>Dimostrazione.</i> Il modello è che il colpo produca, all'inizio, un'ovalizzazione con il ventre nel punto colpito, cioè \(\cos2(\varphi-\theta)\). Per la formula di addizione questa forma è \(\cos2\theta\cdot\cos2\varphi+\sin2\theta\cdot\sin2\varphi\): una quantità \(\cos2\theta\) del primo modo e una quantità \(\sin2\theta\) del secondo. Ciascun modo poi vibra con la propria frequenza. Le ampiezze sono i valori assoluti dei due coefficienti.</div>
+<div class="tabella"><table class="dati">
+<tr><th>angolo dal manico</th><th class="n">modo grave \(f_1\)</th><th class="n">modo acuto \(f_2\)</th><th>che cosa si sente</th></tr>
+<tr><td>0°, 90°, 180°, 270°</td><td class="n">1</td><td class="n">0</td><td>solo \(f_1\)</td></tr>
+<tr><td>45°, 135°, 225°, 315°</td><td class="n">0</td><td class="n">1</td><td>solo \(f_2\)</td></tr>
+<tr><td>22,5° e simili</td><td class="n">0,71</td><td class="n">0,71</td><td>le due note insieme</td></tr>
+<tr><td>30°</td><td class="n">0,5</td><td class="n">0,87</td><td>le due note, la acuta più forte</td></tr>
+</table></div>
+<p>A 22,5° i due coefficienti valgono \(\frac{\sqrt2}2\approx0{,}71\). La somma dei due modi ha la forma della formula dei battimenti dell'incontro 1, ma con \(f_2-f_1=200\) Hz l'orecchio non sente un volume che pulsa. I battimenti si sentono come tali fino a 10-15 Hz di differenza. Con 200 Hz si sentono due note distinte, o un suono ruvido. I battimenti compaiono invece nel calice o nella tazza senza manico, dove le piccole imperfezioni separano di poco le due frequenze, e con una pallina di plastilina leggera. Aggiungendo plastilina le due note si allontanano, i battimenti accelerano e diventano due note.</p>
+<p>Il punto di vista dei nodi conferma la tabella. Dopo un colpo a 90° suona solo il modo \(\cos2\varphi\), che ha i nodi a 45°, 135°, 225°, 315°. Sfiorando il bordo a 45° il suono continua, sfiorandolo a 90° o sul manico si spegne.</p>
+<p>Per chi vuole un numero, il documento di progetto sulla tazza propone un modello dell'anello sottile, ricavato con il metodo di Rayleigh. Una massa \(m\) sul bordo di un anello di massa \(M\), con \(\mu=\frac mM\), abbassa le frequenze dei due modi a circa \(\frac{f_0}{\sqrt{1+1{,}6\mu}}\) (ventre sulla massa) e \(\frac{f_0}{\sqrt{1+0{,}4\mu}}\) (nodo sulla massa). Anche il secondo modo cala un poco, perché nel nodo il bordo scorre di lato. Con \(\mu=0{,}05\) la separazione è di circa 50 cent, con \(\mu=0{,}2\) di circa 174 cent. È un modello: il manico vero aggiunge anche rigidità.</p>
+
+<h3>Le figure di Chladni</h3>
+<p>Una piastra quadrata, fissata al centro e fatta vibrare a una frequenza propria, ha linee che non si muovono, le linee nodali. Il sale viene sbalzato via dalle zone che vibrano e si ferma su quelle linee. Il quadrato ha otto isometrie, quattro rotazioni (di 0°, 90°, 180°, 270°) e quattro riflessioni (due assi e due diagonali). Per il principio di simmetria, ogni modo trasformato da una di queste è ancora un modo con la stessa frequenza. Può coincidere con il modo di partenza, a meno del segno, e allora la figura ha quella simmetria. Oppure è un modo diverso, e allora la frequenza è degenere, come nella tazza rotonda, e tutte le combinazioni dei due modi sono modi, con figure diverse.</p>
+<p>L'equazione della piastra è complicata, ma l'idea si vede su un modello più semplice, la membrana quadrata di lato 1 con il bordo fisso, già usata nelle lezioni del PLS. I suoi modi sono \(u_{m,n}=\sin(m\pi x)\sin(n\pi y)\), con frequenze proporzionali a \(\sqrt{m^2+n^2}\). I rapporti con il modo (1,1) sono \(\sqrt{\frac{m^2+n^2}{2}}\): 1,581 per (2,1), 2 per (2,2), 2,236 per (3,1), non tutti interi. I modi (2,1) e (1,2) sono uno il ruotato dell'altro e hanno la stessa frequenza.</p>
+<div class="teor"><b>Proposizione.</b> Nel quadrato \(0\lt x\lt1\), \(0\lt y\lt1\), la linea nodale di \(u_{2,1}+u_{1,2}\) è la diagonale \(x+y=1\), quella di \(u_{2,1}-u_{1,2}\) è la diagonale \(x=y\).</div>
+<div class="dim"><i>Dimostrazione.</i> Con \(\sin2a=2\sin a\cos a\),
+\[ u_{2,1}\pm u_{1,2}=2\sin\pi x\,\sin\pi y\,(\cos\pi x\pm\cos\pi y). \]
+All'interno del quadrato \(\sin\pi x\sin\pi y\gt0\), quindi la funzione si annulla solo dove si annulla la parentesi. Per la prostaferesi \(\cos\pi x+\cos\pi y=2\cos\frac{\pi(x+y)}2\cos\frac{\pi(x-y)}2\). Il secondo fattore è positivo perché \(|x-y|\lt1\), il primo si annulla per \(x+y=1\). Analogamente \(\cos\pi x-\cos\pi y=-2\sin\frac{\pi(x+y)}2\sin\frac{\pi(x-y)}2\), che si annulla solo per \(x=y\), perché \(0\lt x+y\lt2\).</div>
+<p>Una figura con una sola diagonale non ha tutte le simmetrie del quadrato, eppure nasce da due modi che, insieme, le rispettano. Nel rettangolo di lati 3 e 2 la simmetria di rotazione di 90° non c'è più, e i due modi si separano, con rapporti 1,387 e 1,754 rispetto al modo (1,1). È la stessa rottura della tazza. Per la piastra vera le frequenze sono diverse da quelle della membrana, e per piastre sottili di forma e spessore fissati scalano come l'inverso del quadrato delle dimensioni, ma la logica delle simmetrie è la stessa. Chi usa la piastra deve avvisare la classe che sopra i 1000 Hz il suono è forte, e salire piano in frequenza.</p>
+
+<h3>Si può udire la forma di un tamburo?</h3>
+<p>Nel 1966 Mark Kac pose la domanda in un articolo intitolato <em>Can one hear the shape of a drum?</em>. Conoscendo tutte le frequenze di una membrana, se ne ricava la forma? Quadrato e cerchio hanno frequenze diverse, e la risposta sembrerebbe sì. Nel 1992 Carolyn Gordon, David Webb e Scott Wolpert costruirono due tamburi di forma diversa con le stesse frequenze. Molte cose però si sentono, per esempio l'area. In classe basta l'enunciato.</p>
+<div class="storia"><span class="tit">Chladni e Germain</span>
+Ernst Florens Friedrich Chladni pubblicò nel 1787 le <em>Entdeckungen über die Theorie des Klanges</em>, con le figure ottenute passando un archetto sul bordo di una piastra cosparsa di sabbia. Le sue dimostrazioni a Parigi portarono l'Institut a bandire nel 1809 un concorso sulla teoria delle piastre vibranti. Lo vinse nel 1816, al terzo tentativo, Sophie Germain; la teoria fu poi rielaborata da Navier, Poisson e Kirchhoff.</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · La tazza col manico e le figure di Chladni</span>
+<ol>
+<li>Colpite la tazza nei punti indicati (angoli misurati dal manico) e annotate i picchi dello spettro.
+<div class="tabella"><table class="dati">
+<tr><th>angolo</th><th>0°</th><th>22,5°</th><th>45°</th><th>90°</th><th>135°</th><th>180°</th></tr>
+<tr><td>previsione</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>picchi (Hz)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Calcolate l'intervallo fra le due note in cent, \(1200\log_2\frac{f_2}{f_1}\).<span class="spazio"></span></li>
+<li>Il colpo all'angolo \(\theta\) produce l'ovalizzazione \(\cos2(\varphi-\theta)\).
+<ol>
+<li>Dimostrate che \(\cos2(\varphi-\theta)=\cos2\theta\cos2\varphi+\sin2\theta\sin2\varphi\).</li>
+<li>Calcolate le ampiezze \(|\cos2\theta|\) e \(|\sin2\theta|\) per \(\theta=0°, 22{,}5°, 30°, 45°\).</li>
+<li>Dove bisogna colpire per sentire solo la nota acuta? E per sentire le due note con la stessa intensità?</li>
+<li>A 22,5° le due note differiscono di circa 200 Hz. Si sentono battimenti? Confrontate con 440 e 444 Hz.</li>
+</ol><span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Nella membrana quadrata i modi sono \(u_{m,n}=\sin(m\pi x)\sin(n\pi y)\).
+<ol>
+<li>Disegnate le linee nodali di \(u_{2,1}\) e di \(u_{1,2}\).</li>
+<li>Dimostrate che \(u_{2,1}+u_{1,2}=2\sin\pi x\sin\pi y(\cos\pi x+\cos\pi y)\).</li>
+<li>Dove si annulla \(u_{2,1}+u_{1,2}\) dentro il quadrato?</li>
+</ol><span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Guardate le figure di Chladni (piastra o laboratorio). Per ciascuna, quali delle otto isometrie del quadrato la lasciano uguale?<span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+<details class="sol"><summary>Soluzioni della scheda</summary><div>
+<p>1. A 0°, 90° e 180° la nota grave, a 45° e 135° la acuta, a 22,5° entrambe. Con 1650 e 1850 Hz l'intervallo è circa 198 cent.</p>
+<p>2. È la formula di sottrazione del coseno applicata a \(2\varphi-2\theta\). Le ampiezze valgono (1; 0), (0,71; 0,71), (0,5; 0,87), (0; 1). Solo la nota acuta a 45° (e 135°, 225°, 315°); stessa intensità a 22,5° (e agli angoli che differiscono da questo di multipli di 45°). Non si sentono battimenti: si sentono come pulsazioni solo differenze di pochi hertz, e 200 Hz danno due note distinte.</p>
+<p>3. \(u_{2,1}\) ha la linea nodale \(x=\frac12\), \(u_{1,2}\) la linea \(y=\frac12\). Con \(\sin2a=2\sin a\cos a\) si ottiene la fattorizzazione. Dentro il quadrato si annulla solo sulla diagonale \(x+y=1\).</p>
+<p>4. Dipende dalla figura. Molte figure hanno le due simmetrie diagonali o le due assiali, e la rotazione di 180°; quelle che nascono da una coppia di modi degeneri ne hanno meno.</p>
+</div></details>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>«A 22,5° si sentono i battimenti».</b> La formula della somma è quella dei battimenti, e l'errore viene naturale. Si fa il conto, 200 Hz di differenza, e si confronta con i 4 Hz di 440 e 444. Si sentono due note insieme. I battimenti si fanno sentire con il calice e la plastilina.</li>
+<li><b>Il manico rende la tazza più grave.</b> È vero solo per il modo che muove il manico. L'altro modo resta quasi alla frequenza della tazza senza manico. Le note sono due, e la spiegazione deve dire perché.</li>
+<li><b>Ovalizzazione e periodo.</b> Qualcuno si aspetta che il bordo si ripeta dopo 360°. \(\cos2\varphi\) ha periodo 180°, e la rotazione di 45° trasforma un modo nell'altro, non nello stesso. Conviene disegnare le due ellissi.</li>
+<li><b>Il sale sui ventri.</b> Davanti alla piastra molti pensano che il sale vada dove la piastra vibra di più. È il contrario: viene sbalzato via da lì e si ferma dove la piastra è immobile.</li>
+<li><b>La tazza tenuta per il bordo.</b> Il suono muore subito e lo spettro è vuoto. Va tenuta dal fondo o appoggiata su un panno, e colpita con colpi leggeri.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>In una tazza le ampiezze dei due modi sono \(|\cos2\theta|\) e \(|\sin2\theta|\), con \(\theta\) angolo dal manico. Dove si deve colpire per sentire una sola nota? E per sentirle entrambe con la stessa intensità?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Una sola nota se una delle due ampiezze è nulla. \(\sin2\theta=0\) per \(\theta=0°,90°,180°,270°\) (solo la nota grave), \(\cos2\theta=0\) per \(\theta=45°,135°,225°,315°\) (solo la acuta). Stessa intensità se \(|\cos2\theta|=|\sin2\theta|\), cioè \(|\tan2\theta|=1\), \(2\theta=45°+k\cdot90°\), \(\theta=22{,}5°+k\cdot45°\). Gli otto punti sono a metà fra i precedenti.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Una tazza dà 1650 Hz colpita a 90° dal manico e 1850 Hz colpita a 45°. Quanto vale l'intervallo in cent? Colpita a 22,5° si sentono battimenti?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(1200\log_2\frac{1850}{1650}\approx198\) cent, quasi un tono temperato (200 cent). A 22,5° suonano entrambi i modi con la stessa ampiezza. La somma ha un inviluppo che pulsa \(1850-1650=200\) volte al secondo, molto oltre i 10-15 battimenti al secondo che l'orecchio percepisce come pulsazioni. Si sentono le due note insieme.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate la proposizione sulle ampiezze, partendo dal modello del colpo come ovalizzazione \(\cos2(\varphi-\theta)\). Colpendo a 30° dal manico, quale nota è più forte, e di quanti decibel, se l'intensità è proporzionale al quadrato dell'ampiezza?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per la formula di sottrazione \(\cos2(\varphi-\theta)=\cos2\theta\cos2\varphi+\sin2\theta\sin2\varphi\), una combinazione dei due modi con coefficienti \(\cos2\theta\) e \(\sin2\theta\). A 30° i coefficienti valgono \(\cos60°=0{,}5\) e \(\sin60°\approx0{,}87\). Le intensità stanno come \(0{,}25\) a \(0{,}75\), cioè 1 a 3: la nota acuta è più forte di \(10\log_{10}3\approx4{,}8\) dB.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Per la membrana quadrata, dimostrate che la linea nodale di \(u_{2,1}-u_{1,2}\) dentro il quadrato è la diagonale \(x=y\). Trovate una isometria del quadrato che trasforma \(u_{2,1}+u_{1,2}\) in \(u_{2,1}-u_{1,2}\), a meno del segno.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si ha \(u_{2,1}-u_{1,2}=2\sin\pi x\sin\pi y(\cos\pi x-\cos\pi y)\) e, per la prostaferesi, \(\cos\pi x-\cos\pi y=-2\sin\frac{\pi(x+y)}2\sin\frac{\pi(x-y)}2\). Dentro il quadrato \(0\lt x+y\lt2\), quindi il primo seno non si annulla, e il secondo si annulla solo per \(x=y\). La riflessione \(x\mapsto1-x\) trasforma \(\sin2\pi x\) in \(-\sin2\pi x\) e lascia \(\sin\pi x\) invariato: porta \(u_{2,1}\) in \(-u_{2,1}\) e \(u_{1,2}\) in \(u_{1,2}\), quindi \(u_{2,1}+u_{1,2}\) in \(-(u_{2,1}-u_{1,2})\). Trasforma la diagonale \(x+y=1\) nella diagonale \(x=y\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Per la membrana quadrata calcolate i rapporti \(\frac{f_{m,n}}{f_{1,1}}=\sqrt{\frac{m^2+n^2}2}\) per (2,1), (2,2), (3,1), (3,2). Quali sono interi? Nel rettangolo di lati \(a=3\), \(b=2\) le frequenze sono proporzionali a \(\sqrt{\frac{m^2}{a^2}+\frac{n^2}{b^2}}\): calcolate i rapporti di (2,1) e (1,2) con (1,1).</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per il quadrato \(\sqrt{5/2}\approx1{,}581\), \(\sqrt{4}=2\), \(\sqrt5\approx2{,}236\), \(\sqrt{13/2}\approx2{,}550\); solo (2,2) dà un intero. Nel rettangolo \(f_{1,1}\propto\sqrt{\frac19+\frac14}\), \(f_{2,1}\propto\sqrt{\frac49+\frac14}\), \(f_{1,2}\propto\sqrt{\frac19+1}\), con rapporti circa 1,387 e 1,754. Nel quadrato coincidevano; nel rettangolo la rotazione di 90° non è più una simmetria, e le frequenze si separano.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">modello</span>
+<p>Nel modello dell'anello sottile il manico, di massa relativa \(\mu\), dà le frequenze \(\frac{f_0}{\sqrt{1+1{,}6\mu}}\) e \(\frac{f_0}{\sqrt{1+0{,}4\mu}}\). Quale \(\mu\) dà la separazione di circa 198 cent della tazza di esempio? Quale frequenza avrebbe la tazza senza manico?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il rapporto delle due frequenze è \(\sqrt{\frac{1+1{,}6\mu}{1+0{,}4\mu}}\), e deve valere \(\frac{1850}{1650}\). Elevando al quadrato, \(\frac{1+1{,}6\mu}{1+0{,}4\mu}=\bigl(\frac{1850}{1650}\bigr)^2\approx1{,}2571\), da cui \(1{,}6\mu-0{,}5028\mu=0{,}2571\) e \(\mu\approx0{,}23\). Allora \(f_0=1850\sqrt{1+0{,}4\mu}\approx1935\) Hz. Il manico peserebbe circa un quarto del bordo, una stima grossolana, perché il modello trascura la rigidità del manico.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Un calice senza manico, colpito, dà una nota che ondeggia lentamente. Con una pallina di plastilina sul bordo l'ondeggiamento accelera; con molta plastilina si sentono due note. Spiegate le tre osservazioni con la stessa idea.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Nel calice ideale i due modi ruotati di 45° hanno la stessa frequenza. Nel calice vero le piccole imperfezioni li separano di poco, e la somma dei due modi batte lentamente, con frequenza uguale alla differenza. La plastilina rompe la simmetria come un manico. Aumenta la differenza fra le due frequenze, e i battimenti accelerano. Quando la differenza supera qualche decina di hertz, l'orecchio non sente più pulsazioni ma due note distinte.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Con il collega di fisica si può costruire la piastra con un altoparlante e un generatore di toni, o usare quella del laboratorio. Il collega di storia dell'arte può mostrare le figure di Chladni come immagini, e discutere con la classe che cosa vuol dire vedere un suono.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/tazza"><span class="ico">♪</span><span>Laboratorio della tazza<small>i due modi, il punto del colpo, le due note</small></span></a>
+<a href="#/lab/chladni"><span class="ico">♪</span><span>Laboratorio delle figure di Chladni<small>la piastra quadrata, modi e simmetrie</small></span></a>
+<a href="pdf/esperimenti-tazza-metronomi-pendoli.pdf"><span class="ico">PDF</span><span>Tazza, metronomi, pendoli<small>scheda 1, la tazza col manico</small></span></a>
+<a href="pdf/catalogo-esperimenti.pdf"><span class="ico">PDF</span><span>Catalogo degli esperimenti<small>voce 8, Chladni; voce 3, il calice</small></span></a>
+</div>
+</section>

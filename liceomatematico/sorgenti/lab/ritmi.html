@@ -1,0 +1,23 @@
+<!-- -->
+<p>Il laboratorio costruisce il ritmo euclideo \(E(k,n)\), cioè \(k\) colpi distribuiti su \(n\) tempi nel modo più regolare possibile, con lo stesso procedimento a gruppi di simboli della pagina dell'incontro. Il ritmo compare su un cerchio, come sottoinsieme di \(\Z_n\), e su una riga di x e di punti. Lo si può ascoltare in ciclo, anche ruotato o sovrapposto a un secondo ritmo.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Prima a mano.</b> Si scelgono 3 colpi e 8 tempi con i cursori. Il cerchio resta vuoto, con un punto interrogativo. Si chiede alla classe di distribuire tre colpi su otto tempi nel modo più regolare e di batterli. Poi si preme più volte «Un passo dell'algoritmo». A ogni pressione compare una riga, con i gruppi a sinistra e a destra della sbarra, come alla lavagna. Alla fine compare il tresillo, x··x··x·.</li>
+<li><b>Il legame con Euclide.</b> Sotto l'ultima riga il laboratorio elenca quanti gruppi sono rimasti a destra della sbarra a ogni passo, per esempio 7, 2, 3, 1 per \(E(5,12)\), e scrive accanto le sottrazioni dell'algoritmo di Euclide su 12 e 5. I numeri coincidono. È il momento di chiedere perché il procedimento finisce sempre.</li>
+<li><b>Ascoltare e ruotare.</b> «Ascolta in ciclo» batte il ritmo e accentua il primo colpo di ogni giro. Il tempo si regola con il cursore. Con «Batti anche la pulsazione» si sente un tic leggero su ogni tempo, utile a chi si perde. I pulsanti di rotazione spostano il punto di partenza. Battuto a ciclo il ritmo resta lo stesso, e cambia soltanto il punto in cui si comincia a contare.</li>
+<li><b>La scala sulla tastiera.</b> Con \(E(7,12)\) la lettura dice che, partendo dal La, i colpi cadono tutti sui tasti bianchi; «Suona come scala» fa sentire le sette note. Con \(E(5,12)\) i colpi cadono sui tasti neri a partire dal Si♭, cioè sulla scala pentatonica.</li>
+<li><b>Due ritmi insieme.</b> «Sovrapponi un secondo ritmo» aggiunge un cerchio interno e una seconda riga, con un suono più grave. L'esempio «Tre contro due» mette insieme \(E(3,6)\) e \(E(2,6)\). Con numeri di tempi diversi, per esempio 8 e 12, i due ritmi tornano allineati ogni \(\mathrm{mcm}(8,12)=24\) pulsazioni. È un punto di partenza per il poliritmo che una classe può scegliere come prodotto finale.</li>
+</ol>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Il procedimento è quello di Bjorklund, nel quale Toussaint (2005) ha riconosciuto l'algoritmo di Euclide. Si parte da \(k\) gruppi x e da \(n-k\) gruppi di un punto. A ogni passo si attacca un gruppo di destra dietro ciascuno dei primi gruppi di sinistra, finché ce ne sono, e i gruppi che avanzano passano a destra. Ci si ferma quando a destra resta un gruppo solo, o nessuno, e si legge tutto di fila.</p>
+<p>Se a sinistra ci sono \(a\) gruppi e a destra \(b\), dopo un passo a sinistra ce ne sono \(\min(a,b)\) e a destra \(|a-b|\). È l'algoritmo di Euclide fatto per sottrazioni, a partire dalla coppia \((k,n-k)\), e per questo finisce sempre. Quando \(d=\mathrm{MCD}(k,n)\) è maggiore di 1 si arriva a zero gruppi a destra, e il ritmo è lo stesso blocco ripetuto \(d\) volte. Per esempio \(E(4,12)\) è x·· ripetuto quattro volte.</p>
+<p>La lettura sotto il disegno dà le distanze fra un colpo e il successivo, compresa quella che chiude il giro. In ogni \(E(k,n)\) valgono soltanto \(\lfloor n/k\rfloor\) e \(\lceil n/k\rceil\), e le distanze lunghe sono sparse lungo il giro. Il tresillo ha distanze 3, 3, 2; \(E(5,12)\) ha 3, 2, 3, 2, 2. Lo abbiamo controllato al computer per tutti gli \(n\) fino a 40.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>I ritmi del laboratorio cominciano sempre con un colpo. Una tabella che riporta \(E(k,n)\) ruotato descrive lo stesso ritmo euclideo.</li>
+<li>Il ciclo continua finché non si preme «Ferma» nel laboratorio o «Ferma il suono» in basso a destra. Con tempi lenti e pochi colpi il pulsante in basso può sparire fra un colpo e l'altro; quello del laboratorio resta.</li>
+<li>Cambiare colpi o tempi nasconde di nuovo il ritmo, così si può chiedere una previsione a ogni prova. Gli esempi pronti lo mostrano subito.</li>
+</ul>

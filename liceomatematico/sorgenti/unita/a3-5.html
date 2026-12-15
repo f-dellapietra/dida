@@ -1,0 +1,189 @@
+<!--
+id: a3-5
+anno: 3
+ordine: 5
+tipo: incontro
+etichetta: Incontro 5
+titolo: Perché dodici note
+corto: Perché dodici
+breve: Tredici quinte riportate nell'ottava, distribuite in dodici cassetti, devono farne cadere due nello stesso cassetto, e il conto mostra che sono la prima e la tredicesima. Poi si confrontano i sistemi a 12, 19, 31 e 53 note su quinte e terze, con i numeri e con l'orecchio.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: cent e logaritmo in base 2 (incontro 4), il comma pitagorico (Anno I), resti modulo 12 (Anno II)
+lab: temperamenti, cassetti
+parole: perché dodici note, principio dei cassetti, parte frazionaria, log2(3/2), irrazionalità, quasi coincidenze, sistemi a 19 31 53 note, errore della quinta, errore della terza, circolo delle quinte, Dirichlet, frazioni continue
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Le quinte non tornano mai al punto di partenza. Perché allora proprio dodici note, e non dieci o quindici?<span class="mini">Fate scrivere a ciascuno, sulla scheda, un altro numero di note che secondo lui potrebbe funzionare, con il motivo. Le previsioni si rileggono alla fine, quando la tabella dei sistemi è completa.</span></p>
+<p>Nell'Anno I la classe ha dimostrato che nessuna catena di quinte pure si chiude, e ha visto che la dodicesima quinta ci va molto vicino. Nell'Anno II ha contato i dodici semitoni sull'orologio, e nell'incontro 4 li ha resi uguali. In tutti questi passaggi il numero 12 è un dato. Qui diventa una domanda, e la risposta ha due parti. Un argomento di conteggio garantisce che qualche numero di quinte non superiore a dodici si avvicina a un numero intero di ottave. Un conto mostra che quel numero è proprio dodici, e una tabella mostra che altri numeri, più grandi, fanno meglio su un intervallo e peggio su un altro.</p>
+<p>È la versione leggera di un incontro che al PLS dura tre ore. Il teorema di Dirichlet, le frazioni continue con le loro dimostrazioni e le strisce di carta restano lì, e in questa pagina sono indicati come approfondimento.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">10'</span><div><b>Ripresa e previsione.</b> Si fa ascoltare il comma, Do e Si♯ insieme, con il laboratorio <a href="#/lab/temperamenti">Temperamenti</a> o con la pagina dei suoni dell'Anno I. Si ricorda che dodici quinte superano sette ottave di 23,46 cent. Si pone la domanda e ognuno scrive la sua previsione.</div></li>
+<li><span class="min">20'</span><div><b>Caccia alle quasi coincidenze.</b> A coppie, con la calcolatrice. Per \(m=1,\dots,12\) si cerca la potenza di 2 più vicina a \(3^m\), nel senso del rapporto più vicino a 1, e si segna ogni record. I record arrivano per \(m=1, 2, 5, 12\), rari e a salti. Si fa notare che si confrontano rapporti e non differenze, perché \(3^m-2^n\) cresce sempre.</div></li>
+<li><span class="min">30'</span><div><b>Tredici quinte in dodici cassetti.</b> A gruppi. Si calcola la posizione nell'ottava della nota ottenuta dopo \(n\) quinte, cioè la parte frazionaria di \(n\cdot0{,}58496\), per \(n=0,\dots,12\). Ogni nota va nel suo settore di un cerchio diviso in dodici. Prima di cominciare si chiede se è possibile che nessun settore contenga due note. Le note da 0 a 11 occupano i dodici settori una volta ciascuna, la dodicesima cade nel settore della nota 0. Si discute che cosa garantisce il principio dei cassetti e che cosa dice solo il conto.</div></li>
+<li><span class="min">25'</span><div><b>Dodici, diciannove, trentuno, cinquantatré.</b> Si calcola insieme l'errore della quinta nel sistema a 19 note, poi si completa la tabella con gli altri sistemi. Con il laboratorio <a href="#/lab/temperamenti">Temperamenti</a> si ascoltano la quinta e la terza nei quattro sistemi, contando i battimenti, e si fa un voto alla cieca fra un accordo puro e uno temperato.</div></li>
+<li><span class="min">15'</span><div><b>Che cosa si può concludere.</b> Si rileggono le previsioni. Il 12 è il primo sistema con la quinta entro 2 cent. Il 53 è quasi perfetto, ma ha troppi tasti. Per la terza il migliore è il 31, e già il 19 fa meglio del 12. Il migliore dipende dal criterio. Si assegna per casa la sfida della catena di terze, e si citano Dirichlet e le frazioni continue come seguito, al PLS.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora contiene la ripresa, la caccia alle quasi coincidenze e i cassetti, fino alla scoperta della collisione fra la nota 0 e la nota 12. La discussione su che cosa garantisce il principio apre la seconda ora, in cinque minuti, prima della tabella dei sistemi. L'ascolto non si taglia, perché è il momento in cui i numeri della tabella diventano differenze udibili. Se il tempo manca, la sfida delle terze resta per casa.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Il numero della quinta</h3>
+<p>Misuriamo gli intervalli in ottave, cioè con \(\log_2\). L'ottava è lunga 1 e la quinta pura è lunga</p>
+\[ \alpha=\log_2\frac32\approx0{,}5849625 . \]
+<p>Dopo \(n\) quinte si è saliti di \(n\alpha\) ottave. Le ottave intere non cambiano il nome della nota, quindi la posizione della nota nell'ottava è la parte frazionaria \(\{n\alpha\}=n\alpha-\lfloor n\alpha\rfloor\), un numero in \([0,1)\). La catena si chiuderebbe se \(\{q\alpha\}=0\) per qualche \(q\ge1\), cioè se \(\alpha\) fosse razionale. Non lo è. Da \(\alpha=p/q\) seguirebbe \((3/2)^q=2^p\), cioè \(3^q=2^{p+q}\), un numero dispari uguale a uno pari. È la dimostrazione dell'Anno I, scritta con il logaritmo.</p>
+
+<h3>Il principio dei cassetti</h3>
+<div class="teor"><b>Principio dei cassetti.</b> Se \(N+1\) oggetti sono distribuiti in \(N\) cassetti, almeno un cassetto contiene almeno due oggetti.</div>
+<div class="dim"><i>Dimostrazione.</i> Se ogni cassetto contenesse al più un oggetto, gli oggetti sarebbero al più \(N\).</div>
+<p>L'enunciato è ovvio, e la sua forza sta nella scelta degli oggetti e dei cassetti. Qui gli oggetti sono le tredici note \(n=0,1,\dots,12\) della catena delle quinte, e i cassetti sono i dodici intervalli semiaperti \(\left[\frac k{12},\frac{k+1}{12}\right)\), con \(k=0,\dots,11\), che dividono l'ottava in dodicesimi. Gli intervalli devono essere semiaperti, perché ogni punto di \([0,1)\) deve stare in un cassetto solo.</p>
+
+<div class="teor"><b>Proposizione.</b> Esistono interi \(q\) e \(p\), con \(1\le q\le12\), tali che \(|q\alpha-p|&lt;\frac1{12}\). In termini musicali, qualche numero di quinte non superiore a dodici differisce da un numero intero di ottave per meno di un dodicesimo d'ottava, cioè per meno di 100 cent.</div>
+<div class="dim"><i>Dimostrazione.</i> Le tredici parti frazionarie \(\{0\cdot\alpha\},\{1\cdot\alpha\},\dots,\{12\alpha\}\) stanno in dodici cassetti, quindi due di esse, \(\{i\alpha\}\) e \(\{j\alpha\}\) con \(i&lt;j\), stanno nello stesso cassetto e distano meno di \(\frac1{12}\). Scrivendo \(\{j\alpha\}=j\alpha-m\) e \(\{i\alpha\}=i\alpha-m'\) con \(m,m'\) interi, si ha \(\{j\alpha\}-\{i\alpha\}=(j-i)\alpha-(m-m')\). Con \(q=j-i\) e \(p=m-m'\) si ottiene \(1\le q\le12\) e \(|q\alpha-p|&lt;\frac1{12}\).</div>
+<p>Il principio garantisce che una collisione esiste, non dice quale. Lo dice il conto. Le parti frazionarie, con tre decimali, e i cassetti sono questi.</p>
+<div class="tabella"><table class="dati">
+<tr><th>\(n\)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><th>\(\{n\alpha\}\)</th><td>0</td><td>0,585</td><td>0,170</td><td>0,755</td><td>0,340</td><td>0,925</td><td>0,510</td><td>0,095</td><td>0,680</td><td>0,265</td><td>0,850</td><td>0,435</td><td>0,020</td></tr>
+<tr><th>cassetto</th><td>0</td><td>7</td><td>2</td><td>9</td><td>4</td><td>11</td><td>6</td><td>1</td><td>8</td><td>3</td><td>10</td><td>5</td><td>0</td></tr>
+</table></div>
+<p>L'unica collisione è fra \(n=0\) e \(n=12\). Quindi \(q=12\), \(p=7\), e dodici quinte sono quasi sette ottave. Il principio garantiva uno scarto inferiore a 100 cent, il conto preciso dà \(1200(12\alpha-7)\approx23{,}46\) cent, il comma pitagorico. Si può fare lo stesso con le note da 1 a 13, e allora la collisione è fra la prima e la tredicesima, che cadono tutte e due nel cassetto 7.</p>
+<p>La riga dei cassetti è la successione \(7n \bmod 12\), cioè il circolo delle quinte sull'orologio dell'Anno II.</p>
+<div class="teor"><b>Proposizione.</b> Per \(0\le n\le51\) la nota ottenuta dopo \(n\) quinte cade nel cassetto \(7n\bmod12\).</div>
+<div class="dim"><i>Dimostrazione.</i> Sia \(\varepsilon=12\alpha-7\approx0{,}01955\). Allora \(12n\alpha=7n+n\varepsilon\), e per \(0\le n\le51\) si ha \(0\le n\varepsilon\le51\cdot0{,}01955&lt;1\), quindi \(\lfloor12n\alpha\rfloor=7n\). Da \(12n\alpha=12\lfloor n\alpha\rfloor+12\{n\alpha\}\) segue che il cassetto \(\lfloor12\{n\alpha\}\rfloor\) è \(\lfloor12n\alpha\rfloor-12\lfloor n\alpha\rfloor\), cioè il resto di \(7n\) nella divisione per 12.</div>
+<p>Dopo 52 quinte lo scarto accumulato supera un intero dodicesimo d'ottava e la regola si rompe. Per le dodici quinte dell'incontro il margine è ampio.</p>
+
+<h3>Dodici, diciannove, trentuno, cinquantatré</h3>
+<p>In un sistema che divide l'ottava in \(N\) parti uguali la quinta migliore ha \(k\) passi, con \(k\) l'intero più vicino a \(N\alpha\), e il suo errore in cent è \(1200\left(\frac kN-\alpha\right)\). Per la terza maggiore pura \(\frac54\) si fa lo stesso con \(\beta=\log_2\frac54\approx0{,}3219281\).</p>
+<div class="tabella"><table class="dati">
+<tr><th>note per ottava \(N\)</th><th>passi della quinta</th><th>errore della quinta (cent)</th><th>passi della terza</th><th>errore della terza (cent)</th><th>un passo (cent)</th></tr>
+<tr><td>12</td><td>7</td><td>−1,955</td><td>4</td><td>+13,686</td><td>100,00</td></tr>
+<tr><td>19</td><td>11</td><td>−7,218</td><td>6</td><td>−7,366</td><td>63,16</td></tr>
+<tr><td>31</td><td>18</td><td>−5,181</td><td>10</td><td>+0,783</td><td>38,71</td></tr>
+<tr><td>53</td><td>31</td><td>−0,068</td><td>17</td><td>−1,408</td><td>22,64</td></tr>
+</table></div>
+<p>Il sistema a 12 è il più piccolo con la quinta entro 10 cent, e la sbaglia di meno di 2. Il 53 ha una quinta indistinguibile da quella pura e una buona terza, ma 53 tasti per ottava. Il 31 ha la terza migliore, il 19 tiene entrambe vicino ai 7 cent. Passare da 12 a 19 migliora la terza e peggiora la quinta. «Il migliore» dipende da che cosa si vuole, e la matematica dà i numeri per discuterne. I numeri motivano il 12 senza imporlo, e da soli non raccontano la storia delle scale.</p>
+<p>All'ascolto, con un Do a 261,63 Hz e un timbro con armonici, la quinta batte fra il terzo armonico del Do e il secondo del Sol, la terza fra il quinto del Do e il quarto del Mi. I battimenti calcolati sono circa 0,9 al secondo per la quinta a 12 note e 10,4 per la terza, 3,3 e 5,6 nel sistema a 19, 2,4 e 0,6 in quello a 31, 0,03 e 1,1 in quello a 53. La terza del pianoforte si sente battere, la quinta quasi no. I suoni del laboratorio vanno provati prima con le casse dell'aula.</p>
+
+<h3>Che cosa resta al PLS</h3>
+<p>La proposizione dei cassetti funziona con qualunque numero \(N\) di cassetti al posto di 12, e dà il teorema di Dirichlet. Per ogni \(N\ge1\) esistono \(p\) e \(q\), con \(1\le q\le N\), tali che \(|q\alpha-p|&lt;\frac1N\). Ne segue che le quinte tornano vicino all'ottava quanto si vuole, senza mai arrivarci. Il teorema non dice quali \(q\) siano i migliori. Li trova la frazione continua di \(\alpha\), \([0;1,1,2,2,3,1,\dots]\), i cui convergenti sono \(\frac12,\frac35,\frac7{12},\frac{24}{41},\frac{31}{53}\). Le dimostrazioni, la regola dei convergenti e le strisce di carta, con cui gli intervalli si sottraggono come lunghezze, sono l'incontro «Perché 12 note?» del PLS. In questa pagina servono al docente per sapere dove porta la domanda, e per rispondere allo studente che chiede se dopo il 53 ci sia ancora qualcosa.</p>
+
+<div class="storia"><span class="tit">Tastiere con più di dodici tasti</span>
+Il problema ebbe anche risposte pratiche. Nella <em>Harmonie universelle</em> (1636) Mersenne descrive tastiere con 18 e 26 note per ottava, per poter suonare gli stessi intervalli partendo da note diverse. Il sistema a 53 è legato al nome di Nicholas Mercator (ca. 1620-1687), e lo scarto \(3^{53}/2^{84}\), circa 3,6 cent, è detto a volte comma di Mercatore.</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Perché dodici note</span>
+<ol>
+<li>Scrivete un altro numero di note per ottava che secondo voi potrebbe funzionare, e il motivo. <span class="spazio"></span></li>
+<li>Per ogni \(m\) trovate la potenza di 2 più vicina a \(3^m\), quella che dà il rapporto più vicino a 1, e segnate con una crocetta ogni record.
+<div class="tabella"><table class="dati">
+<tr><th>\(m\)</th><th>\(3^m\)</th><th>\(2^n\) più vicina</th><th>\(3^m:2^n\)</th><th>record?</th></tr>
+<tr><td>1</td><td>3</td><td>4</td><td>0,7500</td><td>×</td></tr>
+<tr><td>2</td><td>9</td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td>27</td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>81</td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td>243</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>729</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>2187</td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td>6561</td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td>19683</td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td>59049</td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td>177147</td><td></td><td></td><td></td></tr>
+<tr><td>12</td><td>531441</td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>La quinta è lunga \(\alpha\approx0{,}58496\) ottave. Prima di cominciare: tredici note in dodici cassetti, è possibile che nessun cassetto ne contenga due? Poi completate. Il cassetto è la parte intera di \(12\cdot\{n\alpha\}\).
+<div class="tabella"><table class="dati">
+<tr><th>\(n\)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><th>\(n\alpha\)</th><td>0</td><td>0,585</td><td>1,170</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>\(\{n\alpha\}\)</th><td>0</td><td>0,585</td><td>0,170</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>cassetto</th><td>0</td><td>7</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Disegnate un cerchio diviso in dodici settori numerati da 0 a 11 e mettete ogni nota nel suo settore.</li>
+<li>Le due note nello stesso cassetto sono … e … Quindi … quinte \(\approx\) … ottave, con uno scarto minore di \(\frac1{12}\) di ottava, cioè di … cent. Il conto preciso dà … cent. <span class="spazio"></span></li>
+<li>Che cosa garantisce il principio dei cassetti, e che cosa dice invece solo il conto? <span class="spazio"></span><span class="spazio"></span></li>
+<li>Scrivete \(7n\bmod12\) per \(n=0,\dots,11\) e confrontate con la riga dei cassetti. <span class="spazio"></span></li>
+<li>Nel sistema a 19 note la quinta ha \(k\) passi, con \(k\) l'intero più vicino a \(19\alpha\). Quanto vale \(k\)? Quanto sbaglia la quinta, in cent? <span class="spazio"></span></li>
+<li>Ascolto. Contate i battimenti in 10 secondi e votate quale dei due accordi è quello puro.
+<div class="tabella"><table class="dati">
+<tr><th>note per ottava</th><th>quinta: battimenti</th><th>terza: battimenti</th><th>voti per A</th><th>voti per B</th><th>il puro era</th></tr>
+<tr><td>12</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>19</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>31</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>53</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>La sfida, per casa. Impiliamo terze maggiori pure \(\frac54\). Dopo quante si torna vicino a un'ottava? Di quanti cent si sbaglia? <span class="spazio"></span></li>
+</ol></div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Il principio che dice dove.</b> Molti credono che il principio dei cassetti indichi le note che collidono. Lo si smonta con 19 cassetti. Il principio garantisce una collisione fra note distanti al più 19 quinte, il conto mostra che le collisioni sono sei e che la distanza è sempre 12.</li>
+<li><b>Confondere \(n\alpha\) con \(\{n\alpha\}\).</b> Chi mette 7,020 nel cassetto «sette» ha dimenticato di togliere le ottave intere. Il cerchio aiuta, perché un giro completo è un'ottava.</li>
+<li><b>Arrotondare troppo.</b> Con \(\alpha\approx0{,}58\) si ha \(12\alpha\approx6{,}96\) e la dodicesima nota finisce nel cassetto 11 invece che nello 0. Con 0,58496 i cassetti sono giusti. È un buon esempio di come l'approssimazione possa cambiare una conclusione.</li>
+<li><b>Differenze al posto di rapporti.</b> Nella caccia alle quasi coincidenze qualcuno guarda \(3^m-2^n\), che cresce sempre, e conclude che le potenze si allontanano. Si torna al rapporto, che è l'intervallo.</li>
+<li><b>«Il 53 è migliore, quindi andrebbe usato».</b> Si discute il criterio. Il 53 è migliore per la quinta, il 31 per la terza, il 12 è il compromesso con meno tasti. Una tastiera con 53 tasti per ottava è difficile da costruire e da suonare.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Rifate la dimostrazione dei cassetti con cinque cassetti e sei note, \(n=0,\dots,5\). Quali note collidono? Che cosa se ne deduce?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Le parti frazionarie sono 0; 0,585; 0,170; 0,755; 0,340; 0,925, e i cassetti, parte intera di \(5\{n\alpha\}\), sono 0, 2, 0, 3, 1, 4. Collidono le note 0 e 2, quindi \(q=2\), \(p=1\), e \(|2\alpha-1|\approx0{,}170&lt;\frac15\). Due quinte sono circa un'ottava, con uno scarto di \(1200\cdot0{,}170\approx204\) cent, meno dei 240 garantiti. È il tono \(9/8\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Dividete l'ottava in 41 parti uguali. Quanti passi servono per la quinta e per la terza maggiore \(\frac54\)? Quanto sbagliano, in cent?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Un passo vale \(1200/41\approx29{,}27\) cent. \(41\alpha\approx23{,}98\), quindi la quinta ha 24 passi, cioè circa 702,44 cent contro 701,96, con un errore di \(+0{,}48\) cent. \(41\beta\approx13{,}20\), quindi la terza ha 13 passi, circa 380,49 cent contro 386,31, con un errore di \(-5{,}83\) cent. Il 41 ha una quinta molto buona e una terza mediocre.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che, comunque si scelgano sei numeri diversi fra 1 e 9, ce ne sono sempre due con somma 10. Con cinque numeri vale ancora?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I cassetti sono \(\{1,9\}\), \(\{2,8\}\), \(\{3,7\}\), \(\{4,6\}\), \(\{5\}\). Sei numeri in cinque cassetti, quindi due stanno nello stesso cassetto. Non possono essere nel cassetto \(\{5\}\), che ha un solo elemento, quindi formano una delle coppie con somma 10. Con cinque numeri non vale: 1, 2, 3, 4, 5 non contengono nessuna coppia con somma 10.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">argomentazione</span>
+<p>Con 19 cassetti e le venti note \(n=0,\dots,19\), che cosa garantisce il principio? Il conto dà sei collisioni, fra 0 e 12, 1 e 13, 2 e 14, 3 e 15, 4 e 16, 5 e 17. Che cosa se ne conclude?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il principio garantisce che due note distanti al più 19 quinte stanno nello stesso diciannovesimo d'ottava, quindi che qualche numero di quinte non superiore a 19 differisce da un numero intero di ottave per meno di \(1200/19\approx63\) cent. Il conto mostra che tutte le collisioni hanno distanza 12. Aumentare i cassetti non ha prodotto un numero nuovo, perché il 12 è già abbastanza buono da stare sotto i 63 cent. La garanzia del principio e il risultato del conto sono due informazioni diverse.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Tre terze pure \(\frac54\) fanno \(\frac{125}{64}\). Quanti cent mancano all'ottava? Nel sistema a 12 tre terze fanno un'ottava esatta: di quanto è più larga ogni terza? E nel sistema a 28, che errore hanno la terza e la quinta?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Mancano \(\frac{128}{125}\), cioè \(1200\log_2\frac{128}{125}\approx41{,}06\) cent. Nel sistema a 12 ogni terza è più larga di \(41{,}06/3\approx13{,}69\) cent, il valore della tabella, perché 3 divide 12. Nel sistema a 28 la terza ha 9 passi e sbaglia di circa \(-0{,}60\) cent, ma la quinta ha 16 passi e sbaglia di circa \(-16{,}24\) cent. Un sistema ottimo per le terze può essere pessimo per le quinte.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">problema aperto</span>
+<p>Proponete un criterio per dire quale fra i sistemi a 12, 19, 31 e 53 note è il migliore, e applicatelo. Il vostro criterio sceglie il 12?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Un criterio possibile è l'errore massimo fra quinta e terza: 13,7 cent per il 12, 7,4 per il 19, 5,2 per il 31, 1,4 per il 53, e vince il 53. Se si aggiunge un costo per il numero di tasti, per esempio l'errore massimo moltiplicato per \(N\), si ottengono circa 164, 140, 161 e 75, e vince ancora il 53. Se invece si chiede di sbagliare la quinta di meno di 2 cent con il minor numero di tasti, vince il 12. Ogni criterio è una scelta, e la discussione serve a renderla esplicita. Sono accettabili criteri diversi, purché dichiarati e applicati con i numeri della tabella.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di musica, dove c'è, può far sentire un brano suonato su uno strumento con più di dodici note per ottava, e discutere che cosa cambia per chi suona. Con il collega di informatica si può scrivere un breve programma che calcola gli errori di quinta e terza per tutti gli \(N\) fino a 100 e cerca i record.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<p>Calcolatrici scientifiche, casse per l'ascolto, la scheda stampata con il cerchio a dodici settori disegnato a mano o con un goniometro.</p>
+<div class="materiali">
+<a href="#/lab/cassetti"><span class="ico">♪</span><span>Laboratorio «Cassetti»<small>tredici quinte in dodici cassetti</small></span></a>
+<a href="#/lab/temperamenti"><span class="ico">♪</span><span>Laboratorio «Temperamenti»<small>12, 19, 31, 53 note all'ascolto</small></span></a>
+<a href="anno1/suoni-anno1.html#s5" target="_blank" rel="noopener"><span class="ico">♪</span><span>Suoni dell'Anno I, sezione 5<small>il comma: Do e Si♯ insieme</small></span></a>
+</div>
+</section>

@@ -1,0 +1,171 @@
+<!--
+id: a4-3
+anno: 4
+ordine: 3
+tipo: incontro
+etichetta: Incontro 3
+titolo: La corda pizzicata
+corto: La corda pizzicata
+breve: Il punto in cui si pizzica una corda decide quali armoniche suonano. La classe prevede con una formula quali mancano, poi lo verifica con una chitarra e lo spettro di phyphox, e legge in scala log-log come le ampiezze calano.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: funzioni goniometriche, armoniche e spettro (incontro 2), logaritmi e grafici log-log (Anno III)
+lab: pizzico
+parole: corda pizzicata, armoniche mancanti, nodi, coefficienti di Fourier, sin(nπp)/n², chitarra, phyphox, spettro, grafico log-log, decibel, d'Alembert
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Se pizzico la corda esattamente a un terzo della sua lunghezza, quali armoniche non suonano?<span class="mini">Si chiede una previsione scritta, a coppie, prima di qualunque formula. Aiuta avere alla lavagna il disegno delle prime sei armoniche con i loro punti fermi.</span></p>
+<p>Nell'incontro 2 lo spettro era un dato da leggere. Qui diventa una previsione. Una formula ricavata dal modello della corda dice, prima di pizzicare, quali picchi mancheranno e quanto saranno alti gli altri; la chitarra e lo smartphone dicono se la previsione regge. Come nell'Anno III, un modello viene messo alla prova da una misura. È anche il rovescio di un esperimento che la classe ha forse visto. Sfiorando la corda con un dito a un terzo restano solo i multipli di 3; pizzicandola a un terzo mancano proprio quelli.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>La previsione.</b> Si disegnano le prime sei armoniche della corda, con i loro nodi nei punti \(\frac jn\) della lunghezza. Si chiede quali, fra le sei, non partono se il pizzico cade a un terzo (scheda, attività 1). L'aiuto è guardare quali armoniche hanno un nodo in quel punto. Mancano la 3 e la 6. Si verifica con il <a href="#/lab/pizzico">laboratorio della corda pizzicata</a>, poi si fa prevedere il pizzico a metà e a un quarto.</div></li>
+<li><span class="min">30'</span><div><b>La chitarra.</b> Si usa la sesta corda a vuoto, il Mi a circa 82,4 Hz, con il telefono vicino alla buca e phyphox su «Spettro audio». Si pizzica sopra il dodicesimo tasto (metà corda), sopra il settimo (circa un terzo) e sopra il quinto (circa un quarto). I gruppi annotano nella tabella dell'attività 2 quali picchi, fra 82, 165, 247, 330, 412 e 494 Hz, si abbassano molto. Un'armonica prevista assente quasi mai sparisce del tutto, perché il dito non è un punto e il settimo tasto non cade esattamente a un terzo.</div></li>
+<li><span class="min">30'</span><div><b>La formula.</b> Si presenta il risultato del modello, \(b_n\propto\frac{\sin(n\pi p)}{n^2}\), dove \(p\) è la frazione della corda in cui si pizzica. Il docente lo motiva senza integrali, con il disegno dei nodi per il seno e con l'osservazione che le armoniche alte servono solo a fare lo spigolo. La classe lo usa (attività 3). Si dimostra la regola delle armoniche mancanti per \(p=\frac rs\), si calcolano i rapporti \(\frac{b_n}{b_1}\) e si risponde alla domanda del pizzico a \(\frac25\).</div></li>
+<li><span class="min">25'</span><div><b>In scala log-log.</b> Con i valori del modello per il pizzico a metà, la classe mette in un grafico \(\log n\) e \(\log|b_n|\) per \(n=1,3,5,7\) (attività 4). I punti stanno su una retta di pendenza \(-2\). Poi si guarda il caso del pizzico vicino al ponticello, dove i primi punti scendono più piano. Si conclude confrontando con le altezze dei picchi misurati, e discutendo perché il confronto quantitativo è più incerto di quello sulle armoniche mancanti.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora contiene la previsione e la verifica con la chitarra (45 minuti), più cinque minuti per scrivere sul quaderno quali picchi si sono abbassati in ogni prova. La seconda ora riparte da quella tabella, presenta la formula e costruisce il grafico log-log. Se la seconda ora cade dopo una settimana, conviene portare in aula le fotografie degli spettri prese con i telefoni, così la verifica non va rifatta.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>I modi della corda</h3>
+<p>Una corda lunga \(L\), fissata agli estremi, ha come modi di vibrazione le forme \(\sin\frac{n\pi x}{L}\), con frequenze \(nf_1\), dove \(f_1=\frac{v}{2L}\) e \(v=\sqrt{\tau/\mu}\) è la velocità delle onde sulla corda (\(\tau\) è la tensione, \(\mu\) la massa per unità di lunghezza). Il modo \(n\) ha i nodi nei punti \(x=\frac{jL}{n}\), per \(j=0,1,\dots,n\). Se la corda parte ferma da una forma \(g(x)\), il suo moto è</p>
+\[ u(x,t)=\sum_{n\ge1} b_n\sin\frac{n\pi x}{L}\cos(2\pi n f_1 t),\qquad g(x)=\sum_{n\ge1}b_n\sin\frac{n\pi x}{L}. \]
+<p>I coefficienti \(b_n\) dicono quanto di ciascuna armonica c'è nel suono. Il problema dell'incontro è calcolarli quando la forma iniziale è quella di una corda pizzicata.</p>
+
+<h3>I coefficienti della corda pizzicata</h3>
+<p>Si solleva la corda di un'altezza \(h\) nel punto \(a=pL\), con \(0\lt p\lt1\), e la si lascia. La forma iniziale è un triangolo.</p>
+\[ g(x)=\begin{cases} \dfrac{hx}{a}, & 0\le x\le a,\\ \dfrac{h(L-x)}{L-a}, & a\le x\le L.\end{cases} \]
+<div class="teor"><b>Proposizione.</b> I coefficienti della corda pizzicata nel punto \(pL\) sono
+\[ b_n=\frac{2h}{\pi^2 p(1-p)}\cdot\frac{\sin(n\pi p)}{n^2}. \]</div>
+<div class="dim"><i>Dimostrazione.</i> La dimostrazione usa gli integrali, ed è per il docente. Le funzioni seno sono ortogonali, \(\int_0^L\sin\frac{m\pi x}L\sin\frac{n\pi x}L\,dx=0\) per \(m\ne n\) e \(\frac L2\) per \(m=n\), come si vede dalla formula del prodotto di due seni. Moltiplicando lo sviluppo di \(g\) per \(\sin\frac{n\pi x}L\) e integrando si ottiene \(b_n=\frac2L\int_0^L g(x)\sin(kx)\,dx\), con \(k=\frac{n\pi}L\). Integrando per parti nei due tratti,
+\[ \int_0^a x\sin(kx)\,dx=-\frac{a\cos ka}{k}+\frac{\sin ka}{k^2},\qquad \int_a^L(L-x)\sin(kx)\,dx=\frac{(L-a)\cos ka}{k}+\frac{\sin ka}{k^2}, \]
+dove nel secondo si è usato \(\sin kL=0\). Si moltiplica il primo per \(\frac ha\) e il secondo per \(\frac h{L-a}\); i termini con il coseno si cancellano e resta
+\[ b_n=\frac2L\Bigl(\frac ha+\frac h{L-a}\Bigr)\frac{\sin ka}{k^2}=\frac{2hL^2}{\pi^2n^2a(L-a)}\sin\frac{n\pi a}{L}, \]
+che con \(a=pL\) è la formula dell'enunciato. Che la serie ricostruisca \(g\) è il teorema di convergenza di Fourier per funzioni regolari a tratti.</div>
+<p>In classe la formula si presenta e si motiva. Il fattore \(\sin(n\pi p)\) è il valore del modo \(n\) nel punto del pizzico. Se il pizzico cade su un nodo dell'armonica \(n\), quell'armonica non riceve niente. Il fattore \(\frac1{n^2}\) dice che le armoniche alte servono poco, e solo per costruire lo spigolo del triangolo. Per \(p=\frac12\) si ritrova \(b_n=\frac{8h}{\pi^2n^2}\sin\frac{n\pi}2\), cioè solo armoniche dispari, con segni alterni.</p>
+
+<h3>Le armoniche che mancano</h3>
+<div class="teor"><b>Proposizione.</b> Sia \(p=\frac rs\), con \(r,s\) interi positivi primi fra loro e \(r\lt s\). Allora \(b_n=0\) se e solo se \(n\) è multiplo di \(s\).</div>
+<div class="dim"><i>Dimostrazione.</i> \(b_n=0\) se e solo se \(\sin\frac{n\pi r}{s}=0\), cioè se e solo se \(\frac{nr}{s}\) è intero, cioè \(s\mid nr\). Poiché \(r\) e \(s\) sono primi fra loro, \(s\mid nr\) equivale a \(s\mid n\).</div>
+<p>Pizzicando a un terzo mancano i multipli di 3; a \(\frac25\) i multipli di 5; a \(\frac3{10}\), il punto usato nelle slide di Fourier del PLS, i multipli di 10. Se \(p\) è irrazionale ogni armonica è presente, anche se alcune possono essere molto deboli. Un'altra conseguenza, utile in classe, riguarda l'ottava. Dalla duplicazione \(\sin2x=2\sin x\cos x\) si ha</p>
+\[ \frac{b_2}{b_1}=\frac{\sin 2\pi p}{4\sin\pi p}=\frac{\cos\pi p}{2}. \]
+<p>Il rapporto vale 0 a metà corda e cresce verso \(\frac12\) quanto più ci si avvicina al ponticello. Pizzicando vicino all'estremo la seconda armonica è forte, a metà corda sparisce.</p>
+
+<h3>Il decadimento e la scala log-log</h3>
+<p>Poiché \(|\sin(n\pi p)|\le1\), vale \(|b_n|\le\frac{C}{n^2}\) con \(C=\frac{2h}{\pi^2p(1-p)}\). In scala logaritmica la disuguaglianza diventa \(\log|b_n|\le\log C-2\log n\). I punti \((\log n,\log|b_n|)\) stanno sotto una retta di pendenza \(-2\), e la toccano quando \(|\sin(n\pi p)|=1\). Per \(p=\frac12\) e \(n\) dispari la toccano tutti, e il grafico è esattamente una retta. Espressi in decibel, i rapporti \(\frac{b_3}{b_1}=-\frac19\), \(\frac{b_5}{b_1}=\frac1{25}\), \(\frac{b_7}{b_1}=-\frac1{49}\) corrispondono a circa 19,1, 28,0 e 33,8 dB sotto la fondamentale.</p>
+<p>Vicino al ponticello le cose vanno diversamente per le prime armoniche. Se \(n\pi p\) è piccolo, \(\sin(n\pi p)\approx n\pi p\) e quindi \(b_n\approx\frac{2h}{\pi(1-p)}\cdot\frac1n\). Le prime armoniche calano come \(\frac1n\), con pendenza circa \(-1\), e la pendenza \(-2\) compare solo per \(n\) maggiore di circa \(\frac1{2p}\). Con il modello, la retta che meglio approssima i primi cinque punti ha pendenza circa \(-1{,}25\) per \(p=\frac1{10}\) e \(-1{,}06\) per \(p=\frac1{20}\).</p>
+<p>C'è poi una distanza fra il modello e la misura, e va detta. I coefficienti \(b_n\) descrivono la forma della corda. Il telefono registra il suono emesso dalla cassa, che riceve dalla corda una forza al ponticello. Quella forza ha ampiezze proporzionali a \(\frac{\sin(n\pi p)}{n}\), un \(n\) in più rispetto ai \(b_n\), e la cassa rinforza alcune frequenze più di altre. La previsione affidabile, e quella che la chitarra conferma bene, è quali armoniche mancano. La pendenza misurata sui picchi di phyphox sarà in genere meno ripida di \(-2\), e il confronto serve a discutere che cosa il modello descrive.</p>
+<div class="storia"><span class="tit">La corda di d'Alembert</span>
+Nel 1747 d'Alembert scrisse il moto della corda come somma di due onde che viaggiano in versi opposti, \(y=F(x+vt)+G(x-vt)\). Per la corda pizzicata le due onde portano ciascuna uno spigolo, e la corda passa per forme a trapezio mentre gli spigoli corrono avanti e indietro. Sommando le armoniche con i coefficienti \(b_n\) si ottiene lo stesso moto; il laboratorio lo mostra rallentato.</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · La corda pizzicata</span>
+<ol>
+<li>Disegnate le prime sei armoniche di una corda e segnate i loro nodi. Una corda viene pizzicata a un terzo della sua lunghezza. Quali armoniche, fra le sei, secondo voi non suonano? Perché?<span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Sesta corda della chitarra, a vuoto (Mi, circa 82,4 Hz). Pizzicate sopra il tasto indicato e segnate quali picchi si abbassano molto.
+<div class="tabella"><table class="dati">
+<tr><th>pizzico</th><th>frazione</th><th>armoniche previste assenti</th><th>82</th><th>165</th><th>247</th><th>330</th><th>412</th><th>494</th></tr>
+<tr><td>sopra il 12º tasto</td><td>\(\frac12\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>sopra il 7º tasto</td><td>circa \(\frac13\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>sopra il 5º tasto</td><td>circa \(\frac14\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>Il modello dice che l'ampiezza dell'armonica \(n\) è proporzionale a \(\frac{\sin(n\pi p)}{n^2}\).
+<ol>
+<li>Completate la tabella dei rapporti \(\frac{b_n}{b_1}=\frac{\sin(n\pi p)}{n^2\sin(\pi p)}\), con tre decimali.
+<div class="tabella"><table class="dati">
+<tr><th>\(p\)</th><th>\(n=1\)</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><td>\(\frac12\)</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>\(\frac13\)</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>\(\frac14\)</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>Dimostrate che, se \(p=\frac rs\) con \(r,s\) primi fra loro, mancano esattamente le armoniche multiple di \(s\).</li>
+<li>Quali armoniche mancano pizzicando a \(\frac25\) della corda? E a \(\frac3{10}\)?</li>
+</ol><span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Per il pizzico a metà, riportate in un grafico i punti \((\log n,\log|b_n/b_1|)\) per \(n=1,3,5,7\). Che cosa notate? Quanto vale la pendenza?<span class="spazio"></span><span class="spazio"></span></li>
+<li>Dimostrate che \(\frac{b_2}{b_1}=\frac{\cos\pi p}{2}\). Dove conviene pizzicare per avere un'ottava forte rispetto alla fondamentale? Dove sparisce?<span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+<details class="sol"><summary>Soluzioni della scheda</summary><div>
+<p>1. Mancano la 3 e la 6, che hanno un nodo a un terzo della corda.</p>
+<p>2. A metà mancano le pari (165, 330, 494 Hz); a un terzo la 3 e la 6 (247 e 494 Hz); a un quarto la 4 (330 Hz). Il quinto e il settimo tasto cadono a circa 0,251 e 0,333 della corda, quindi le armoniche si abbassano molto senza sparire del tutto.</p>
+<p>3. Per \(p=\frac12\), nell'ordine 0, \(-0{,}111\), 0, 0,040, 0. Per \(p=\frac13\), 0,250, 0, \(-0{,}063\), \(-0{,}040\), 0. Per \(p=\frac14\), 0,354, 0,111, 0, \(-0{,}040\), \(-0{,}039\). La dimostrazione è nella proposizione sulle armoniche mancanti. A \(\frac25\) mancano i multipli di 5, a \(\frac3{10}\) i multipli di 10.</p>
+<p>4. I punti stanno su una retta di pendenza \(-2\), perché \(|b_n/b_1|=\frac1{n^2}\) per \(n\) dispari.</p>
+<p>5. Con \(\sin2\pi p=2\sin\pi p\cos\pi p\) si semplifica. L'ottava è più forte vicino agli estremi, dove \(\cos\pi p\) è vicino a 1, e sparisce a metà corda.</p>
+</div></details>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Mancano le armoniche «vicine» a 3.</b> Alcuni studenti, pizzicando a un terzo, si aspettano che manchi solo la terza. Si torna al disegno: anche la sesta ha un nodo a un terzo, e la nona, e la dodicesima.</li>
+<li><b>Il pizzico a \(\frac25\) come pizzico a \(\frac15\).</b> Qualcuno semplifica male e cerca i nodi a un quinto. I punti \(\frac15,\frac25,\frac35,\frac45\) sono tutti nodi delle armoniche multiple di 5, e la proposizione lo dice in generale.</li>
+<li><b>Il segno di \(b_n\) letto come ampiezza.</b> Il segno meno indica un'armonica che parte capovolta. Nello spettro conta \(|b_n|\).</li>
+<li><b>Sfiorare e pizzicare confusi.</b> Sfiorando a un terzo restano i multipli di 3, pizzicando a un terzo mancano. Conviene fare le due prove una dopo l'altra sulla stessa corda.</li>
+<li><b>«La misura non torna, quindi la formula è sbagliata».</b> Le altezze dei picchi non seguono \(\frac1{n^2}\). Si discute che cosa misura il telefono e che cosa descrive il modello, e si separa ciò che il modello prevede bene (le armoniche mancanti) da ciò che prevede solo in parte.</li>
+<li><b>Logaritmi di numeri negativi.</b> Nel grafico log-log qualcuno prova a calcolare \(\log b_3\) con \(b_3\lt0\). Si usa il valore assoluto.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Quali armoniche mancano pizzicando una corda a un terzo della sua lunghezza?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(p=\frac13\), \(b_n\) è proporzionale a \(\sin\frac{n\pi}3\), che è nullo se e solo se \(\frac n3\) è intero. Mancano i multipli di 3, cioè la terza, la sesta, la nona armonica e così via. Sono le armoniche che hanno un nodo nel punto del pizzico.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Quali armoniche mancano pizzicando a \(\frac25\) della corda? Quali delle prime dieci sono più deboli di un decimo della fondamentale?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(r=2\), \(s=5\) mancano i multipli di 5, la quinta e la decima. I rapporti \(\frac{|b_n|}{|b_1|}=\frac{|\sin(2n\pi/5)|}{n^2\sin(2\pi/5)}\) valgono circa 0,155 per \(n=2\), 0,069 per \(n=3\), 0,063 per \(n=4\), 0,028 per \(n=6\), 0,013 per \(n=7\), 0,010 per \(n=8\) e 0,012 per \(n=9\). Sotto un decimo sono tutte, tranne la seconda.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Sia \(p=\frac rs\) con \(r,s\) primi fra loro. Dimostrate che l'armonica \(n\) manca se e solo se \(s\) divide \(n\). Che cosa succede se \(r\) e \(s\) non sono primi fra loro, per esempio con \(p=\frac{4}{10}\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(\sin\frac{n\pi r}s=0\) se e solo se \(\frac{nr}s\in\Z\), cioè \(s\mid nr\). Se \(\mathrm{MCD}(r,s)=1\), per il lemma di Euclide \(s\mid nr\) implica \(s\mid n\); il viceversa è ovvio. Con \(p=\frac4{10}\) bisogna prima ridurre a \(\frac25\). Applicando la regola a 10 si concluderebbe che mancano solo i multipli di 10, mentre mancano tutti i multipli di 5.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">calcolo</span>
+<p>Una corda è pizzicata a metà. Di quanti decibel la terza, la quinta e la settima armonica sono sotto la fondamentale, secondo il modello?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per \(p=\frac12\) si ha \(|b_n/b_1|=\frac1{n^2}\) per \(n\) dispari. In decibel la differenza è \(20\log_{10}n^2=40\log_{10}n\): per \(n=3\) circa 19,1 dB, per \(n=5\) circa 28,0 dB, per \(n=7\) circa 33,8 dB.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(\frac{b_2}{b_1}=\frac{\cos\pi p}{2}\) e che \(\frac{b_3}{b_1}=\frac{4\cos^2\pi p-1}{9}\). Per quali \(p\) la terza armonica manca?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Dalla formula, \(\frac{b_n}{b_1}=\frac{\sin n\pi p}{n^2\sin\pi p}\). Con \(\sin2x=2\sin x\cos x\) si ha \(\frac{b_2}{b_1}=\frac{2\sin\pi p\cos\pi p}{4\sin\pi p}=\frac{\cos\pi p}2\). Con \(\sin3x=\sin x(3-4\sin^2x)=\sin x(4\cos^2x-1)\) si ha \(\frac{b_3}{b_1}=\frac{4\cos^2\pi p-1}9\). La terza manca se \(\cos\pi p=\pm\frac12\), cioè \(p=\frac13\) o \(p=\frac23\), in accordo con la proposizione.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">modello</span>
+<p>Una corda è pizzicata a un ventesimo della lunghezza, vicino al ponticello. Calcolate \(\frac{b_n}{b_1}\) per \(n=1,\dots,5\) e confrontate con \(\frac1n\). Spiegate perché le prime armoniche calano come \(\frac1n\) e non come \(\frac1{n^2}\).</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(p=\frac1{20}\) i rapporti valgono circa 1; 0,494; 0,323; 0,235; 0,181, contro 1; 0,5; 0,333; 0,25; 0,2. Per \(n\) piccolo \(n\pi p\) è piccolo e \(\sin(n\pi p)\approx n\pi p\), quindi \(\frac{\sin(n\pi p)}{n^2}\approx\frac{\pi p}{n}\). L'approssimazione peggiora al crescere di \(n\), e per \(n\) vicino a \(\frac1{2p}=10\) il seno raggiunge il massimo: da lì in poi l'andamento è \(\frac1{n^2}\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Si sfiora una corda con un dito a un terzo della lunghezza e la si pizzica altrove: si sente un suono acuto, con le armoniche 3, 6, 9. Si toglie il dito e la si pizzica a un terzo: le armoniche 3, 6, 9 mancano. Spiegate perché i due esperimenti sono uno il rovescio dell'altro.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il dito impone un nodo a un terzo. Sopravvivono solo i modi che hanno già un nodo lì, cioè le armoniche multiple di 3, e le altre si smorzano. Il pizzico a un terzo dà invece a ciascun modo un'ampiezza proporzionale al suo valore nel punto del pizzico, quindi zero proprio ai modi con un nodo lì. Lo stesso insieme di armoniche, i multipli di 3, è l'unico rimasto nel primo caso e l'unico assente nel secondo.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Con il collega di fisica si può ricavare la formula con gli integrali in quinta, oppure studiare come la cassa della chitarra trasforma il moto della corda in suono. Un chitarrista mostra che i musicisti cambiano il timbro spostando la mano destra verso il ponticello o verso il centro, e la classe ne vede l'effetto nello spettro.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/pizzico"><span class="ico">♪</span><span>Laboratorio della corda pizzicata<small>punto del pizzico, spettro, moto della corda</small></span></a>
+<a href="pdf/catalogo-esperimenti.pdf"><span class="ico">PDF</span><span>Catalogo degli esperimenti<small>voce 14, il settimo e il quinto armonico</small></span></a>
+</div>
+</section>

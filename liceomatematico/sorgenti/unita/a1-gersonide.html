@@ -1,0 +1,142 @@
+<!--
+id: a1-gersonide
+anno: 1
+ordine: 6
+tipo: opzione
+dopo: a1-6
+etichetta: Opzione dell'incontro 6
+titolo: Gersonide
+corto: Gersonide
+breve: Ottava, quinta, quarta e tono hanno rapporti del tipo (n+1)/n fatti solo di 2 e di 3. La classe cerca altre coppie di numeri consecutivi di questo tipo fino a 100, non ne trova, e con Gersonide dimostra che non ce ne sono.
+durata: 100 minuti
+percorso: al posto del consolidamento dell'incontro 6, per l'incontro intero
+prerequisiti: fattorizzazione, potenze, divisione con resto, il prodotto notevole x² − 1 = (x − 1)(x + 1)
+lab:
+parole: Gersonide, Levi ben Gershom, Philippe de Vitry, superparticolare, pitagorico, numeri consecutivi, resti, divisione con resto, dimostrazione per casi, prodotto notevole, Størmer, comma sintonico, 81/80
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Ottava, quinta, quarta e tono hanno rapporti \(\frac21\), \(\frac32\), \(\frac43\), \(\frac98\), fatti di due numeri consecutivi con i soli fattori 2 e 3. Ce ne sono altri?<span class="mini">Si scrive la domanda alla lavagna con i quattro rapporti in colonna. Prima di cercare, si chiede a ciascuno una scommessa: altri, nessuno, infiniti.</span></p>
+<p>È la domanda che, intorno al 1343, il compositore Philippe de Vitry pose a Gersonide. La classe la affronta in due tempi. Prima cerca, con una tabella, fra i numeri fino a 100, e non trova niente di nuovo. Poi dimostra che non c'è niente da trovare, con un ragionamento per casi che usa i resti della divisione per 3 e per 4 e il prodotto notevole \(x^2-1=(x-1)(x+1)\).</p>
+<p>Di tutte le dimostrazioni del modulo è la più lunga, e per questo va guidata un passo alla volta. Ripete in forma nuova la lezione dell'<a href="#/u/a1-5">incontro 5</a>. Una ricerca, per quanto ampia, controlla un numero finito di casi; per escludere tutti gli altri serve una dimostrazione.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">20'</span><div><b>La caccia.</b> Si richiamano le due parole della scheda G, superparticolare e pitagorico. I gruppi completano la tabella dei prodotti \(2^a\cdot3^b\) fino a 100 (attività 1), li mettono in ordine e cerchiano le coppie consecutive. Sono venti numeri e quattro coppie, \((1,2)\), \((2,3)\), \((3,4)\), \((8,9)\). Si chiede se oltre 100 ce ne siano altre. Le distanze fra numeri vicini crescono, e la classe tende a dire di no; si fa notare che è un'impressione.</div></li>
+<li><span class="min">10'</span><div><b>Due casi.</b> Con l'attività 2 si osserva che due numeri consecutivi non hanno fattori comuni. Il dispari dei due è una potenza di 3, e se non è 1 il pari è una potenza di 2. Restano due equazioni, \(3^b=2^a+1\) (caso A) e \(2^a=3^b+1\) (caso B), con \(b\ge1\). La tabella dei primi valori dà le coppie \((2,3)\) e \((8,9)\) nel caso A e \((3,4)\) nel caso B.</div></li>
+<li><span class="min">25'</span><div><b>Caso B alla lavagna.</b> Si costruisce la tabella dei resti delle potenze di 2 nella divisione per 3 e si fa dire perché si ripete ogni due passi (attività 3). Si conclude che \(a\) è pari, si scompone \(2^{2c}-1\) con il prodotto notevole e si arriva a due potenze di 3 che differiscono di 2. Resta solo la coppia \((3,4)\).</div></li>
+<li><span class="min">25'</span><div><b>Caso A alla lavagna.</b> Stesso schema con i resti delle potenze di 3 nella divisione per 4 (attività 4). Qui \(b\) è pari, \(3^{2c}-1\) si scompone, e si arriva a due potenze di 2 che differiscono di 2. Resta solo la coppia \((8,9)\). Questo caso si fa scrivere ai gruppi da soli, sul modello del precedente, e si interviene solo dove si fermano.</div></li>
+<li><span class="min">20'</span><div><b>La risposta a Philippe de Vitry.</b> Si mettono insieme i casi (attività 5) e si discute che cosa significa per la musica. Poi si aggiunge il fattore 5 (approfondimento della scheda). Fino a 30 compaiono le coppie delle terze e dei semitoni, e un computer, controllando fino a un milione, trova soltanto un'altra coppia, \((80,81)\). Si chiude tornando alla domanda iniziale. La tabella non poteva rispondere, la dimostrazione sì.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Si spezza dopo il caso B, che resta scritto per intero sul quaderno. La seconda ora riparte rileggendolo in cinque minuti e lo usa come modello per il caso A.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<p>Un rapporto è superparticolare se è della forma \(\frac{n+1}n\) con \(n\) intero positivo. È pitagorico se numeratore e denominatore hanno come fattori primi soltanto 2 e 3, cioè sono della forma \(2^a3^b\). La domanda chiede quindi quando due numeri consecutivi \(n\) e \(n+1\) sono entrambi della forma \(2^a3^b\).</p>
+<p>Fino a 100 i numeri di questa forma sono venti.</p>
+\[ 1,\ 2,\ 3,\ 4,\ 6,\ 8,\ 9,\ 12,\ 16,\ 18,\ 24,\ 27,\ 32,\ 36,\ 48,\ 54,\ 64,\ 72,\ 81,\ 96 \]
+<p>Le coppie consecutive sono \((1,2)\), \((2,3)\), \((3,4)\), \((8,9)\). Una ricerca al computer fino a un milione non ne trova altre.</p>
+
+<div class="teor"><b>Teorema (Gersonide).</b> Le sole coppie di interi positivi consecutivi formate da numeri del tipo \(2^a3^b\) sono \((1,2)\), \((2,3)\), \((3,4)\), \((8,9)\). Quindi i soli rapporti superparticolari pitagorici sono \(\frac21\), \(\frac32\), \(\frac43\), \(\frac98\).</div>
+
+<p>Servono tre fatti preliminari, ognuno con una dimostrazione di una riga.</p>
+<div class="teor"><b>Lemma 1.</b> Due interi consecutivi non hanno fattori primi comuni.</div>
+<div class="dim"><i>Dimostrazione.</i> Un primo che divide \(n\) e \(n+1\) divide anche la loro differenza, che è 1. Nessun primo divide 1.</div>
+<div class="teor"><b>Lemma 2.</b> Nella divisione per 3, \(2^a\) dà resto 1 se \(a\) è pari e resto 2 se \(a\) è dispari. Nella divisione per 4, \(3^b\) dà resto 1 se \(b\) è pari e resto 3 se \(b\) è dispari.</div>
+<div class="dim"><i>Dimostrazione.</i> Si ha \(2^{a+2}=4\cdot2^a=3\cdot2^a+2^a\), quindi \(2^{a+2}\) e \(2^a\) danno lo stesso resto nella divisione per 3. Partendo da \(2^0=1\) e \(2^1=2\) la tabella dei resti si ripete ogni due passi. Allo stesso modo \(3^{b+2}=9\cdot3^b=8\cdot3^b+3^b\), e \(8\cdot3^b\) è multiplo di 4, quindi \(3^{b+2}\) e \(3^b\) danno lo stesso resto nella divisione per 4; si parte da \(3^0=1\) e \(3^1=3\).</div>
+<div class="teor"><b>Lemma 3.</b> Se due potenze di 3 differiscono di 2, sono 1 e 3. Se due potenze di 2 differiscono di 2, sono 2 e 4.</div>
+<div class="dim"><i>Dimostrazione.</i> Se \(3^c\lt3^d\) e \(3^d-3^c=2\), allora \(3^c\left(3^{d-c}-1\right)=2\). Il fattore \(3^c\) divide 2, quindi \(3^c=1\), e allora \(3^d=3\). Se \(2^c\lt2^d\) e \(2^d-2^c=2\), allora \(2^c\left(2^{d-c}-1\right)=2\). Il secondo fattore è dispari, quindi vale 1, e allora \(2^c=2\) e \(2^d=4\).</div>
+<p>La scheda dà lo stesso argomento in una forma più vicina agli studenti. Due potenze di 3 maggiori o uguali a 3 sono multipli di 3, e la loro differenza è un multiplo di 3, quindi non vale 2. Per le potenze di 2 si ragiona con i multipli di 4.</p>
+
+<div class="dim"><p><i>Dimostrazione del teorema.</i> Siano \(n\) e \(n+1\) entrambi della forma \(2^a3^b\). Uno dei due è dispari, quindi non contiene il fattore 2 ed è una potenza di 3. Se è 1, la coppia è \((1,2)\). Altrimenti contiene il fattore 3, e per il lemma 1 l'altro numero non lo contiene, quindi è una potenza di 2. Restano due casi, con \(b\ge1\).</p>
+<p>Caso B, il dispari viene prima, \(2^a=3^b+1\). Il secondo membro dà resto 1 nella divisione per 3, quindi per il lemma 2 l'esponente \(a\) è pari, \(a=2c\). Allora
+\[ 3^b=2^{2c}-1=\left(2^c-1\right)\left(2^c+1\right). \]
+I due fattori dividono \(3^b\), quindi sono potenze di 3, e differiscono di 2. Per il lemma 3 sono 1 e 3, quindi \(2^c=2\), \(c=1\), \(a=2\), \(b=1\), e la coppia è \((3,4)\).</p>
+<p>Caso A, il dispari viene dopo, \(3^b=2^a+1\). Se \(a=1\) si ha \(3^b=3\) e la coppia \((2,3)\). Se \(a\ge2\), il numero \(2^a\) è multiplo di 4, e \(2^a+1\) dà resto 1 nella divisione per 4. Per il lemma 2 l'esponente \(b\) è pari, \(b=2c\), e
+\[ 2^a=3^{2c}-1=\left(3^c-1\right)\left(3^c+1\right). \]
+I due fattori sono potenze di 2 che differiscono di 2, quindi per il lemma 3 sono 2 e 4. Allora \(3^c=3\), \(c=1\), \(b=2\), \(a=3\), e la coppia è \((8,9)\).</p>
+<p>Le coppie sono dunque quattro.</p></div>
+
+<p>Il teorema dice anche che ogni altro intervallo pitagorico, per esempio il semitono \(\frac{256}{243}\), ha numeratore e denominatore che differiscono di più di 1. E un superparticolare come \(\frac{28}{27}\), che compare nei tetracordi di Archita, contiene il fattore 7 (\(28=2^2\cdot7\)), quindi non è pitagorico.</p>
+
+<h3>Con il cinque</h3>
+<p>Se si ammette anche il fattore 5, i numeri fino a 30 sono 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30, e le coppie consecutive diventano nove. Un computer, controllando tutti i numeri fino a un milione, ne trova una sola in più, \((80,81)\). In tutto sono dieci.</p>
+\[ \tfrac21,\ \tfrac32,\ \tfrac43,\ \tfrac54,\ \tfrac65,\ \tfrac98,\ \tfrac{10}9,\ \tfrac{16}{15},\ \tfrac{25}{24},\ \tfrac{81}{80} \]
+<p>Hanno tutti un nome musicale. Nell'ordine sono ottava, quinta, quarta, terza maggiore, terza minore, tono maggiore, tono minore, semitono diatonico, semitono cromatico e comma sintonico. Il comma è la differenza fra i due toni, \(\frac98:\frac{10}9=\frac{81}{80}\). Che l'elenco sia completo discende da un teorema di Carl Størmer (1897). Per ogni insieme finito di numeri primi, le coppie di interi consecutivi che si scrivono con quei soli primi sono in numero finito, e il suo metodo permette di trovarle tutte. La dimostrazione generale va oltre la scuola; quella per 2 e 3 è il teorema di Gersonide.</p>
+
+<div class="storia"><span class="tit">Una domanda di un compositore</span>
+Levi ben Gershom, detto Gersonide (1288-1344), era un matematico e filosofo della Provenza. Intorno al 1343 il compositore francese Philippe de Vitry gli chiese quali rapporti superparticolari fossero pitagorici, e Gersonide rispose con un breve trattato in latino, il <em>De numeris harmonicis</em>, «Sui numeri armonici». Nel Medioevo musica e aritmetica stavano nello stesso gruppo di discipline, il <em>quadrivium</em>, con la geometria e l'astronomia. Chi la cerca in P. Pesic, <em>Music and the Making of Modern Science</em>, faccia attenzione, perché lì il teorema è enunciato al contrario.</div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Fidarsi della tabella dei resti.</b> Gli studenti vedono 2, 1, 2, 1 e lo danno per acquisito. Va chiesto perché la tabella si ripete; la risposta, \(4=3+1\), è la parte che rende la tabella una dimostrazione.</li>
+<li><b>Dimenticare la coppia \((1,2)\).</b> Nei casi A e B si suppone \(b\ge1\), e il caso del dispari uguale a 1 resta fuori. Conviene scriverlo per primo e cancellarlo dalla lista dei casi da trattare.</li>
+<li><b>Il prodotto notevole al contrario.</b> Molti sanno sviluppare \((x-1)(x+1)\) ma non riconoscono \(2^{2c}-1\) come \(x^2-1\) con \(x=2^c\). Si richiama il prodotto notevole prima di cominciare, e alla lavagna si scrive esplicitamente \(x=2^c\).</li>
+<li><b>«I fattori sono potenze di 3» senza motivo.</b> Va detto che un divisore di \(3^b\) ha solo il fattore primo 3, per l'unicità della scomposizione. È lo stesso punto su cui poggia l'incontro 5.</li>
+<li><b>Il caso \(a=1\) nel caso A.</b> Per usare il resto nella divisione per 4 serve \(2^a\) multiplo di 4, cioè \(a\ge2\). Il caso \(a=1\), che dà \((2,3)\), va trattato a parte.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Scrivete i numeri fino a 30 fatti solo di fattori 2, 3 e 5. Trovate le coppie consecutive e i loro rapporti. Quali sono nuovi rispetto alla scala di Pitagora?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I numeri sono 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30. Le coppie sono \((1,2)\), \((2,3)\), \((3,4)\), \((4,5)\), \((5,6)\), \((8,9)\), \((9,10)\), \((15,16)\), \((24,25)\). I rapporti nuovi sono \(\frac54\) (terza maggiore), \(\frac65\) (terza minore), \(\frac{10}9\) (tono minore), \(\frac{16}{15}\) e \(\frac{25}{24}\) (due semitoni).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Verificate che \(\frac{81}{80}\), \(\frac{16}{15}\) e \(\frac{25}{24}\) sono differenze fra intervalli dell'elenco con il 5.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(\frac98:\frac{10}9=\frac{81}{80}\), la differenza fra tono maggiore e tono minore. \(\frac43:\frac54=\frac{16}{15}\), quarta meno terza maggiore. \(\frac54:\frac65=\frac{25}{24}\), terza maggiore meno terza minore.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Trovate tutte le soluzioni intere non negative di \(3^b-2^a=1\), seguendo il caso A della dimostrazione.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(a=0\), \(3^b=2\), impossibile. Se \(a=1\), \(3^b=3\) e \(b=1\). Se \(a\ge2\), \(3^b=2^a+1\) dà resto 1 nella divisione per 4, quindi \(b\) è pari, \(b=2c\), e \(2^a=\left(3^c-1\right)\left(3^c+1\right)\). I due fattori sono potenze di 2 che differiscono di 2, quindi 2 e 4, da cui \(c=1\), \(b=2\), \(a=3\). Le soluzioni sono \((a,b)=(1,1)\) e \((3,2)\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Trovate tutte le coppie di numeri del tipo \(2^a3^b\) che differiscono di 2. Che intervalli rappresentano?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Due numeri che differiscono di 2 sono entrambi pari o entrambi dispari. Se sono dispari, sono potenze di 3, e per il lemma 3 sono 1 e 3. Se sono pari, dividendoli per 2 si ottengono due numeri consecutivi del tipo \(2^a3^b\), che per il teorema di Gersonide sono \((1,2)\), \((2,3)\), \((3,4)\), \((8,9)\). Le coppie sono quindi \((1,3)\), \((2,4)\), \((4,6)\), \((6,8)\), \((16,18)\). I rapporti sono \(3\) (un'ottava più una quinta), \(2\), \(\frac32\), \(\frac43\), \(\frac98\). Una ricerca al computer fino a un milione conferma l'elenco.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(2^a+1\) non è mai divisibile per 3 quando \(a\) è pari, e che \(3^b+1\) non è mai una potenza di 2 maggiore di 4.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(a\) è pari, \(2^a\) dà resto 1 nella divisione per 3 (lemma 2), quindi \(2^a+1\) dà resto 2. Per la seconda parte, \(3^b\) dà resto 1 o 3 nella divisione per 4, quindi \(3^b+1\) dà resto 2 oppure 0. Se dà resto 2, \(3^b+1\) è pari ma non multiplo di 4, e fra le potenze di 2 solo 2 ha questa proprietà. Se dà resto 0, \(b\) è dispari, e allora \(3^b+1\) dà resto 4 nella divisione per 8, perché \(3^b=3\cdot9^{(b-1)/2}\) e \(9\) dà resto 1 nella divisione per 8; un numero con resto 4 nella divisione per 8 è multiplo di 4 ma non di 8, quindi fra le potenze di 2 può essere solo 4. In ogni caso \(3^b+1\) vale al massimo 4 quando è una potenza di 2.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">problema aperto</span>
+<p>Con un foglio di calcolo o con poche righe di Python, elencate i numeri fino a 10 000 che hanno solo i fattori 2, 3, 5, 7 e cercate fra loro le coppie consecutive. Quante sono? Qual è la più grande?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Fino a 10 000 i numeri di questo tipo sono 338 e le coppie consecutive 23. Le nuove, rispetto all'elenco con il 5, sono \((6,7)\), \((7,8)\), \((14,15)\), \((20,21)\), \((27,28)\), \((35,36)\), \((48,49)\), \((49,50)\), \((63,64)\), \((125,126)\), \((224,225)\), \((2400,2401)\), \((4374,4375)\). La più grande è \((4374,4375)\), con \(4374=2\cdot3^7\) e \(4375=5^4\cdot7\). Fino a un milione non ne compaiono altre. Che non ce ne siano oltre lo garantisce il teorema di Størmer, e la ricerca da sola non basta a stabilirlo.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>\(\frac{28}{27}\), \(\frac{49}{48}\) e \(\frac{64}{63}\) sono superparticolari. Quali fattori primi contengono? Perché non possono stare nella scala pitagorica?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Contengono tutti il 7, perché \(28=2^2\cdot7\), \(49=7^2\), \(63=3^2\cdot7\). I rapporti della scala pitagorica nascono da quinte e ottave, cioè da prodotti di \(\frac32\) e di 2, e hanno soltanto i fattori 2 e 3. Del resto il teorema di Gersonide dice che gli unici superparticolari pitagorici sono i quattro della tavoletta.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di storia può collocare Gersonide e Philippe de Vitry nel Trecento e nel <em>quadrivium</em>. Il collega di informatica può far scrivere il programma dell'esercizio 6 e discutere con la classe la differenza fra ciò che il programma trova e ciò che il teorema garantisce.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="pdf/scheda-gersonide.pdf"><span class="ico">PDF</span><span>Scheda G, Quali superparticolari sono pitagorici?<small>una copia per gruppo</small></span></a>
+<a href="pdf/scheda-gersonide-soluzioni.pdf"><span class="ico">PDF</span><span>Scheda G con le soluzioni<small>per il docente</small></span></a>
+<a href="pdf/fascicolo-docente-anno1.pdf"><span class="ico">PDF</span><span>Fascicolo del docente<small>sequenza e prerequisiti</small></span></a>
+</div>
+</section>

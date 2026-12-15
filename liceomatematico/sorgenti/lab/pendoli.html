@@ -1,0 +1,25 @@
+<!-- -->
+<p>Quindici pendoli in fila, di lunghezze calcolate in modo che in 60 secondi il pendolo \(k\) compia \(51 + k\) oscillazioni, cioè da 52 a 66. Lasciati insieme formano onde, due file, tre o quattro gruppi, e dopo 60 secondi tornano tutti allineati. Il laboratorio ne fa vedere il moto ideale, dall'alto o di lato, con il tempo che si può fermare, rallentare e spostare.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>La previsione.</b> Prima di partire si chiede che cosa si vedrà a 30 secondi e a 60. Si scrivono le risposte alla lavagna.</li>
+<li><b>Il primo minuto.</b> Si avvia a velocità 1× nella vista dall'alto. Nei primi secondi si vede un'onda che si allunga e scorre lungo la fila; la lettura sotto il disegno segue il tempo.</li>
+<li><b>I momenti notevoli.</b> Con i pulsanti si va a 15, 20, 30, 40, 45 e 60 secondi. A 30 s due file alternate, un pendolo a destra e il successivo a sinistra. A 20 s tre gruppi, a 15 s quattro. A 60 s di nuovo una linea.</li>
+<li><b>Le frazioni.</b> Si chiede che cosa si vedrà a 12 secondi, cioè a un quinto del minuto, e si verifica con il cursore del tempo. Gli studenti scoprono che a \(t = 60\,p/q\) secondi, con \(p/q\) ridotta, si formano \(q\) gruppi.</li>
+<li><b>L'ascolto.</b> «Un suono per pendolo» fa suonare a ogni pendolo una nota quando torna dalla parte da cui è partito. All'inizio è un accordo, poi le note si sparpagliano, a 30 s si sentono due gruppi alternati, a 60 s di nuovo l'accordo.</li>
+<li><b>Il caso di 50.</b> Si chiede che cosa cambierebbe se il primo pendolo facesse 50 oscillazioni al minuto invece di 52, e quanto deve essere precisa la lunghezza.</li>
+</ol>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Con ampiezze piccole la posizione del pendolo \(k\) è \(x_k(t) = A\cos\bigl(2\pi(51+k)\,t/60\bigr)\). Il periodo è \(T_k = 60/(51+k)\) s e la lunghezza, dal punto di sospensione al centro del peso, è \(L_k = g\,(T_k/2\pi)^2\), da 33,08 cm per \(k = 1\) a 20,54 cm per \(k = 15\).</p>
+<p>Dopo \(t\) secondi il pendolo \(k\) ha compiuto \((51+k)\,t/60\) oscillazioni, e due pendoli vicini differiscono di \(t/60\) di oscillazione. A 30 s la differenza è mezza oscillazione e si vedono due file. A 60 s ogni pendolo ha compiuto un numero intero di oscillazioni e tutti sono al punto di partenza. A \(t = 60\,p/q\) i pendoli con lo stesso resto nella divisione di \(k\) per \(q\) sono nella stessa fase: è aritmetica modulare vista con gli occhi.</p>
+<p>In un istante fissato la fila è una sinusoide in \(k\), di frequenza \(t/60\) lungo la fila, valutata solo nei punti interi \(k = 1, \dots, 15\). È un segnale campionato. A 30 s la frequenza vale ½, il limite di un campione su e uno giù. Oltre i 30 s la fila mostra un'onda di frequenza \(1 - t/60\) che scorre all'indietro: è l'aliasing del <a href="#/lab/campionamento">laboratorio sul campionamento</a>. Per questo a \(t\) e a \(60 - t\) si vede lo stesso disegno, rovesciato.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>A 15 s i gruppi sono quattro, ma in quell'istante solo tre posizioni sono occupate. Due gruppi passano insieme per il centro, in versi opposti. Lo stesso a 20 s, dove due dei tre gruppi stanno nella stessa posizione. La scia chiara dietro ogni peso mostra in che verso si muove, e con il tempo che scorre i gruppi si distinguono.</li>
+<li>Il moto simulato è quello ideale, senza attrito e con ampiezze piccole. Nei pendoli veri il periodo cresce un poco con l'ampiezza, e con 5 cm di spostamento iniziale l'allineamento finale si guasta. Con 3 cm l'errore resta accettabile.</li>
+<li>Per costruire l'onda di pendoli le lunghezze vanno regolate al millimetro, cronometrando 20 oscillazioni per ciascun pendolo. Un errore relativo sulla lunghezza dà un errore relativo metà sul periodo.</li>
+<li>Nella vista di lato i pesi si muovono in diagonale: è una prospettiva di comodo, con il moto verso chi guarda disegnato obliquo.</li>
+</ul>

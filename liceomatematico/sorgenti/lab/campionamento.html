@@ -1,0 +1,26 @@
+<!-- -->
+<p>Un suono digitale è una lista di numeri, i valori dell'onda presi a intervalli regolari. Il laboratorio mostra una sinusoide di frequenza \(f\), i suoi campioni presi \(f_s\) volte al secondo e la sinusoide più lenta che passa per gli stessi punti. Poi fa ascoltare il tono costruito con quei campioni. Il caso guida è quello dell'incontro 5: a 8 kHz un tono di 5 kHz si sente a 3 kHz.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Un caso tranquillo.</b> Si sceglie «3 kHz a 8 kHz». I campioni seguono il tono, e la sinusoide colorata coincide con quella grigia.</li>
+<li><b>La previsione.</b> Si preme «Nascondi la risposta» e si passa a «5 kHz a 8 kHz». Si fa ascoltare il tono vero a 5 kHz e si chiede che cosa si sentirà con i campioni. Poi si ascolta «Il tono fatto con i campioni». La nota è più bassa.</li>
+<li><b>La spiegazione.</b> Si mostra la risposta. La sinusoide a 3 kHz, capovolta, passa esattamente per gli stessi punti. Con i soli campioni non c'è modo di distinguere le due. «Un seno alla frequenza percepita» conferma a orecchio.</li>
+<li><b>La regola.</b> Con 7 kHz a 8 kHz si sente 1 kHz. Con il cursore di \(f\) si sale piano da 1 a 16 kHz e si segue il punto nel grafico a zig-zag. La frequenza percepita sale fino a 4 kHz, poi scende, poi risale.</li>
+<li><b>I casi limite.</b> Con 8 kHz a 8 kHz i campioni sono tutti zero e non si sente nulla. Con 4 kHz a 8 kHz succede lo stesso, perché il seno viene campionato sempre nei suoi zeri.</li>
+</ol>
+<p>Lo stesso fenomeno si vede nel video di un ventilatore, che sembra fermo o girare all'indietro, e nell'<a href="#/lab/pendoli">onda di pendoli</a> dopo i 30 secondi.</p>
+
+<h2>Che cosa c'è sotto</h2>
+<p>I campioni sono i valori negli istanti \(k/f_s\), con \(k\) intero. Per ogni intero \(m\) vale</p>
+\[ \sin\Bigl(2\pi f \frac{k}{f_s}\Bigr) = \sin\Bigl(2\pi f \frac{k}{f_s} - 2\pi m k\Bigr) = \sin\Bigl(2\pi (f - m f_s) \frac{k}{f_s}\Bigr), \]
+<p>perché \(mk\) è intero e il seno ha periodo \(2\pi\). I campioni non distinguono \(f\) da \(f - m f_s\): le frequenze contano modulo \(f_s\), come gli angoli sul cerchio. Scegliendo \(m\) come l'intero più vicino a \(f/f_s\) si ottiene la frequenza \(|f - m f_s|\), che sta fra 0 e \(f_s/2\). Con 5000 e 8000 Hz si ha \(m = 1\) e \(5000 - 8000 = -3000\). Dato che \(\sin(-x) = -\sin x\), i campioni sono quelli di un seno a 3000 Hz con il segno cambiato.</p>
+<p>Fra tutte le frequenze che danno gli stessi campioni, una sola sta fra 0 e \(f_s/2\). Per questo un convertitore che riproduce solo frequenze sotto \(f_s/2\) restituisce il tono giusto quando \(f\) sta sotto \(f_s/2\), e un tono diverso quando lo supera. Il teorema del campionamento si può anche far vedere contando le incognite. Un polinomio trigonometrico di grado \(n\) ha \(2n + 1\) coefficienti, e servono \(2n + 1\) campioni per determinarli con un sistema lineare.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Il tono dei campioni è costruito davvero dai campioni. Il programma calcola i numeri \(\sin(2\pi f k/f_s)\) uno per uno e li ricostruisce come farebbe un convertitore, sommando per ogni campione una piccola onda centrata su di esso (la funzione \(\sin(\pi u)/(\pi u)\)), che lascia passare solo le frequenze sotto \(f_s/2\). Nessun oscillatore suona a 3 kHz.</li>
+<li>Per fare la stessa prova fuori dal laboratorio i campioni vanno costruiti esplicitamente. Il generatore di toni di Audacity non serve, perché vicino o oltre metà della frequenza di campionamento dà silenzio o un suono pulsante, e i convertitori di frequenza filtrano proprio l'aliasing che si vuole far sentire.</li>
+<li>I toni molto acuti possono non uscire dalle casse dell'aula, o non essere sentiti da tutti. Il confronto più sicuro è 7 kHz contro 1 kHz.</li>
+<li>Gli studenti tendono a pensare che campionando il tono «si perda». I campioni invece sono tutti lì, compatibili con infinite frequenze, e il convertitore sceglie quella sotto \(f_s/2\).</li>
+</ul>

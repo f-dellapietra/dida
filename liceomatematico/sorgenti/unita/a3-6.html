@@ -1,0 +1,156 @@
+<!--
+id: a3-6
+anno: 3
+ordine: 6
+tipo: incontro
+etichetta: Incontro 6
+titolo: La mappa acustica: le misure
+corto: Mappa: le misure
+breve: La classe misura il riverbero negli ambienti della scuola con un protocollo comune, ripetendo ogni misura. Poi stima l'incertezza, ricava l'assorbimento di un'aula e lo usa per prevedere con Sabine il riverbero di un'altra.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: il riverbero e la regressione (incontro 2), la formula di Sabine e la sua inversa (incontro 3)
+lab: riverbero
+parole: mappa acustica, protocollo, misure ripetute, media, semidispersione, incertezza, errore relativo, propagazione dell'errore, previsione, taratura, compatibilità, assorbimento della classe
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Se due gruppi misurano lo stesso corridoio e trovano 1,4 s e 1,7 s, chi ha sbagliato?<span class="mini">Ponetela all'inizio, prima di distribuire il protocollo. La risposta della classe, quasi sempre «uno dei due», si riprende alla fine con le misure ripetute.</span></p>
+<p>Negli incontri 2 e 3 la classe ha imparato a misurare un tempo di riverbero e a prevederlo. Qui le due cose si fanno in grande, su tutta la scuola, e diventano i dati della mappa acustica. Il salto è di metodo. Una misura sola non dice quanto ci si può fidare, e una previsione serve poco se non si sa quanto è incerta. La matematica dell'incontro sono le misure ripetute con un protocollo comune e la stima dell'errore.</p>
+<p>L'incontro è quasi tutto fuori dall'aula, e funziona solo se è stato preparato. La pagina dà il protocollo da stampare, le regole per stimare l'incertezza e un modo per mettere alla prova la formula di Sabine, cioè usare un ambiente per tararla e un altro per verificarla.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>L'aula piena e il piano.</b> Prima di tutto, con la classe seduta e in silenzio, si scoppiano tre palloncini al centro dell'aula e si registrano. È la misura dell'aula piena. Poi si distribuisce il protocollo e si assegnano gli ambienti, uno per gruppo, e i ruoli in ogni gruppo (chi scoppia, chi registra, chi misura la stanza, chi scrive). L'ultimo gruppo che rientra misura l'aula vuota.</div></li>
+<li><span class="min">50'</span><div><b>Le misure.</b> In ogni ambiente il gruppo misura le tre dimensioni, stima le aree delle superfici di materiale diverso (pavimento, pareti, vetri, soffitto) e registra almeno tre scoppi, in due posizioni diverse del telefono. Ogni scoppio si annota con l'ora e la posizione. Il docente gira fra i gruppi, con un collega o un collaboratore per quelli più lontani.</div></li>
+<li><span class="min">20'</span><div><b>Analisi a caldo.</b> In aula ogni gruppo analizza almeno una registrazione con il laboratorio <a href="#/lab/riverbero">Riverbero</a> o con il foglio di calcolo e ricava \(T_{60}\). Gli altri scoppi si analizzano a casa. Alla lavagna si scrive una prima tabella, ambiente per ambiente.</div></li>
+<li><span class="min">15'</span><div><b>Previsioni e incertezze.</b> Dalla misura dell'aula vuota si ricava l'assorbimento medio, con la formula inversa. Con quel valore ogni gruppo prevede il riverbero del proprio ambiente e calcola l'incertezza della previsione. Il confronto fra previsioni e misure, ambiente per ambiente, si completa a casa e apre l'incontro 7.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Con le ore singole l'incontro si divide in due settimane, e conviene. Nella prima ora si fanno la misura dell'aula piena, il piano e le misure fuori, e si rientra cinque minuti prima per consegnare le registrazioni (30' di misure invece di 50, con tre ambienti invece di cinque). Fra le due ore i gruppi analizzano a casa tutte le registrazioni, con la scheda. La seconda ora comincia dalla tabella completa e dedica tutto il tempo alle previsioni, alle incertezze e alla domanda iniziale. L'aula vuota si misura all'inizio della seconda ora, prima che la classe entri, oppure durante l'intervallo.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Misure ripetute</h3>
+<p>Tre scoppi nello stesso ambiente non danno lo stesso \(T_{60}\). Cambiano la posizione del telefono, il rumore di fondo, il tratto scelto per la regressione. Con poche misure si usano due numeri, la media e la semidispersione, cioè metà della differenza fra il valore più grande e il più piccolo. Per esempio, con 1,12 s, 1,05 s e 1,18 s si ottengono una media di 1,117 s e una semidispersione di 0,065 s, e si scrive</p>
+\[ T_{60}=(1{,}12\pm0{,}07)\ \text{s}, \]
+<p>con un'incertezza relativa di circa il 6%. I valori sono di esempio. L'arrotondamento dell'incertezza a una cifra significativa decide anche quante cifre dare alla media, ed è una delle prime cose da controllare nelle relazioni.</p>
+<p>La semidispersione è una stima prudente con tre o quattro misure. Con molte misure si userebbe la deviazione standard, che il collega di fisica conosce. Per la mappa basta la semidispersione, purché tutti i gruppi usino la stessa regola.</p>
+
+<h3>Quanto è incerta una previsione</h3>
+<p>Nella formula di Sabine \(T_{60}\approx0{,}16\,V/(\bar\alpha S)\) entrano grandezze misurate, ciascuna con la sua incertezza. Serve sapere come si combinano.</p>
+<div class="teor"><b>Proposizione.</b> Siano \(x\) e \(y\) positivi, noti con errori relativi al più \(a\) e \(b\), con \(0\le b&lt;1\). Allora l'errore relativo del prodotto \(xy\) è al più \(a+b+ab\), e quello del quoziente \(x/y\) è al più \(\frac{a+b}{1-b}\). Per errori piccoli entrambi valgono circa \(a+b\).</div>
+<div class="dim"><i>Dimostrazione.</i> I valori veri sono \(x(1+s)\) e \(y(1+t)\) con \(|s|\le a\), \(|t|\le b\). Per il prodotto \(x(1+s)\,y(1+t)=xy\,(1+s+t+st)\), e \(|s+t+st|\le a+b+ab\). Per il quoziente \(\frac{x(1+s)}{y(1+t)}=\frac xy\left(1+\frac{s-t}{1+t}\right)\), e \(\left|\frac{s-t}{1+t}\right|\le\frac{a+b}{1-b}\), perché \(1+t\ge1-b>0\). Se \(a\) e \(b\) sono piccoli, \(ab\) e il denominatore \(1-b\) cambiano poco il risultato.</div>
+<p>Applicata più volte, la regola dice che gli errori relativi, in un prodotto o in un quoziente, si sommano. Per il volume di un'aula di \(8\times6\times3\) m misurata con il metro a nastro, con un errore di 2 cm per dimensione, si ha \(\frac{0{,}02}8+\frac{0{,}02}6+\frac{0{,}02}3\approx1{,}25\%\). L'errore sulla superficie è dello stesso ordine. Nella previsione pesa molto di più l'incertezza sull'assorbimento. Se \(\bar\alpha\) è noto al 20%, la previsione è incerta di circa il 20%, e misurare le pareti al millimetro non serve a niente. Questa conclusione va fatta trovare alla classe, perché dice dove conviene spendere la fatica.</p>
+
+<h3>Tarare su un ambiente, prevedere un altro</h3>
+<p>Senza valori affidabili di \(\bar\alpha\) per i materiali della scuola, una previsione con \(\bar\alpha=0{,}1\) è poco più di un'ipotesi. Si fa meglio così. Si misura il riverbero di un'aula, se ne ricava l'assorbimento medio con la formula inversa, e lo si usa per prevedere un'altra aula, costruita con gli stessi materiali ma di dimensioni diverse. Il confronto con la misura nella seconda aula è un controllo vero del modello, perché nessun numero è stato scelto per far tornare i conti.</p>
+<p>Un esempio con numeri costruiti. L'aula A, di \(8\times6\times3\) m, ha \(T_{60}=(1{,}10\pm0{,}07)\) s. La formula inversa dà \(\bar\alpha=0{,}16\cdot144/(180\cdot1{,}10)\approx0{,}116\), con un'incertezza di circa \(6\%+1{,}25\%+1{,}25\%\approx8\%\), sommando gli errori relativi di \(T_{60}\), \(V\) e \(S\). L'aula B misura \(10\times7\times3{,}5\) m, quindi \(V=245\) m³ e \(S=259\) m², e la previsione è \(T_{60}\approx0{,}16\cdot245/(0{,}116\cdot259)\approx1{,}30\) s. L'incertezza della previsione è circa l'8% di \(\bar\alpha\) più il 2-3% della geometria di B, quindi circa \(\pm0{,}13\) s.</p>
+
+<h3>Compatibilità</h3>
+<p>Una previsione \(P\pm\delta_P\) e una misura \(M\pm\delta_M\) si dicono compatibili se gli intervalli \([P-\delta_P,P+\delta_P]\) e \([M-\delta_M,M+\delta_M]\) hanno punti in comune, cioè se \(|P-M|\le\delta_P+\delta_M\). È un criterio semplice, e per la mappa basta. Due misure dello stesso ambiente si confrontano allo stesso modo. Nella domanda iniziale 1,4 s e 1,7 s possono essere entrambe corrette, se le incertezze sono di 0,15 s o più, ed è proprio quello che le misure ripetute permettono di stabilire.</p>
+
+<h3>L'assorbimento della classe</h3>
+<p>Con l'aula piena e l'aula vuota la formula inversa dà l'area di assorbimento della classe, \(A_{\text{classe}}=0{,}16\,V\left(\frac1{T_{\text{piena}}}-\frac1{T_{\text{vuota}}}\right)\), e divisa per il numero degli studenti l'assorbimento di una persona seduta. È una misura che piace molto, ma va trattata con cura. Le due misure hanno incertezze del 5-10%, e la differenza dei reciproci le amplifica. Se i due tempi sono vicini, il risultato può avere un'incertezza del 50% e oltre, e va scritto così.</p>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Protocollo per la mappa acustica</span>
+<ol>
+<li>Ruoli nel gruppo. Chi scoppia: … Chi registra: … Chi misura la stanza: … Chi scrive: … </li>
+<li>L'ambiente: … Lunghezza … m, larghezza … m, altezza … m. Volume \(V=\) … m³. Superficie totale \(S=\) … m². <span class="spazio"></span></li>
+<li>Le superfici. Stimate l'area di ogni tipo di superficie.
+<div class="tabella"><table class="dati">
+<tr><th>superficie</th><th>materiale</th><th>area (m²)</th></tr>
+<tr><td>pavimento</td><td></td><td></td></tr>
+<tr><td>soffitto</td><td></td><td></td></tr>
+<tr><td>pareti</td><td></td><td></td></tr>
+<tr><td>vetri</td><td></td><td></td></tr>
+<tr><td>altro</td><td></td><td></td></tr>
+</table></div></li>
+<li>Le misure. Il palloncino scoppia a un metro e mezzo d'altezza, lontano dalle pareti. Il telefono registra a due o tre metri, in due posizioni diverse. Durante e dopo lo scoppio, silenzio fino alla fine del suono.
+<div class="tabella"><table class="dati">
+<tr><th>scoppio</th><th>ora</th><th>posizione del telefono</th><th>tratto usato (dB)</th><th>pendenza (dB/s)</th><th>\(T_{60}\) (s)</th></tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>Media … s, semidispersione … s. Risultato \(T_{60}=(\) … \(\pm\) … \()\) s. Incertezza relativa … %. <span class="spazio"></span></li>
+<li>Dalla misura dell'aula vuota, l'assorbimento medio è \(\bar\alpha=\) … con un'incertezza di circa … %. <span class="spazio"></span></li>
+<li>Previsione di Sabine per il vostro ambiente con questo \(\bar\alpha\): … s, con un'incertezza di circa … s. La previsione e la misura sono compatibili? <span class="spazio"></span><span class="spazio"></span></li>
+<li>Se non sono compatibili, quale ipotesi del modello vi sembra meno adatta al vostro ambiente? <span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Una misura sola.</b> Il gruppo torna con uno scoppio ben riuscito e non vuole farne altri. Senza ripetizioni non c'è incertezza, e senza incertezza non c'è confronto. Il protocollo chiede tre scoppi, e conviene controllare prima che il gruppo lasci l'ambiente.</li>
+<li><b>Troppe cifre.</b> «\(T_{60}=1{,}1166\) s» con un'incertezza di 0,07 s. Si fa arrotondare l'incertezza a una cifra e la media alla stessa posizione decimale.</li>
+<li><b>Precisione nel posto sbagliato.</b> Misure delle pareti al millimetro e assorbimento scelto a caso. La proposizione sugli errori relativi mostra che l'incertezza su \(\bar\alpha\) domina, e il gruppo capisce dove investire il tempo.</li>
+<li><b>Previsione e misura che «devono» coincidere.</b> Uno scarto del 10% fra previsione e misura non vuol dire che qualcuno abbia sbagliato. Si chiede sempre se gli intervalli si sovrappongono.</li>
+<li><b>Tarare e verificare sullo stesso ambiente.</b> Se \(\bar\alpha\) si ricava dal corridoio e poi si usa per prevedere il corridoio, la previsione coincide con la misura per costruzione. Va detto esplicitamente, perché è un errore di metodo che compare anche nelle relazioni degli adulti.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Tre scoppi in un'aula danno 0,84 s, 0,91 s e 0,88 s. Scrivete il risultato con la sua incertezza, assoluta e relativa.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La media è \(2{,}63/3\approx0{,}877\) s, la semidispersione \((0{,}91-0{,}84)/2=0{,}035\) s. Arrotondando l'incertezza a una cifra, \(T_{60}=(0{,}88\pm0{,}04)\) s, con un'incertezza relativa di circa \(0{,}04/0{,}88\approx5\%\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Un'aula di \(8\times6\times3\) m è misurata con un errore massimo di 2 cm su ogni dimensione. Qual è l'errore relativo massimo sul volume, a meno dei termini di secondo ordine? Quale dimensione pesa di più, e perché?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Gli errori relativi sono \(0{,}02/8=0{,}25\%\), \(0{,}02/6\approx0{,}33\%\) e \(0{,}02/3\approx0{,}67\%\), e il volume, prodotto delle tre, ha un errore relativo di circa \(1{,}25\%\). Pesa di più l'altezza, perché a parità di errore assoluto è la dimensione più piccola.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che se \(x\) e \(y\) hanno errori relativi al più \(a\) e \(b\), il prodotto ha errore relativo al più \(a+b+ab\). Con \(a=5\%\) e \(b=3\%\), di quanto il valore esatto supera la stima \(a+b\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si scrivono i valori veri come \(x(1+s)\) e \(y(1+t)\), con \(|s|\le a\) e \(|t|\le b\). Il prodotto è \(xy(1+s+t+st)\), e per la disuguaglianza triangolare \(|s+t+st|\le|s|+|t|+|s||t|\le a+b+ab\). Con \(a=0{,}05\) e \(b=0{,}03\) il massimo è \(0{,}0815\), cioè 8,15% contro l'8% della stima. Il termine \(ab\) conta per lo 0,15%, trascurabile rispetto alle incertezze in gioco.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">modello</span>
+<p>L'aula A, di \(8\times6\times3\) m, ha \(T_{60}=(1{,}10\pm0{,}07)\) s. L'aula B, con gli stessi materiali, misura \(10\times7\times3{,}5\) m. Prevedete il riverbero di B con la sua incertezza. Se in B si misura \((1{,}18\pm0{,}05)\) s, previsione e misura sono compatibili? I valori sono di esempio.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Da A, \(\bar\alpha=0{,}16\cdot144/(180\cdot1{,}10)\approx0{,}116\), con un errore relativo di circa \(6\%+1{,}25\%+1{,}25\%\approx8\%\). Per B, \(V=245\) m³ e \(S=2(70+35+24{,}5)=259\) m², quindi \(T_{60}\approx0{,}16\cdot245/(0{,}116\cdot259)\approx1{,}30\) s. Aggiungendo il 2-3% della geometria di B l'errore relativo è circa il 10%, cioè \(\pm0{,}13\) s. Gli intervalli \([1{,}17;\,1{,}43]\) e \([1{,}13;\,1{,}23]\) si sovrappongono, quindi previsione e misura sono compatibili, anche se la misura sta nella parte bassa dell'intervallo previsto.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Una palestra di \(30\times18\times8\) m ha \(T_{60}=2{,}4\) s. Che cosa prevedeva Sabine con \(\bar\alpha=0{,}1\)? Qual è l'assorbimento medio ricavato dalla misura? Proponete una spiegazione della differenza. I valori sono di esempio.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(V=4320\) m³, \(S=2(540+240+144)=1848\) m². Con \(\bar\alpha=0{,}1\) Sabine prevede \(0{,}16\cdot4320/184{,}8\approx3{,}74\) s. Dalla misura \(\bar\alpha=0{,}16\cdot4320/(1848\cdot2{,}4)\approx0{,}156\). La palestra assorbe più di quanto supposto, e le spiegazioni possibili sono gli attrezzi, i materassi, le grandi vetrate, e il fatto che 0,1 era una stima e non una misura.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">argomentazione</span>
+<p>Ad aula vuota si misura \((1{,}30\pm0{,}08)\) s, ad aula piena \((1{,}20\pm0{,}08)\) s, con 24 studenti in un'aula di 144 m³. Calcolate l'assorbimento di uno studente e discutete quanto ci si può fidare del risultato.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(A_{\text{classe}}=0{,}16\cdot144\left(\frac1{1{,}20}-\frac1{1{,}30}\right)\approx23{,}04\cdot0{,}0641\approx1{,}48\) m², cioè circa 0,06 m² a studente. Ma con le incertezze date il tempo ad aula piena potrebbe essere 1,28 s e quello ad aula vuota 1,22 s, e allora la differenza dei reciproci sarebbe negativa. Il risultato è compatibile con zero, e l'unica conclusione onesta è che con queste misure l'assorbimento della classe non si riesce a stimare. Servono più scoppi, oppure una differenza fra i due tempi più grande dell'incertezza.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">problema aperto</span>
+<p>Due gruppi misurano lo stesso corridoio e trovano 1,4 s e 1,7 s. Progettate un piccolo esperimento per capire se la differenza dipende dalla posizione del telefono, dalla posizione del palloncino o dall'analisi.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si cambia una cosa alla volta. Si fanno tre scoppi con palloncino e telefono fissi, e la dispersione misura la ripetibilità. Si sposta solo il telefono, poi solo il palloncino, ogni volta con tre scoppi. Infine si fa analizzare la stessa registrazione ai due gruppi, e la differenza misura l'effetto della scelta del tratto di regressione. In un corridoio lungo ci si aspetta che la posizione lungo il corridoio conti, perché il suono non è distribuito in modo uniforme. Se le differenze fra le posizioni superano la dispersione delle ripetizioni, nella mappa il corridoio va descritto con più di un numero.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di fisica può introdurre la deviazione standard e confrontarla con la semidispersione sui dati della classe. Il collega di tecnologia o di disegno può fornire la pianta della scuola, che servirà nell'incontro 7, e controllare con la classe le aree delle superfici.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<p>Il protocollo stampato, uno per gruppo. Palloncini (almeno tre per ambiente, più tre per l'aula piena e tre per l'aula vuota), uno smartphone per gruppo, metri a nastro, la pianta della scuola. Chiedete per tempo il permesso di usare la palestra e le scale, avvisate i colleghi delle aule vicine e verificate che nessuno sia allergico al lattice.</p>
+<div class="materiali">
+<a href="#/lab/riverbero"><span class="ico">♪</span><span>Laboratorio «Riverbero»<small>analisi delle registrazioni, Sabine</small></span></a>
+<a href="#/p/valutare"><span class="ico">↗</span><span>Valutare<small>la griglia comune e gli indicatori dell'Anno III</small></span></a>
+</div>
+</section>

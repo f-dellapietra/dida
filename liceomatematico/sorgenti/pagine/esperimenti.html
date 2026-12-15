@@ -1,0 +1,345 @@
+<!--
+titolo: Esperimenti
+-->
+<p class="lead">I protocolli degli esperimenti del modulo, uno per sezione, con il materiale, la procedura, i dati che ci si aspetta e gli inconvenienti più comuni.</p>
+<p>Quasi tutti usano uno smartphone con l'app gratuita <em>phyphox</em> e oggetti che costano poco. I numeri indicati sono calcolati o tratti dalle schede del progetto, e vanno sostituiti con quelli dei vostri oggetti. Nessuno di questi esperimenti è stato ancora provato in una classe, quindi vi conviene provare ognuno a casa prima di portarlo in aula.</p>
+
+<section>
+<h2>Procurarsi la corda</h2>
+<p>Per l'Anno I serve una corda di cui si possa cambiare la parte che vibra. Va bene un monocordo costruito a mano, un sonometro del laboratorio di fisica oppure una chitarra.</p>
+<h3>Il monocordo</h3>
+<ul>
+<li>un'asse di legno di circa 1,2 m, oppure un ripiano di libreria;</li>
+<li>una corda sottile e due viti a occhiello, o una chiavetta da chitarra, per tenderla;</li>
+<li>due ponticelli fissi (due listelli a sezione triangolare) e uno mobile;</li>
+<li>un metro adesivo, da incollare sotto la corda.</li>
+</ul>
+<p>La spesa è di 30-50 euro. La corda deve essere sottile. Va bene il cantino di una chitarra, d'acciaio da 0,23-0,30 mm o di nylon, che dà 60-65 cm di corda vibrante. Per avere un metro intero si usa filo armonico d'acciaio da 0,25-0,30 mm. Le corde gravi rivestite non vanno bene, perché per suonare a queste frequenze su queste lunghezze chiederebbero una tensione di 15-40 kg e si romperebbero. Se la scuola ha un laboratorio di fisica, chiedete prima lì, perché spesso un sonometro c'è già.</p>
+<div class="nota"><span class="tit">Sicurezza</span>
+Una corda d'acciaio tesa può spezzarsi e frustare. Chi accorda tiene il viso lontano e porta occhiali di protezione, e nessuno supera la tensione indicata sulla confezione della corda.</div>
+<h3>La chitarra</h3>
+<p>Si usa una corda sola, la più sottile, e la si accorcia premendo dietro un tasto. La lunghezza intera \(L_0\) è la distanza fra il capotasto e il ponticello, di solito circa 65 cm; le altre si misurano dal tasto premuto al ponticello. I tasti però sono disposti secondo il temperamento equabile, e dietro il tasto \(n\) la parte che vibra è \(2^{-n/12}\) della corda intera. La tabella dice quale tasto usare per ogni frazione e di quanto sbaglia.</p>
+<div class="tabella"><table class="dati">
+<tr><th>frazione della corda</th><th>\(\frac12\)</th><th>\(\frac23\)</th><th>\(\frac34\)</th><th>\(\frac45\)</th><th>\(\frac35\)</th><th>\(\frac89\)</th><th>\(\frac56\)</th></tr>
+<tr><td>tasto</td><td>12</td><td>7</td><td>5</td><td>4</td><td>9</td><td>2</td><td>3</td></tr>
+<tr><td>scarto della lunghezza</td><td>0</td><td>+0,11%</td><td>−0,11%</td><td>−0,79%</td><td>−0,90%</td><td>+0,23%</td><td>+0,91%</td></tr>
+</table></div>
+<p>Gli scarti restano sotto l'1%, cioè dentro l'errore di misura. Anche questo si può raccontare alla classe, perché la chitarra è uno strumento «temperato». Per la scala pitagorica si usano Re al tasto 2, Mi al 4, Fa al 5, Sol al 7, La al 9, Si all'11 e il Do dell'ottava al 12. Gli scarti stanno fra −0,1% e +0,6%, e la sezione 9 della <a href="anno1/suoni-anno1.html#s9" target="_blank" rel="noopener">pagina dei suoni dell'Anno I</a> li calcola per la vostra corda.</p>
+<p>Con una sola chitarra il modulo si svolge per intero. Due corde vicine accordate sulla stessa nota fanno da bicordo, una intera e l'altra accorciata, e si sentono due note insieme. Il prodotto finale cambia un poco. I tasti sono fissi, e la chitarra non si può tarare sulla scala pitagorica, quindi la tavola delle note riceve una colonna in più, con la lunghezza al tasto più vicino e lo scarto. La domanda per la presentazione diventa «di quanto sbaglia la chitarra, e perché nessuno se ne accorge?». Chi vuole le posizioni pitagoriche vere appoggia sotto la corda un nastro di carta graduato e usa una matita come ponticello mobile.</p>
+<p class="mini">Si usa in <a href="#/u/a1-1">Anno I, incontro 1</a>, <a href="#/u/a1-2">incontro 2</a> e <a href="#/u/a1-7">incontro 7</a>.</p>
+</section>
+
+<section>
+<h2>Il monocordo e phyphox</h2>
+<p>Lo scopo è misurare la frequenza della corda per diverse lunghezze della parte che vibra, e scoprire che il prodotto \(L\cdot f\) resta costante.</p>
+<h3>Preparazione</h3>
+<p>Misurate la lunghezza vibrante della corda intera, \(L_0\), e accordatela su una nota comoda \(f_0\), con una tensione di 2-4 kg. Con un metro di filo armonico va bene il Do grave, circa 131 Hz; è il caso usato negli esempi della scheda A. Con i 60-65 cm di una corda di chitarra conviene salire al Sol, circa 196 Hz, così la corda resta tesa e il telefono misura meglio. Con un'altra corda si lavora sulle frazioni di \(L_0\) e i numeri cambiano in proporzione.</p>
+<p>Prima di misurare la corda si controllano i telefoni. La pagina dei suoni dell'Anno I, sezione 1 con \(f_0=440\Hz\), fa sentire un La a 440 Hz, e ogni gruppo verifica che il proprio telefono legga 440.</p>
+<h3>Procedura</h3>
+<ol>
+<li>In <em>phyphox</em> aprite «Autocorrelazione audio», che dà direttamente la frequenza, oppure «Spettro audio», dove si legge il primo picco a sinistra. In questo secondo caso scegliete nelle impostazioni il numero massimo di campioni, altrimenti la lettura procede a salti di parecchi hertz.</li>
+<li>Mettete il ponticello a \(L_0\), \(\frac45L_0\), \(\frac34L_0\), \(\frac23L_0\), \(\frac35L_0\), \(\frac12L_0\). Con \(L_0=100\) cm sono 100, 80, 75, 66,7, 60 e 50 cm.</li>
+<li>Pizzicate a circa un quarto della parte che vibra, misurate tre volte e fate la media.</li>
+<li>Compilate la tabella con \(L\), \(f\) e \(L\cdot f\) e disegnate il grafico dei punti \((L,f)\).</li>
+</ol>
+<p>Con una corda sola la classe non misura tutta insieme. Conviene lavorare a stazioni, a rotazione. Alla corda un gruppo misura sei lunghezze, alla cassa un altro misura le stesse frazioni suonate dalla pagina dei suoni, al banco un terzo compila tabella e grafico.</p>
+<h3>Dati attesi</h3>
+<p>Con \(f_0=131\Hz\) le frequenze sono circa 164, 174, 196, 218 e 262 Hz, cioè \(f_0\) moltiplicata per \(\frac54\), \(\frac43\), \(\frac32\), \(\frac53\) e 2. Con \(L_0=100\) cm i prodotti \(L\cdot f\) cadono fra 13 000 e 13 200 cm·Hz, con scarti dell'1-2%. Il grafico è un ramo d'iperbole, e la costanza del prodotto dice \(f=k/L\).</p>
+<p>Lo scarto dei prodotti va annotato, perché è l'ordine di grandezza dell'errore di misura e servirà all'<a href="#/u/a1-5">incontro 5</a>. Il comma pitagorico vale l'1,36%, quindi queste misure non lo vedrebbero. In quell'incontro si discute proprio questo. Una misura migliore vedrebbe il comma, ma nessuna misura può escludere tutti i numeri di quinte, e lo fa soltanto la dimostrazione.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il telefono legge un armonico.</b> La frequenza risulta doppia o tripla. Controllate che il picco scelto sia il primo a sinistra.</li>
+<li><b>Il ponticello mobile preme sulla corda.</b> Ne cambia la tensione. Deve solo toccare la corda.</li>
+<li><b>Le corde d'acciaio spesse sono rigide.</b> Nei tratti corti danno note un po' più acute del previsto.</li>
+<li><b>Il rumore dell'aula.</b> Disturba la misura. Si misura un gruppo alla volta, o in corridoio.</li>
+</ul></div>
+<p class="mini">Si usa in <a href="#/u/a1-2">Anno I, incontro 2</a>, e per la taratura in <a href="#/u/a1-7">incontro 7</a>.</p>
+</section>
+
+<section>
+<h2>Pesi e tensione</h2>
+<p>Lo scopo è mettere alla prova la leggenda del fabbro di Pitagora. Con pesi in rapporto 2:1 non si ottiene l'ottava. Nell'Anno III lo stesso montaggio dà la legge di Mersenne con un grafico logaritmico.</p>
+<h3>Materiali</h3>
+<ul>
+<li>il monocordo, con un'estremità libera della corda che scende oltre il bordo del tavolo passando su una carrucola o su un bordo liscio e arrotondato;</li>
+<li>due bottiglie di plastica da 2 litri con un gancio, acqua e una bilancia da cucina;</li>
+<li>uno smartphone con <em>phyphox</em>.</li>
+</ul>
+<h3>Procedura</h3>
+<ol>
+<li>Fissate un ponticello in modo che la parte vibrante sia di circa 60 cm, con una corda d'acciaio sottile.</li>
+<li>Appendete 4 kg, cioè le due bottiglie piene, e misurate la frequenza.</li>
+<li>Dimezzate il peso, 2 kg, e misurate di nuovo. Poi provate con 1 kg.</li>
+<li>Per l'Anno III misurate la frequenza per almeno sei pesi diversi.</li>
+</ol>
+<h3>Dati attesi</h3>
+<p>Con una corda d'acciaio da 0,25 mm e 60 cm vibranti si ottengono circa 262, 185 e 131 Hz per 4, 2 e 1 kg. Dimezzando il peso la frequenza si divide per circa \(\sqrt2\approx1{,}41\), non per 2. Con un quarto del peso si divide per 2 e si sente l'ottava. Quindi \(f\) è proporzionale a \(\sqrt P\), e per un'ottava servono pesi in rapporto 4:1, come scrisse Vincenzo Galilei nel 1589. È un caso della legge di Mersenne,</p>
+\[ f=\frac{1}{2L}\sqrt{\frac{\tau}{\mu}}, \]
+<p>dove \(\tau\) è la tensione della corda, qui il peso appeso \(P\), e \(\mu\) la massa per unità di lunghezza. Nel grafico di \(\log f\) contro \(\log P\) i punti stanno su una retta di pendenza vicina a \(\frac12\).</p>
+<div class="nota"><span class="tit">Sicurezza</span>
+Un cuscino o uno straccio sotto le bottiglie, piedi lontani, gancio ben chiuso. Nessuno avvicina il viso alla corda tesa.</div>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Pesi troppo piccoli.</b> Sotto 1 kg la corda vibra male e la nota è troppo grave per il microfono del telefono.</li>
+<li><b>Pesi troppo grandi.</b> Una corda sottile si rompe. Restate entro la tensione nominale scritta sulla confezione, di solito qualche chilogrammo.</li>
+<li><b>Attrito sulla carrucola.</b> Falsa la tensione. Meglio un bordo liscio e lubrificato.</li>
+</ul></div>
+<p>Se manca il materiale, il fabbro si fa anche con i soli conti e con la sezione 6 della <a href="anno1/suoni-anno1.html#s6" target="_blank" rel="noopener">pagina dei suoni</a>, che fa sentire che cosa danno davvero corde tese da quei pesi.</p>
+<p class="mini">Si usa nell'opzione <a href="#/u/a1-fabbro">Il fabbro di Pitagora</a> dell'Anno I e nell'opzione <a href="#/u/a3-mersenne">Mersenne misurata</a> dell'Anno III.</p>
+</section>
+
+<section>
+<h2>Tubi sonori</h2>
+<p>Lo scopo è ricavare da una retta la velocità del suono. Si misurano le frequenze di tubi di lunghezze diverse e si disegna \(1/f\) contro la lunghezza \(L\).</p>
+<h3>Materiali</h3>
+<ul>
+<li>cinque o sei tubi di PVC dello stesso diametro, oppure di cartone rigido, lunghi da 20 a 100 cm, e un seghetto;</li>
+<li>un metro, uno smartphone con <em>phyphox</em> («Spettro audio»);</li>
+<li>un foglio di calcolo, oppure il <a href="#/lab/retta">laboratorio della retta</a>.</li>
+</ul>
+<h3>Procedura</h3>
+<ol>
+<li>Misurate al millimetro la lunghezza e il raggio interno di ogni tubo.</li>
+<li>Percuotete un'estremità con il palmo e leggete il primo picco dello spettro. Tre misure per tubo, poi la media.</li>
+<li>Tenete sempre lo stesso modo di percuotere, con la mano che resta sull'estremità oppure che si stacca subito, perché il modello cambia.</li>
+<li>Compilate la tabella con \(L\), \(f\) e \(1/f\) e disegnate \(1/f\) contro \(L\). Tracciate la retta di regressione.</li>
+</ol>
+<h3>Il modello</h3>
+<p>Un tubo aperto ai due capi ha frequenze \(f_n=n\,c/(2L_{\text{eff}})\). Un tubo chiuso a un'estremità, per esempio dalla mano, ha \(f_n=(2n-1)\,c/(4L_{\text{eff}})\). La lunghezza efficace supera quella vera di \(0{,}61\,R\) per ogni estremità aperta, dove \(R\) è il raggio, quindi \(L_{\text{eff}}=L+1{,}22\,R\) per il tubo aperto e \(L_{\text{eff}}=L+0{,}61\,R\) per quello chiuso. Per la fondamentale risulta</p>
+\[ \text{tubo chiuso: } \frac1f=\frac4c\,L+\frac{2{,}44\,R}{c},\qquad \text{tubo aperto: } \frac1f=\frac2c\,L+\frac{2{,}44\,R}{c}. \]
+<p>In entrambi i casi \(1/f\) è una funzione affine di \(L\). Dalla pendenza si ricava \(c\), dall'intercetta la correzione d'estremità. La pendenza dice anche quale dei due modelli descrive le vostre misure, perché nel tubo chiuso è doppia.</p>
+<h3>Dati attesi</h3>
+<p>Con \(c=343\) m/s e tubi di 2 cm di raggio:</p>
+<div class="tabella"><table class="dati">
+<tr><th>\(L\) (cm)</th><th>20</th><th>40</th><th>60</th><th>80</th><th>100</th></tr>
+<tr><td>tubo chiuso, \(f\) (Hz)</td><td>404</td><td>208</td><td>140</td><td>106</td><td>85</td></tr>
+<tr><td>tubo aperto, \(f\) (Hz)</td><td>764</td><td>404</td><td>275</td><td>208</td><td>167</td></tr>
+</table></div>
+<p>La pendenza attesa è circa 11,7 ms per metro nel tubo chiuso e 5,8 ms per metro in quello aperto, e da entrambe torna \(c\approx343\) m/s.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il telefono legge un armonico.</b> Un punto esce dalla retta con un valore circa doppio o triplo. Controllate il primo picco.</li>
+<li><b>Tubi di diametro diverso.</b> La correzione d'estremità cambia da un tubo all'altro e i punti si disperdono. Tagliate tutti i tubi dallo stesso pezzo.</li>
+<li><b>Modi di percuotere diversi.</b> Mescolano i due modelli nello stesso grafico.</li>
+<li><b>Tubi lunghi e note gravi.</b> Sotto i 100 Hz il microfono del telefono fatica. Se serve, accorciate i tubi più lunghi.</li>
+</ul></div>
+<p>Due varianti. La velocità del suono si misura anche con il «Cronometro acustico» di <em>phyphox</em> su due telefoni lontani, e si dimostra che i tempi di reazione si cancellano. Per l'Anno III si progetta un flauto di Pan, calcolando le lunghezze con \(L=c/(4f)-0{,}61\,R\) prima di tagliare, poi lo si misura e si corregge.</p>
+<p class="mini">Si usa in <a href="#/u/a2-6">Anno II, incontro 6</a> e nell'opzione <a href="#/u/a3-xilofono">Barre e tubi</a> dell'Anno III.</p>
+</section>
+
+<section>
+<h2>Il palloncino e il riverbero</h2>
+<p>Lo scopo è misurare quanto a lungo un suono resta in un ambiente dopo che la sorgente si è spenta, e confrontare la misura con la previsione della formula di Sabine.</p>
+<h3>Materiali</h3>
+<ul>
+<li>palloncini e uno spillo;</li>
+<li>uno smartphone che registri il livello sonoro in decibel nel tempo (<em>phyphox</em>);</li>
+<li>un metro a nastro per le misure della stanza;</li>
+<li>un foglio di calcolo, oppure il <a href="#/lab/riverbero">laboratorio del riverbero</a>.</li>
+</ul>
+<h3>Procedura</h3>
+<ol>
+<li>Chiudete porte e finestre e chiedete silenzio. Il telefono resta fermo in un punto della stanza, lontano dalle pareti.</li>
+<li>Fate partire la registrazione, avvisate la classe e scoppiate il palloncino a qualche metro dal telefono.</li>
+<li>Ripetete tre volte, poi rifate tutto in altri ambienti, come il corridoio, la palestra e la tromba delle scale.</li>
+<li>Sul grafico del livello contro il tempo scegliete il tratto in cui il livello scende, sopra il rumore di fondo. Tracciate la retta di regressione e leggete la pendenza \(m\), in decibel al secondo, che è negativa.</li>
+<li>Il tempo di riverbero, cioè il tempo in cui il livello cala di 60 dB, è \(T_{60}=-60/m\).</li>
+<li>Misurate le tre dimensioni della stanza e calcolate volume \(V\) e superficie \(S\).</li>
+</ol>
+<h3>Il modello e i dati attesi</h3>
+<p>A ogni riflessione l'energia del suono si moltiplica per lo stesso numero minore di 1, quindi cala in modo esponenziale nel tempo. In decibel, che sono logaritmi, l'esponenziale diventa una retta. Se l'energia si riduce di un fattore \(e\) in un tempo \(\theta\), il livello cala di 60 dB in \(6\ln10\cdot\theta\approx13{,}8\,\theta\). Un esempio di lettura: se il suono cala di 20 dB in 0,114 s, il tempo di riverbero è \(T_{60}\approx0{,}34\) s.</p>
+<p>La formula di Sabine prevede \(T_{60}\approx0{,}16\,V/(\alpha S)\), con \(V\) in m³, \(S\) in m² e \(\alpha\) coefficiente medio di assorbimento di pareti, pavimento e soffitto. Un'aula di 8 × 6 × 3 m ha \(V=144\) m³ e \(S=180\) m². Con \(\alpha=0{,}1\) la formula dà circa 1,3 s. Si può anche invertire la formula. Dal tempo misurato si ricava \(\alpha\), e confrontando l'aula vuota con l'aula piena si stima l'assorbimento «di uno studente». Dalla formula ci si aspetta un riverbero più lungo negli ambienti grandi e con pareti dure.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il microfono del telefono non è tarato.</b> I decibel assoluti non sono affidabili. Per il tempo di riverbero servono solo differenze di livello, e quelle vanno bene.</li>
+<li><b>Il picco dello scoppio.</b> Può saturare il microfono. La retta si traccia sulla discesa, dopo il picco.</li>
+<li><b>Il rumore di fondo.</b> La discesa finisce nel rumore. Si usa solo il tratto ben sopra il fondo, almeno una ventina di decibel.</li>
+<li><b>Lo scoppio vicino alle orecchie.</b> Avvisate sempre prima, e scoppiate il palloncino lontano dalle persone.</li>
+</ul></div>
+<p class="mini">Si usa in <a href="#/u/a3-2">Anno III, incontro 2</a>, <a href="#/u/a3-3">incontro 3</a> e <a href="#/u/a3-6">incontro 6</a>, per la mappa acustica della scuola.</p>
+</section>
+
+<section>
+<h2>Il fonometro dello smartphone</h2>
+<p>Lo scopo è verificare tre regole dei decibel. Raddoppiare l'ampiezza alza il livello di circa 6 dB, raddoppiare la potenza di circa 3 dB, raddoppiare la distanza all'aperto lo abbassa di circa 6 dB.</p>
+<h3>Materiali</h3>
+<ul>
+<li>uno smartphone con un fonometro, per esempio quello di <em>phyphox</em> oppure l'app Openoise;</li>
+<li>un computer, una o due casse, un programma che generi un tono o un rumore;</li>
+<li>un metro a nastro e, per l'ultima prova, un cortile.</li>
+</ul>
+<h3>Procedura</h3>
+<ol>
+<li><em>L'ampiezza.</em> Con il telefono fermo davanti alla cassa si misura il livello di un tono. Poi si raddoppia l'ampiezza nel programma, lasciando fermo il volume del computer, e si misura di nuovo.</li>
+<li><em>Due casse.</em> Si misura il livello di una cassa sola, poi di due casse che emettono due rumori diversi. Infine le due casse emettono lo stesso segnale, e si misura in vari punti.</li>
+<li><em>La distanza.</em> All'aperto si misura il livello a 1, 2, 4 e 8 m dalla cassa e si disegna il livello contro il logaritmo della distanza.</li>
+</ol>
+<h3>Dati attesi</h3>
+<p>Il livello è \(L=10\log_{10}(I/I_0)=20\log_{10}(p/p_0)\). Raddoppiare l'ampiezza della pressione dà \(20\log_{10}2\approx6{,}0\) dB, raddoppiare la potenza \(10\log_{10}2\approx3{,}0\) dB. Due casse con rumori indipendenti sommano le potenze e danno circa +3 dB. Con lo stesso segnale le onde interferiscono, e si arriva fino a +6 dB dove sono in fase e quasi al silenzio dove si cancellano. All'aperto l'intensità segue l'inverso del quadrato della distanza, e il grafico è una retta di pendenza −20 dB per ogni fattore 10 della distanza, cioè −6 dB per ogni raddoppio.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il microfono non è tarato.</b> Si lavora solo con differenze di livello.</li>
+<li><b>La prova delle due casse senza dire quale segnale si usa.</b> Con lo stesso segnale il risultato cambia da un punto all'altro. Il protocollo deve dire quale segnale e dove si misura, e il confronto fra i due casi è un esperimento a sé.</li>
+<li><b>La distanza misurata in aula.</b> Le riflessioni sulle pareti guastano l'inverso del quadrato. Per questa prova serve l'aperto.</li>
+<li><b>Il telefono che si sposta o viene coperto da una mano.</b> Lo si appoggia su un supporto e non lo si tocca durante la misura.</li>
+</ul></div>
+<p class="mini">Si usa in <a href="#/u/a3-1">Anno III, incontro 1</a>; i conti si possono rifare nel <a href="#/lab/decibel">laboratorio dei decibel</a>.</p>
+</section>
+
+<section>
+<h2>La corda pizzicata allo spettro</h2>
+<p>Lo scopo è vedere che il punto in cui si pizzica decide quali armoniche ci sono. Pizzicando a \(\frac1k\) della lunghezza mancano le armoniche multiple di \(k\).</p>
+<h3>Materiali</h3>
+<p>Una chitarra o il monocordo, uno smartphone con <em>phyphox</em> («Spettro audio», con il massimo dei campioni), un metro e un pennarello cancellabile o un'etichetta per segnare i punti.</p>
+<h3>Procedura</h3>
+<ol>
+<li>Misurate la lunghezza vibrante \(L\) di una corda e segnate i punti a \(L/2\), \(L/3\) e \(L/4\) dal capotasto. Sulla chitarra cadono sopra il tasto 12, il tasto 7 e il tasto 5.</li>
+<li>Prima di ogni prova la classe scrive quali armoniche si aspetta di non vedere.</li>
+<li>Pizzicate in ciascun punto con un plettro o con l'unghia, con il telefono vicino alla buca, e fotografate lo spettro.</li>
+<li>Per confronto pizzicate vicino al ponticello e poi al centro, e riportate in un grafico logaritmico le ampiezze dei picchi contro il loro numero d'ordine.</li>
+</ol>
+<h3>Il modello e i dati attesi</h3>
+<p>Pizzicando nel punto \(pL\), l'ampiezza dell'armonica \(n\) è proporzionale a \(\sin(n\pi p)/n^2\). La tabella riporta i valori relativi alla prima armonica.</p>
+<div class="tabella"><table class="dati">
+<tr><th>armonica \(n\)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><td>pizzico a \(L/2\)</td><td>1</td><td>0</td><td>0,11</td><td>0</td><td>0,04</td><td>0</td></tr>
+<tr><td>pizzico a \(L/3\)</td><td>1</td><td>0,25</td><td>0</td><td>0,06</td><td>0,04</td><td>0</td></tr>
+<tr><td>pizzico a \(L/4\)</td><td>1</td><td>0,35</td><td>0,11</td><td>0</td><td>0,04</td><td>0,04</td></tr>
+</table></div>
+<p>Allo spettro i buchi si riconoscono bene. Le ampiezze invece arrivano al telefono dopo essere passate per la cassa della chitarra e per la stanza, quindi i rapporti fra i picchi non coincidono con la tabella. Il modello prevede, nel grafico logaritmico, una pendenza di −2, il segno del fattore \(1/n^2\); con le misure ci si deve accontentare di una discesa simile.</p>
+<p>Il rovescio di questo esperimento è il dito sulla corda. Se invece di pizzicare a \(\frac1k\) si sfiora la corda in quel punto, senza premere, restano soltanto le armoniche multiple di \(k\).</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>L'armonica «mancante» si vede lo stesso, piccola.</b> Il dito o il plettro tocca un tratto di corda, non un punto. Conta che il picco sia molto più basso dei vicini.</li>
+<li><b>Le altre corde risuonano.</b> Aggiungono picchi estranei. Smorzatele con il palmo.</li>
+<li><b>Lo spettro procede a salti.</b> Aumentate il numero di campioni nelle impostazioni di <em>phyphox</em>.</li>
+</ul></div>
+<p class="mini">Si usa in <a href="#/u/a4-3">Anno IV, incontro 3</a> e, per lo spettro di uno strumento, in <a href="#/u/a4-2">incontro 2</a>. Il <a href="#/lab/pizzico">laboratorio della corda pizzicata</a> fa la stessa previsione con il suono.</p>
+</section>
+
+<section>
+<h2>Le figure di Chladni</h2>
+<p>Lo scopo è vedere i modi di vibrazione di una piastra. A certe frequenze il sale sparso sulla piastra si raccoglie lungo linee che non si muovono.</p>
+<h3>Materiali</h3>
+<ul>
+<li>una piastra quadrata di alluminio o d'acciaio, di 20-25 cm di lato e 0,5-1 mm di spessore, forata al centro;</li>
+<li>un vecchio altoparlante da almeno 10 W, oppure il vibratore meccanico del laboratorio di fisica, con un bullone che vi fissi la piastra;</li>
+<li>un amplificatore e un generatore di toni (<em>phyphox</em> o un sito web);</li>
+<li>sale fino o sabbia asciutta.</li>
+</ul>
+<p>La versione storica usa una piastra fissata al centro su un sostegno e un archetto di violino passato sul bordo. Piastra e generatore si possono condividere fra le scuole della rete, oppure si usano in Dipartimento.</p>
+<h3>Procedura</h3>
+<ol>
+<li>Spargete uno strato leggero di sale sulla piastra.</li>
+<li>Alzate piano la frequenza, da 100 a circa 3000 Hz. A certe frequenze il sale corre e si raccoglie su linee; fra una figura e l'altra resta fermo.</li>
+<li>Annotate le frequenze in cui compare una figura e fotografatela.</li>
+<li>Con l'archetto, toccate con un dito un punto del bordo, che diventa un nodo obbligato, e passate l'archetto in un altro punto. Spostando il dito cambiano le figure.</li>
+</ol>
+<h3>Che cosa si vede</h3>
+<p>La piastra vibra forte solo vicino alle sue frequenze proprie. In ogni modo ci sono linee nodali che restano ferme, e il sale, sbalzato via dalle zone che vibrano, si ferma lì. Più alta è la frequenza, più fitte sono le linee. Molte figure hanno le simmetrie del quadrato. Quando due modi hanno la stessa frequenza, come i due modi della tazza senza manico, si sovrappongono, e la figura può perdere alcune di quelle simmetrie.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il rumore.</b> Sopra i 1000 Hz la piastra è molto rumorosa. Avvisate, tenete il volume basso e salite piano.</li>
+<li><b>L'altoparlante si guasta.</b> Non superatene la potenza.</li>
+<li><b>Le figure restano confuse.</b> Il sale fine funziona meglio della sabbia grossa.</li>
+</ul></div>
+<p class="mini">Si usa in <a href="#/u/a4-6">Anno IV, incontro 6</a>. Il <a href="#/lab/chladni">laboratorio di Chladni</a> mostra le figure della piastra quadrata.</p>
+</section>
+
+<section>
+<h2>La tazza col manico</h2>
+<p>Colpita in punti diversi del bordo, una tazza col manico dà due note diverse. Senza manico ne darebbe una sola. Lo scopo è vedere che il manico rompe una simmetria, e che una frequenza «doppia» si divide in due.</p>
+<h3>Materiali</h3>
+<ul>
+<li>una tazza di ceramica col manico, vuota, meglio a pareti sottili;</li>
+<li>un cucchiaino di metallo o una matita per colpire;</li>
+<li>uno smartphone con <em>phyphox</em> («Spettro audio»);</li>
+<li>per la seconda parte una tazza o una ciotola senza manico, oppure un calice sottile, e un pezzetto di plastilina;</li>
+<li>un pennarello cancellabile per segnare sul bordo 0°, 22,5°, 45° e 90° dal manico.</li>
+</ul>
+<h3>Procedura</h3>
+<ol>
+<li>Tenete la tazza dal fondo, oppure appoggiatela su un panno. Chi la tiene per il bordo la smorza.</li>
+<li>Colpite leggermente il bordo a 90° dal manico e annotate la frequenza del picco principale, \(f_1\).</li>
+<li>Colpite a 45°. La nota è più acuta, \(f_2\). Sul manico e di fronte al manico torna \(f_1\), a 135° torna \(f_2\).</li>
+<li>Colpite a 22,5°. Nello spettro ci sono tutti e due i picchi, di altezza simile.</li>
+<li>Calcolate l'intervallo in cent, \(1200\log_2(f_2/f_1)\).</li>
+<li>Con la tazza senza manico si sente una nota sola. Attaccate sul bordo una pallina di plastilina e colpite accanto alla pallina e a 45° da essa; poi aggiungete plastilina.</li>
+<li>Mentre la tazza suona dopo un colpo a 90°, sfiorate il bordo con un dito a 45° e poi a 90°.</li>
+</ol>
+<h3>Dati attesi</h3>
+<p>Un esempio di tazza dà \(f_1\approx1650\) Hz e \(f_2\approx1850\) Hz, circa 198 cent, quasi un tono. Ogni tazza ha i suoi valori. Colpendo all'angolo \(\theta\) dal manico, il modo grave ha ampiezza proporzionale a \(|\cos2\theta|\) e quello acuto a \(|\sin2\theta|\). A 22,5° le due ampiezze valgono entrambe circa 0,71 del massimo, e si sentono le due note insieme. Non si sentono battimenti, perché 200 Hz di differenza sono troppi. I battimenti compaiono invece nel calice o nella tazza senza manico con poca plastilina, quando le due frequenze sono vicine. Aggiungendo plastilina le due note si allontanano. Sfiorando il bordo a 45° il suono continua, perché lì c'è un nodo; a 90° si spegne.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>Il suono muore subito.</b> La tazza è tenuta per il bordo, oppure è spessa o ha il fondo pesante. Provatene alcune a casa e scegliete quella che suona più a lungo.</li>
+<li><b>Lo spettro si riempie di picchi.</b> I colpi sono troppo forti ed eccitano modi più acuti. Bastano colpi leggeri e secchi.</li>
+<li><b>L'aula è rumorosa.</b> Avvicinate il telefono a 10-20 cm dal bordo.</li>
+</ul></div>
+<p class="mini">Bastano 5 minuti per la prima parte e 15 per tutto. Si usa in <a href="#/u/a4-6">Anno IV, incontro 6</a>, con il <a href="#/lab/tazza">laboratorio della tazza</a>.</p>
+</section>
+
+<section>
+<h2>I pendoli</h2>
+<p>Due esperimenti con spago e pesi. Nel primo due pendoli accoppiati si passano il moto, e lo scambio segue la stessa formula dei battimenti. Nel secondo quindici pendoli di lunghezze calcolate formano onde e figure e dopo un minuto tornano allineati.</p>
+<h3>Due pendoli accoppiati</h3>
+<ol>
+<li>Tendete uno spago orizzontale fra gli schienali di due sedie distanti circa un metro, non troppo teso.</li>
+<li>Appendete due pendoli di 50 cm, misurati dal punto di sospensione al centro del peso, con pesi uguali da almeno 100 g, a 30-40 cm l'uno dall'altro.</li>
+<li>Tenete fermo il secondo, spostate il primo di qualche centimetro perpendicolarmente allo spago e lasciatelo. Misurate il tempo \(t^*\) in cui il moto passa tutto al secondo pendolo.</li>
+<li>Spostate i due pendoli insieme dalla stessa parte e cronometrate 20 oscillazioni, da cui il periodo \(T_1\). Poi spostateli in versi opposti e misurate allo stesso modo \(T_2\), un po' più corto.</li>
+<li>Prevedete \(t^*=1/\bigl(2(f_2-f_1)\bigr)\), con \(f=1/T\), e confrontate con la misura.</li>
+</ol>
+<p>Con 50 cm il periodo in fase è circa 1,42 s, come quello di un pendolo semplice. Se \(T_2=1{,}39\) s, la differenza di frequenza è circa 0,0145 Hz e \(t^*\approx35\) s; il moto torna al primo pendolo dopo circa 69 s. I due periodi differiscono di pochi centesimi di secondo, quindi vanno misurati su 20 oscillazioni o con un video. La formula viene dalla prostaferesi. Il primo pendolo si muove come \(A\cos(\frac12\Delta\omega\,t)\cos(\bar\omega t)\), il secondo come \(A\sin(\frac12\Delta\omega\,t)\sin(\bar\omega t)\), e quando un'ampiezza è massima l'altra è nulla.</p>
+<h3>L'onda di pendoli</h3>
+<p>Il pendolo \(k\), con \(k=1,\dots,15\), compie \(51+k\) oscillazioni in 60 s. Il periodo è \(T_k=60/(51+k)\) s e la lunghezza, dal punto di sospensione al centro del peso, è \(L_k=g\,(T_k/2\pi)^2\) con \(g=9{,}81\) m/s².</p>
+<div class="tabella"><table class="dati">
+<tr><th>\(k\)</th><th>oscillazioni al minuto</th><th>\(T\) (s)</th><th>\(L\) (cm)</th><th>20 oscillazioni (s)</th></tr>
+<tr><td>1</td><td>52</td><td>1,1538</td><td>33,08</td><td>23,08</td></tr>
+<tr><td>2</td><td>53</td><td>1,1321</td><td>31,85</td><td>22,64</td></tr>
+<tr><td>3</td><td>54</td><td>1,1111</td><td>30,68</td><td>22,22</td></tr>
+<tr><td>4</td><td>55</td><td>1,0909</td><td>29,57</td><td>21,82</td></tr>
+<tr><td>5</td><td>56</td><td>1,0714</td><td>28,53</td><td>21,43</td></tr>
+<tr><td>6</td><td>57</td><td>1,0526</td><td>27,53</td><td>21,05</td></tr>
+<tr><td>7</td><td>58</td><td>1,0345</td><td>26,59</td><td>20,69</td></tr>
+<tr><td>8</td><td>59</td><td>1,0169</td><td>25,70</td><td>20,34</td></tr>
+<tr><td>9</td><td>60</td><td>1,0000</td><td>24,85</td><td>20,00</td></tr>
+<tr><td>10</td><td>61</td><td>0,9836</td><td>24,04</td><td>19,67</td></tr>
+<tr><td>11</td><td>62</td><td>0,9677</td><td>23,27</td><td>19,35</td></tr>
+<tr><td>12</td><td>63</td><td>0,9524</td><td>22,54</td><td>19,05</td></tr>
+<tr><td>13</td><td>64</td><td>0,9375</td><td>21,84</td><td>18,75</td></tr>
+<tr><td>14</td><td>65</td><td>0,9231</td><td>21,17</td><td>18,46</td></tr>
+<tr><td>15</td><td>66</td><td>0,9091</td><td>20,54</td><td>18,18</td></tr>
+</table></div>
+<p>Le lunghezze vanno regolate, non solo misurate. Un errore di circa un millimetro sposta un pendolo di un decimo di oscillazione dopo 60 s, perché un errore relativo sulla lunghezza dà un errore relativo metà sul periodo. Il telaio è un listello lungo circa un metro, sostenuto a 50-60 cm dal tavolo. Ogni peso, di 50-100 g, pende da due fili a V legati a 10-15 cm di distanza, così il pendolo oscilla in un piano solo; la lunghezza efficace è la distanza verticale dal listello al centro del peso. I fili si fissano a viti a occhiello o a mollette, per poterli allungare o accorciare di un millimetro. Ogni pendolo si tara cronometrando 20 oscillazioni e confrontando con l'ultima colonna, e uno scarto di 0,02-0,03 s va ancora bene. Si spostano tutti i pesi di 3 cm con un'assicella parallela alla fila e la si toglie di colpo. La prima costruzione richiede due o tre ore.</p>
+<p>A 15 s si vedono quattro gruppi, a 20 s tre, a 30 s due file alternate, a 40 s di nuovo tre, a 45 s quattro, e a 60 s una sola linea. All'istante \(t=60\,p/q\) s, con \(p/q\) ridotta, si formano \(q\) gruppi. Verso la fine del minuto le onde sembrano scorrere all'indietro, come le ruote dei carri nei film, ed è la stessa cosa che fa l'aliasing nel suono campionato.</p>
+<div class="attenzione"><span class="tit">Che cosa può andare storto</span>
+<ul>
+<li><b>I pendoli girano o fanno ellissi.</b> Allargate la V dei fili, oppure lasciate i pesi con più cura, senza spinte laterali.</li>
+<li><b>Lo scambio fra i pendoli accoppiati è lentissimo.</b> Lo spago è troppo teso. Allentatelo.</li>
+<li><b>Il moto si spegne prima di 60 s.</b> Servono pesi più pesanti e fili più sottili.</li>
+<li><b>A 60 s un pendolo stona.</b> Va ritarato.</li>
+<li><b>Il rilascio non è simultaneo.</b> Allenatevi a togliere l'assicella con un colpo secco verso il basso.</li>
+<li><b>L'ampiezza è troppo grande.</b> Con 5 cm invece di 3 il periodo dei pendoli corti si allunga troppo e l'allineamento finale si guasta.</li>
+</ul></div>
+<p>Il PDF sui pendoli contiene anche i pendoli di Barton, una dimostrazione della risonanza in cui un pendolo pesante mette in moto soprattutto il pendolo leggero lungo come lui.</p>
+<p class="mini">Si usano nell'opzione <a href="#/u/a4-pendoli">Pendoli accoppiati e onda di pendoli</a> dell'Anno IV, legata ai battimenti di <a href="#/u/a4-1">incontro 1</a>, con il <a href="#/lab/pendoli">laboratorio dell'onda di pendoli</a>.</p>
+</section>
+
+<section>
+<h2>Il catalogo dei 37 esperimenti</h2>
+<p>Oltre ai protocolli di questa pagina il progetto ha un catalogo di 37 esperimenti e dimostrazioni, da cui scegliere per arricchire un incontro, per una lezione aperta o per la mostra dell'Anno IV. Per ciascuno ci sono il materiale, che cosa si fa, che cosa succede e perché, la matematica che contiene e che cosa può andare storto, con una tabella finale per scegliere in fretta. Un secondo fascicolo raccoglie le schede complete della tazza, dei metronomi che si sincronizzano e dei pendoli.</p>
+<div class="materiali">
+<a href="pdf/catalogo-esperimenti.pdf"><span class="ico">PDF</span><span>Catalogo di esperimenti e dimostrazioni<small>37 voci, con bibliografia</small></span></a>
+<a href="pdf/esperimenti-tazza-metronomi-pendoli.pdf"><span class="ico">PDF</span><span>La tazza, i metronomi, i pendoli<small>schede complete, con i conti</small></span></a>
+</div>
+<p>Alcune voci si legano direttamente agli incontri.</p>
+<ul>
+<li><b>La bottiglia, soffiare o battere.</b> Aggiungendo acqua, la nota soffiata sale e quella battuta scende. Nel primo caso vibra l'aria, con \(f\) proporzionale a \(1/\sqrt V\); nel secondo il vetro, che trascina con sé l'acqua. Vicino all'opzione <a href="#/u/a3-xilofono">Barre e tubi</a>.</li>
+<li><b>La corda per saltare.</b> Girata sempre più in fretta passa da una a due a tre «pance». Sono le armoniche viste con il corpo, con velocità di rotazione che stanno come 1, 2 e 3. Si usa con <a href="#/u/a4-2">Armoniche e timbro</a>.</li>
+<li><b>Il settimo armonico della chitarra.</b> Sfiorando la sesta corda a \(\frac17\) della lunghezza si sente una nota che sulla chitarra non ha un tasto, circa 31 cent sotto il Re temperato. Con i cent di <a href="#/u/a3-4">Anno III, incontro 4</a>.</li>
+<li><b>La fondamentale mancante.</b> Insieme, 600, 800 e 1000 Hz si sentono a 200 Hz, il loro massimo comune divisore, che nel suono non c'è. Con <a href="#/u/a4-2">Armoniche e timbro</a>.</li>
+<li><b>Il ventilatore filmato.</b> Nel video le pale sembrano ferme o girare all'indietro, perché il video guarda il ventilatore 30 volte al secondo. È l'aliasing di <a href="#/u/a4-5">Il suono digitale</a>.</li>
+<li><b><em>Clapping Music</em> di Steve Reich.</b> Due gruppi battono lo stesso ritmo di dodici pulsazioni, e uno lo sposta di una pulsazione alla volta finché, dopo dodici spostamenti, i due tornano insieme. Un giro di \(\Z_{12}\) con le mani, accanto a <a href="#/u/a2-3">Ritmi euclidei</a>.</li>
+<li><b>Il canone del granchio sul nastro di Möbius.</b> Il canone dell'<em>Offerta musicale</em> di Bach, in cui una voce è l'altra letta al contrario, montato su un nastro con un lato solo. Con <a href="#/u/a2-1">La melodia come figura</a>.</li>
+</ul>
+</section>

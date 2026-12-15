@@ -1,0 +1,26 @@
+<!-- -->
+<p>Il laboratorio prende una tabella di misure, le trasforma se serve, le mette su un grafico e calcola la retta dei minimi quadrati, con pendenza, intercetta e \(r^2\). Per quattro tipi di esperimento legge anche la fisica nascosta nella retta. Serve nell'Anno II per i tubi sonori e nell'Anno III per il riverbero, la legge di Mersenne e lo xilofono.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>I dati.</b> Il menu «Dati» carica quattro serie di esempio: tubi sonori chiusi a un'estremità, una corda accorciata, il livello sonoro dopo lo scoppio di un palloncino, una corda tesa da pesi diversi. Sono dati inventati per provare lo strumento, con piccoli errori simulati, e il laboratorio lo scrive. In classe si sostituiscono con le misure dei gruppi; «I vostri dati» apre una tabella vuota. Le virgole decimali vanno bene.</li>
+<li><b>Guardare prima di calcolare.</b> Con i tubi e la trasformazione «nessuna» i punti scendono lungo una curva. Prima di premere «Calcola la retta» si chiede se stanno su una retta. La retta calcolata passa sotto i punti agli estremi e sopra al centro, e la lettura invita a cambiare trasformazione.</li>
+<li><b>Trasformare.</b> Con «1/y contro x» i punti dei tubi si allineano e \(r^2\) sale a 0,9999. Dalla pendenza \(m\) si ricava la velocità del suono e dall'intercetta \(q\) la correzione d'estremità. Nel menu sotto il grafico si sceglie se il tubo è chiuso a un'estremità (percosso con il palmo) o aperto alle due.</li>
+<li><b>I logaritmi.</b> Nell'Anno III si usa «log y contro log x». Con la corda tesa da pesi la pendenza è vicina a 1/2, con la corda accorciata a \(-1\); in quest'ultimo caso il laboratorio ricava anche la velocità dell'onda sulla corda. «log y contro x» serve per le leggi esponenziali.</li>
+<li><b>Il riverbero.</b> Livello in decibel contro tempo, senza trasformazioni, è già una retta. La pendenza dice quanti decibel si perdono al secondo, e il laboratorio ne ricava \(T_{60}\).</li>
+</ol>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Per \(n\) punti \((x_i,y_i)\) con medie \(\bar x\) e \(\bar y\) la retta dei minimi quadrati \(y=mx+q\) ha</p>
+\[ m=\frac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum (x_i-\bar x)^2},\qquad q=\bar y-m\bar x,\qquad r^2=\frac{\bigl(\sum (x_i-\bar x)(y_i-\bar y)\bigr)^2}{\sum (x_i-\bar x)^2\,\sum (y_i-\bar y)^2}. \]
+<p>Le trasformazioni rendono lineari tre famiglie di leggi. Una legge di potenza \(y=Cx^m\) diventa \(\log y=\log C+m\log x\), quindi su carta log-log la pendenza è l'esponente. Una legge esponenziale \(y=C\cdot 10^{mx}\) diventa \(\log y=\log C+mx\). Per il tubo chiuso a un'estremità \(f=c/\bigl(4(L+\Delta L)\bigr)\), e quindi</p>
+\[ \frac1f=\frac4c\,L+\frac{4\,\Delta L}{c},\qquad c=\frac4m,\qquad \Delta L=\frac qm . \]
+<p>Per il tubo aperto il 4 diventa 2. Ci si aspetta \(c\approx 343\) m/s e una correzione d'estremità di circa \(0{,}61\,R\) per ogni estremità aperta, con \(R\) il raggio del tubo. Per la corda \(f=v/(2L)\), quindi \(1/f=2L/v\) e, su carta log-log, la costante vale \(v/2\). Nel riverbero il livello scende di \(|m|\) decibel al secondo e \(T_{60}=60/|m|\). I logaritmi del laboratorio sono in base 10.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Un \(r^2\) vicino a 1 non basta a dire che la legge è giusta. Con i tubi e senza trasformazione vale 0,81, eppure la legge è una curva; conta come i punti si dispongono intorno alla retta.</li>
+<li>Le righe con numeri non positivi spariscono dai grafici logaritmici, e quelle con \(y=0\) da «1/y». La lettura dice quante sono.</li>
+<li>Nel riverbero la retta va calcolata solo sul tratto che scende. I punti finali, fermi sul rumore di fondo, abbassano la pendenza e allungano \(T_{60}\).</li>
+<li>Il laboratorio non salva nulla. Le misure della classe vanno copiate anche nel foglio di calcolo o sul quaderno.</li>
+</ul>

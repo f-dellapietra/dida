@@ -1,0 +1,173 @@
+<!--
+id: a2-5
+anno: 2
+ordine: 5
+tipo: incontro
+etichetta: Incontro 5
+titolo: Dal cinque alla radice dodicesima di due
+corto: Dal 5 a ¹²√2
+breve: Gli armonici di una corda portano il numero 5 e la terza 5/4, e con loro la scala naturale e il comma 81/80. Poi si chiede di dividere l'ottava in dodici parti uguali e si dimostra che il passo non è una frazione. È il ponte verso l'Anno III.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: frazioni, mcm, potenze, la dimostrazione dell'Anno I sulle quinte
+lab: mesotonico
+parole: armonici, armonici comuni, mcm, periodo comune, scala naturale, Zarlino, terza 5/4, triade 4:5:6, comma sintonico, 81/80, tono maggiore, tono minore, temperamento equabile, progressione geometrica, radice dodicesima di 2, irrazionalità, ponte verso l'Anno III
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Si può dividere l'ottava in dodici parti uguali usando solo frazioni?<span class="mini">Arriva a metà incontro, dopo la scala naturale. Si lascia che la classe provi con i passi in hertz tutti uguali, e che scopra da sola che non sono intervalli uguali.</span></p>
+<p>L'incontro chiude i conti aperti nell'Anno I e prepara quelli dell'Anno III. Nella prima parte entra il numero 5. Sta negli armonici di ogni corda, e porta con sé la terza \(5/4\), più dolce di quella pitagorica, e un nuovo comma, \(81/80\). Nella seconda parte si accetta la scelta della tastiera dell'<a href="#/u/a2-4">incontro 4</a>, dodici semitoni uguali, e si cerca il numero che la realizza. È \(\sqrt[12]2\), e la dimostrazione che non è una frazione è un ragionamento sulla parità, come quello dell'Anno I. La domanda che resta aperta, cioè come si calcola e come si maneggia un numero così, è quella da cui parte l'Anno III.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">20'</span><div><b>Armonici in comune.</b> Si ricorda che una corda vibra anche a \(2f\), \(3f\), \(4f\)… (l'Anno I ha usato il dito sulla corda). Con la scheda (attività 1 e 2) i gruppi scrivono i primi armonici del Do, del Sol e del Re e segnano quelli che coincidono con armonici del Do. Do e Sol ne hanno in comune uno ogni due armonici del Sol; Do e Re il primo solo al nono armonico del Do.</div></li>
+<li><span class="min">20'</span><div><b>Il cinque e la terza.</b> Gli armonici 4, 5, 6 del Do sono Do, Mi, Sol. Si scrive la triade come \(4:5:6\) e si confronta la terza \(5/4\) con la terza pitagorica \(81/64\) dell'Anno I. Il loro quoziente è il comma sintonico, \(81/80\). Con il <a href="#/lab/mesotonico">laboratorio del mesotonico</a> si ascoltano la terza pura e quella pitagorica (attività 3).</div></li>
+<li><span class="min">15'</span><div><b>Il periodo comune.</b> Per cinque accordi di tre note si calcola il minimo comune multiplo dei denominatori, che dice dopo quanti periodi del Do le tre vibrazioni ripartono insieme (attività 4). Vince Do-Fa-La con 3, poi Do-Mi-Sol con 4.</div></li>
+<li><span class="min">15'</span><div><b>Il prezzo della scala naturale.</b> Si costruisce la scala di Zarlino e si cercano i passi fra note vicine. Sono tre, \(9/8\), \(10/9\) e \(16/15\). La quinta Re-La non è pura e manca di un comma sintonico (attività 5).</div></li>
+<li><span class="min">30'</span><div><b>Dodici parti uguali.</b> Si pone la domanda. I gruppi provano prima con dodici passi uguali in hertz e verificano che il primo e l'ultimo intervallo sono diversi. Poi cercano con la calcolatrice il numero \(r\) con \(r^{12}=2\) (attività 6). Infine si dimostra alla lavagna che \(r\) non è una frazione (attività 7). Si chiude scrivendo la domanda per l'Anno III.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se le due ore sono separate</span>
+Si spezza dopo il periodo comune. La seconda ora parte dalla scala naturale, che si costruisce in fretta se la tabella degli armonici è rimasta alla lavagna.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Armonici in comune</h3>
+<p>Una corda che suona con frequenza \(f\) vibra anche alle frequenze \(2f,3f,4f,\dots\), gli <em>armonici</em>. Due note di frequenze \(f\) e \(g=\frac pq f\), con \(p\) e \(q\) interi positivi primi fra loro, hanno armonici in comune.</p>
+<div class="teor"><b>Proposizione 1.</b> Gli armonici comuni a \(f\) e a \(g=\frac pq f\) sono esattamente i multipli di \(pf=qg\). In particolare il primo armonico comune è il \(p\)-esimo della nota grave e il \(q\)-esimo della nota acuta.</div>
+<div class="dim"><i>Dimostrazione.</i> \(mf=ng\) equivale a \(mf=n\frac pq f\), cioè a \(mq=np\). Poiché \(p\) e \(q\) non hanno fattori comuni, \(p\) divide \(m\); scrivendo \(m=pj\) si ottiene \(n=qj\). Gli armonici comuni sono quindi \(pjf=qjg\), per \(j=1,2,3,\dots\)</div>
+<p>Per la quinta, \(3/2\), il terzo armonico del Do coincide con il secondo del Sol, e da lì uno ogni tre del Do. Per il tono, \(9/8\), bisogna aspettare il nono armonico del Do. Piccoli numeri nel rapporto vogliono dire armonici comuni bassi e frequenti. Il meccanismo aiuta a capire perché i rapporti semplici suonano fermi, ma non dimostra che un rapporto semplice sia piacevole. La consonanza dipende anche dal timbro e dall'abitudine all'ascolto, e una dissonanza può avere una funzione musicale essenziale.</p>
+
+<h3>Il periodo comune di un accordo</h3>
+<p>Siano presenti un Do di frequenza \(f_0\) e altre note di frequenze \(\frac{a_i}{b_i}f_0\), con le frazioni ridotte ai minimi termini. Cerchiamo il più piccolo tempo \(T>0\) in cui ogni nota compie un numero intero di oscillazioni.</p>
+<div class="teor"><b>Proposizione 2.</b> \(T=D/f_0\), con \(D=\mathrm{mcm}(b_1,\dots,b_r)\).</div>
+<div class="dim"><i>Dimostrazione.</i> Il Do richiede \(Tf_0=k\) intero. La nota \(i\) richiede che \(k\frac{a_i}{b_i}\) sia intero, e poiché \(a_i\) e \(b_i\) sono primi fra loro questo equivale a \(b_i\mid k\). Il più piccolo \(k\) positivo divisibile per tutti i \(b_i\) è il loro minimo comune multiplo.</div>
+<div class="tabella"><table class="dati">
+<tr><th>note</th><th>rapporti con il Do</th><th>\(D\)</th></tr>
+<tr><td>Do-Fa-La</td><td>1, 4/3, 5/3</td><td>3</td></tr>
+<tr><td>Do-Mi-Sol</td><td>1, 5/4, 3/2</td><td>4</td></tr>
+<tr><td>Do-Mi♭-La♭</td><td>1, 6/5, 8/5</td><td>5</td></tr>
+<tr><td>Do-Fa-Sol</td><td>1, 4/3, 3/2</td><td>6</td></tr>
+<tr><td>Do-Mi♭-Sol</td><td>1, 6/5, 3/2</td><td>10</td></tr>
+<tr><td>Do-Re-La♭</td><td>1, 9/8, 8/5</td><td>40</td></tr>
+</table></div>
+<p>Do-Fa-La è l'accordo di Fa maggiore con il Do al basso (\(\text{Fa}:\text{La}:\text{Do}'=4:5:6\)). La triade minore Do-Mi♭-Sol ha rapporti \(10:12:15\). \(D\) misura un periodo comune rispetto al Do scelto. Non è una classifica di piacevolezza, e va detto alla classe.</p>
+
+<h3>Il cinque e la scala naturale</h3>
+<p>Gli armonici 4, 5, 6 del Do, riportati nell'ottava, sono Do, Mi \(=5/4\) e Sol \(=3/2\). La triade maggiore è dentro la serie armonica, ed è \(1:\frac54:\frac32=4:5:6\). Con le sole potenze di 2 e di 3 la terza Do-Mi era \(81/64\). Zarlino, nel 1558, sostituì le terze pitagoriche con \(5/4\), e di conseguenza il La diventò \(5/3\) e il Si \(15/8\).</p>
+<div class="tabella"><table class="dati">
+<tr><th>nota</th><td>Do</td><td>Re</td><td>Mi</td><td>Fa</td><td>Sol</td><td>La</td><td>Si</td><td>Do'</td></tr>
+<tr><th>scala naturale</th><td>1</td><td>9/8</td><td>5/4</td><td>4/3</td><td>3/2</td><td>5/3</td><td>15/8</td><td>2</td></tr>
+<tr><th>scala pitagorica</th><td>1</td><td>9/8</td><td>81/64</td><td>4/3</td><td>3/2</td><td>27/16</td><td>243/128</td><td>2</td></tr>
+</table></div>
+<p>Ora le tre triadi maggiori Do-Mi-Sol, Fa-La-Do' e Sol-Si-Re' stanno tutte come \(4:5:6\). La differenza fra le due terze è il <em>comma sintonico</em>,</p>
+\[ \frac{81/64}{5/4}=\frac{81}{80}=1{,}0125 , \]
+<p>un intervallo dell'1,25% in frequenza. È diverso dal comma pitagorico \(3^{12}/2^{19}\approx1{,}0136\) dell'Anno I, e il loro quoziente è \(32805/32768\). Il numero 80:81 era già comparso nell'Anno I, nell'opzione su Gersonide, come l'ultima coppia di numeri consecutivi fatti solo di 2, 3 e 5.</p>
+<p>Il miglioramento ha un prezzo. Fra note vicine compaiono tre passi diversi, il tono maggiore \(9/8\), il tono minore \(10/9\) e il semitono \(16/15\), nell'ordine \(\frac98,\frac{10}9,\frac{16}{15},\frac98,\frac{10}9,\frac98,\frac{16}{15}\). E non tutte le quinte sono pure. Re-La vale \(\frac{5/3}{9/8}=\frac{40}{27}\), e la quinta pura sopra il Re sarebbe \(\frac{27}{16}\), che supera il La naturale proprio di \(81/80\). Con un numero finito di note, rendere puri certi intervalli costringe a sporcarne altri. Dove mettere le imperfezioni è la scelta di un temperamento, e le due opzioni di questo incontro, il <a href="#/u/a2-reticolo">reticolo dei commi</a> e il <a href="#/u/a2-mesotonico">mesotonico</a>, la studiano.</p>
+
+<h3>Dividere l'ottava in parti uguali</h3>
+<p>Fissiamo \(N\) passi per ottava e chiediamo che rappresentino tutti lo stesso intervallo. Gli intervalli si compongono moltiplicando, quindi ogni passo moltiplica la frequenza per lo stesso numero \(r>1\), e dopo \(N\) passi si deve arrivare al doppio, cioè \(f_0r^N=2f_0\). L'unica soluzione positiva è \(r=2^{1/N}\), e le frequenze \(f_k=f_0\,2^{k/N}\) formano una progressione geometrica. Per \(N=12\)</p>
+\[ r=\sqrt[12]2\approx1{,}059463 , \]
+<p>e un semitono alza la frequenza di circa il 5,95%, qualunque sia la nota di partenza.</p>
+<p>La divisione «aritmetica», dodici incrementi uguali in hertz, \(g_k=f_0(1+k/12)\), non funziona. Il rapporto fra due note vicine è \(\frac{13+k}{12+k}\), che cambia con \(k\). Il primo passo vale \(13/12\approx1{,}083\), l'ultimo \(24/23\approx1{,}043\), quasi la metà come intervallo. A orecchio il primo è più largo di un semitono e l'ultimo più stretto.</p>
+<p>La quinta temperata vale \(2^{7/12}\approx1{,}498307\), lo 0,11% sotto \(3/2\); la terza temperata \(2^{4/12}\approx1{,}259921\), lo 0,79% sopra \(5/4\). Le quinte quasi non si distinguono da quelle pure, le terze sì. È il prezzo della tastiera, e l'Anno III lo misurerà in cent.</p>
+
+<div class="teor"><b>Teorema.</b> \(\sqrt[12]2\) non è un numero razionale.</div>
+<div class="dim"><i>Dimostrazione.</i> Supponiamo \(\sqrt[12]2=a/b\) con \(a,b\) interi positivi primi fra loro. Elevando alla dodicesima, \(a^{12}=2b^{12}\). Il secondo membro è pari, quindi \(a^{12}\) è pari e anche \(a\) lo è, perché le potenze di un numero dispari sono dispari. Scriviamo \(a=2c\); allora \(2^{12}c^{12}=2b^{12}\), cioè \(b^{12}=2^{11}c^{12}\), e anche \(b\) è pari. Ma \(a\) e \(b\) erano primi fra loro. Contraddizione.</div>
+<p>Una seconda dimostrazione conta i fattori 2. Nella fattorizzazione di \(a^{12}\) il 2 compare un numero di volte multiplo di 12; in quella di \(2b^{12}\) un multiplo di 12 più uno. Per l'unicità della fattorizzazione i due numeri non possono essere uguali. Lo stesso argomento dice che \(2^{m/12}\) è razionale solo quando 12 divide \(m\), cioè solo per le ottave (esercizio 5). Tutti gli intervalli della tastiera, salvo le ottave, sono irrazionali.</p>
+<p>Il confronto con l'Anno I evita una confusione. La catena delle quinte pure non si chiude perché \(3^m\neq2^n\). La catena delle quinte temperate si chiude dopo dodici passi perché \(\left(2^{7/12}\right)^{12}=2^7\). Per l'esercizio 5 una quinta che chiude il cerchio in questo modo è per forza irrazionale.</p>
+
+<div class="storia"><span class="tit">Zarlino e il ponte verso l'Anno III</span>
+La scala naturale porta il nome di Zarlino, che la codificò nel 1558. I suoi tre passi, \(\frac98\), \(\frac{10}9\) e \(\frac{16}{15}\), si trovano già in un tetracordo del greco Didimo. Il primo libro del <em>Clavicembalo ben temperato</em> di Bach è del 1722, e «ben temperato» non vuol dire «equabile». Vuol dire che tutte le tonalità sono praticabili; i temperamenti dell'epoca, come quelli di Werckmeister, le facevano suonare diverse. La domanda dell'Anno III è questa. Sulla tastiera gli intervalli si sommano (7 + 5 = 12 semitoni), nei rapporti si moltiplicano (\(\frac32\cdot\frac43=2\)); quale operazione trasforma i prodotti in somme, e quale numero moltiplicato dodici volte per sé stesso dà 2?</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Dal cinque alla radice dodicesima di due</span>
+<ol>
+<li>Il Do ha frequenza \(f\). Completate la tabella degli armonici, scritti come multipli di \(f\). Nelle righe del Sol e del Re cerchiate quelli che compaiono anche nella riga del Do.
+<div class="tabella"><table class="dati">
+<tr><th>nota</th><th>1º</th><th>2º</th><th>3º</th><th>4º</th><th>5º</th><th>6º</th><th>7º</th><th>8º</th><th>9º</th></tr>
+<tr><th>Do \(=f\)</th><td>\(f\)</td><td>\(2f\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>Sol \(=\frac32 f\)</th><td>\(\frac32f\)</td><td>\(3f\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>Re \(=\frac98 f\)</th><td>\(\frac98f\)</td><td>\(\frac94f\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>Quale coppia ha più armonici in comune, Do e Sol o Do e Re? Qual è il primo armonico comune a Do e Mi \(=\frac54f\)? Cercate una regola che dia il primo armonico comune a partire dalla frazione. <span class="spazio"></span></li>
+<li>Gli armonici 4, 5, 6 del Do, riportati nell'ottava, sono Do, Mi, Sol. Scrivete i loro rapporti con il Do. Calcolate \(\frac{81/64}{5/4}\), cioè il quoziente fra la terza pitagorica e quella naturale. <span class="spazio"></span></li>
+<li>Per ogni accordo calcolate il mcm dei denominatori dei rapporti con il Do: Do-Mi-Sol \((1,\frac54,\frac32)\), Do-Fa-Sol \((1,\frac43,\frac32)\), Do-Mi♭-Sol \((1,\frac65,\frac32)\), Do-Fa-La \((1,\frac43,\frac53)\), Do-Mi♭-La♭ \((1,\frac65,\frac85)\). Quale accordo ha il mcm più piccolo? <span class="spazio"></span></li>
+<li>La scala naturale è Do 1, Re \(\frac98\), Mi \(\frac54\), Fa \(\frac43\), Sol \(\frac32\), La \(\frac53\), Si \(\frac{15}8\), Do' 2. Calcolate i rapporti fra note vicine. Quanti passi diversi trovate? Calcolate la quinta Re-La e confrontatela con \(\frac32\). <span class="spazio"></span></li>
+<li>Dividere l'ottava da 200 Hz a 400 Hz in dodici passi uguali di 200/12 Hz. Calcolate il rapporto del primo passo e quello dell'ultimo. Sono lo stesso intervallo? Ora cercate con la calcolatrice, per tentativi, un numero \(r\) con \(r^{12}=2\), con quattro cifre decimali. <span class="spazio"></span></li>
+<li>Supponete che \(r=\frac ab\) con \(a\) e \(b\) primi fra loro. Mostrate che \(a^{12}=2b^{12}\), che \(a\) è pari, e poi che anche \(b\) è pari. Che cosa ne concludete? <span class="spazio"></span></li>
+</ol></div>
+<p class="mini muted">Risposte. Attività 2. Do e Sol (in comune \(3f,6f,9f,\dots\)); Do e Re hanno in comune \(9f\); con il Mi il primo è \(5f\); per \(\frac pq\) il primo armonico comune è \(pf\). Attività 3. \(1,\frac54,\frac32\); \(\frac{81}{80}\). Attività 4. I mcm sono 4, 6, 10, 3, 5; vince Do-Fa-La. Attività 5. \(\frac98,\frac{10}9,\frac{16}{15},\frac98,\frac{10}9,\frac98,\frac{16}{15}\), tre passi; Re-La \(=\frac{40}{27}\approx1{,}481\). Attività 6. \(\frac{13}{12}\approx1{,}083\) e \(\frac{24}{23}\approx1{,}043\); \(r\approx1{,}0595\).</p>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Armonici del Sol come multipli interi di \(f\).</b> Gli armonici del Sol sono \(\frac32f,3f,\frac92f,\dots\), e alcuni non sono multipli interi di \(f\). Chi scrive \(3f,6f,9f\) come armonici del Sol ha moltiplicato per 3 invece che per \(\frac32\).</li>
+<li><b>«Uguali» in hertz.</b> L'idea di dividere in parti uguali la differenza di frequenze è naturale e va lasciata provare. Il conto \(13/12\) contro \(24/23\) la scioglie; l'Anno I ha già insegnato che gli intervalli sono rapporti.</li>
+<li><b>Dividere 2 per 12.</b> Qualcuno propone \(r=1+\frac{1}{12}\) oppure \(r=\frac{2}{12}\). Si fa calcolare \(\left(1+\frac1{12}\right)^{12}\approx2{,}61\), che supera 2.</li>
+<li><b>«È pari perché è un quadrato di pari».</b> Nella dimostrazione serve il passaggio inverso, da \(a^{12}\) pari ad \(a\) pari, che si giustifica con il prodotto di dispari. È lo stesso passaggio della dimostrazione per \(\sqrt2\), e va fatto scrivere.</li>
+<li><b>I due commi confusi.</b> \(81/80\) e \(3^{12}/2^{19}\) sono vicini e gli studenti li scambiano. Il primo confronta due terze, il secondo dodici quinte con sette ottave.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Qual è il primo armonico comune a Do e La nella scala naturale (\(\frac53\))? Quanti armonici del Do bisogna aspettare fra due armonici comuni?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per la proposizione 1 con \(p=5\), \(q=3\), il primo armonico comune è \(5f=3\cdot\frac53f\), il quinto del Do e il terzo del La. I successivi sono \(10f\), \(15f\), …, uno ogni cinque armonici del Do.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Calcolate il periodo comune, in periodi del Do, dell'accordo Do-Mi-Sol-Si della scala naturale. Scrivete l'accordo come rapporto di interi.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I rapporti sono \(1,\frac54,\frac32,\frac{15}8\), con denominatori 1, 4, 2, 8. Il mcm è 8, quindi le quattro vibrazioni ripartono insieme dopo 8 periodi del Do. Moltiplicando per 8 l'accordo è \(8:10:12:15\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">calcolo</span>
+<p>Verificate che i passi della scala naturale, moltiplicati fra loro, danno l'ottava. Di quanto il tono maggiore supera il tono minore?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I passi sono tre toni maggiori, due toni minori e due semitoni, e \(\left(\frac98\right)^3\left(\frac{10}9\right)^2\left(\frac{16}{15}\right)^2=\frac{729}{512}\cdot\frac{100}{81}\cdot\frac{256}{225}=2\). Il quoziente \(\frac{9/8}{10/9}\) vale \(\frac{81}{80}\), quindi il tono maggiore supera il minore di un comma sintonico.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(\sqrt[3]2\) e \(\sqrt[12]3\) non sono razionali.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(\sqrt[3]2=a/b\), allora \(a^3=2b^3\). Nella fattorizzazione il 2 compare in \(a^3\) un numero di volte multiplo di 3, in \(2b^3\) un multiplo di 3 più uno. Impossibile. Se \(\sqrt[12]3=a/b\), allora \(a^{12}=3b^{12}\), e lo stesso conto con il fattore 3 (multiplo di 12 contro multiplo di 12 più uno) dà la contraddizione.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(2^{m/12}\), con \(m\) intero positivo, è razionale se e solo se 12 divide \(m\). Che cosa dice il risultato sugli intervalli della tastiera?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se 12 divide \(m\), \(2^{m/12}\) è una potenza intera di 2. Viceversa, se \(2^{m/12}=a/b\), allora \(a^{12}=2^m b^{12}\). Se il 2 compare \(\alpha\) volte in \(a\) e \(\beta\) volte in \(b\), confrontando le fattorizzazioni \(12\alpha=m+12\beta\), quindi \(m=12(\alpha-\beta)\) è multiplo di 12. Sulla tastiera solo le ottave sono rapporti razionali; la quinta \(2^{7/12}\) e la terza \(2^{4/12}\) sono irrazionali.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">modello</span>
+<p>Si divide l'ottava da \(f_0\) a \(2f_0\) in dodici incrementi uguali di frequenza. Dimostrate che i rapporti fra note vicine diminuiscono a ogni passo, e calcolate il primo e l'ultimo.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Le note sono \(g_k=f_0(1+k/12)=f_0\frac{12+k}{12}\), quindi \(\frac{g_{k+1}}{g_k}=\frac{13+k}{12+k}=1+\frac{1}{12+k}\), che diminuisce al crescere di \(k\). Il primo è \(\frac{13}{12}\approx1{,}083\), l'ultimo (\(k=11\)) \(\frac{24}{23}\approx1{,}043\). La progressione aritmetica tiene uguali le differenze; l'orecchio sente uguali i rapporti, e servirebbe una progressione geometrica.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Il comma sintonico \(81/80\) e il comma pitagorico \(3^{12}/2^{19}\) sono lo stesso intervallo? Di quanto differiscono? Da quali confronti nascono?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>No. \(\frac{81}{80}=1{,}0125\) e \(\frac{531441}{524288}\approx1{,}01364\). Il quoziente è \(\frac{531441/524288}{81/80}=\frac{32805}{32768}\approx1{,}0011\), un intervallo minuscolo. Il comma pitagorico confronta dodici quinte pure con sette ottave; il sintonico confronta la terza pitagorica (quattro quinte meno due ottave) con la terza naturale \(5/4\). Il secondo contiene il fattore 5, il primo no.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di fisica può far vedere gli armonici di una corda vera con lo spettro di <em>phyphox</em>, e far sentire la terza naturale sfiorando una corda di chitarra a un quinto della lunghezza. Il collega di storia può collocare Zarlino nella teoria musicale del Rinascimento.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/mesotonico"><span class="ico">♪</span><span>Laboratorio del mesotonico<small>terza pura, pitagorica e temperata all'ascolto</small></span></a>
+<a href="pdf/catalogo-esperimenti.pdf"><span class="ico">PDF</span><span>Catalogo degli esperimenti<small>voce 14, il quinto armonico della chitarra</small></span></a>
+</div>
+</section>

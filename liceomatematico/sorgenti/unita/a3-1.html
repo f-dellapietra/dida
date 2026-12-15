@@ -1,0 +1,164 @@
+<!--
+id: a3-1
+anno: 3
+ordine: 1
+tipo: incontro
+etichetta: Incontro 1
+titolo: Misurare l'intensità: i decibel
+corto: I decibel
+breve: Con il fonometro dello smartphone si misura che cosa succede accendendo una seconda cassa e allontanandosi da una sorgente. I decibel trasformano i rapporti fra intensità in differenze, ed è il primo incontro della classe con il logaritmo.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: potenze di 10 e di 2, la retta, lettura di un grafico
+lab: decibel
+parole: decibel, logaritmo decimale, intensità, ampiezza, potenza, fonometro, phyphox, interferenza, inverso del quadrato, sorgenti indipendenti, segnali coerenti
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Se accendo una seconda cassa uguale alla prima, il telefono segna il doppio dei decibel?<span class="mini">Fatela scrivere a ciascuno, con un numero, prima di accendere qualunque cosa. Le previsioni più frequenti sono «il doppio» e «qualche decibel in più», e conviene tenerle alla lavagna fino alla fine.</span></p>
+<p>Il fonometro dello smartphone mostra un numero che sale e scende con il rumore dell'aula. La classe lo usa volentieri, ma quasi nessuno sa che cosa misura. Due casse uguali non danno il doppio dei decibel. Danno 3 decibel in più se suonano rumori diversi, e fino a 6 se suonano lo stesso segnale. Allontanarsi di un passo dalla cassa fa perdere molti decibel vicino alla sorgente e quasi niente lontano. Per spiegare questi numeri serve il logaritmo, che qui entra come esponente di una potenza di 10.</p>
+<p>L'incontro apre l'anno con la misura, che resterà lo strumento principale del modulo. Il riverbero dei due incontri successivi si misura in decibel, e la retta che compare qui alla fine, livello contro logaritmo della distanza, è la prima di una serie.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">10'</span><div><b>Previsioni e scala.</b> Si pone la domanda e si raccolgono le previsioni. Poi si dà la regola d'uso dei decibel, senza ancora il logaritmo. Un'intensità dieci volte più grande vale 10 dB in più, cento volte più grande 20 dB in più. Si chiede subito quanto vale un fattore 2. Qualcuno ricorda che \(2^{10}=1024\) è quasi \(10^3\), e da lì si arriva ai 3 dB (vedi la matematica).</div></li>
+<li><span class="min">25'</span><div><b>Una cassa o due, con rumori diversi.</b> Due casse uguali, a un metro l'una dall'altra, ognuna collegata a un telefono che riproduce un proprio file di rumore. Il telefono che misura sta fermo su un banco, a due o tre metri. Si misura con la cassa A sola, con la B sola (si regola il volume finché dà la stessa lettura della A), poi con tutte e due. Ogni lettura si prende come media su cinque secondi, perché il rumore oscilla. Si ripete in due o tre punti dell'aula. La differenza attesa è di circa 3 dB ovunque.</div></li>
+<li><span class="min">20'</span><div><b>Lo stesso segnale nelle due casse.</b> Ora le due casse ricevono lo stesso tono, per esempio 500 Hz, dallo stesso computer. Uno studente cammina lentamente con il telefono lungo una fila parallela alla congiungente delle casse, e un compagno annota le letture. Si trovano punti in cui il livello supera di 5-6 dB quello di una cassa sola e punti in cui scende molto sotto. Si conclude che il risultato dipende dal segnale, e che una frase come «due casse fanno +3 dB» è vera solo con segnali indipendenti.</div></li>
+<li><span class="min">30'</span><div><b>Lontano e vicino.</b> In cortile, lontano dai muri, una cassa con il rumore. Si misura il livello a 1, 2, 4 e 8 m, sempre sulla stessa retta e con il telefono alla stessa altezza. A ogni raddoppio della distanza ci si aspetta un calo di circa 6 dB. Si riportano i dati in un grafico con il livello in ordinata e \(\log_{10} r\) in ascissa, e si osserva che i punti stanno quasi su una retta. Se avete tempo, ripetete in aula: oltre qualche metro il livello smette di scendere, e la ragione è il riverbero dell'incontro successivo.</div></li>
+<li><span class="min">15'</span><div><b>Conti e discussione.</b> Si torna alle previsioni della lavagna. Si spiega perché il microfono non tarato basta, dato che si usano solo differenze. Si assegna la scheda per la classe, che si completa a casa.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Con un'ora alla settimana l'incontro si divide su due settimane. Nella prima si fanno le previsioni e le due esperienze con le casse (10', 25' e i primi 15' della terza voce, riducendo la camminata a una sola fila). Nella seconda si esce per la misura della distanza e si chiude con i conti. Le letture della prima ora vanno scritte alla lavagna o fotografate, perché la discussione finale le usa tutte. Se piove, la misura della distanza si fa nella palestra vuota. Il calo di 6 dB per raddoppio si vede solo nei primi metri, e la differenza con il modello prepara l'incontro 2.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Il livello in decibel</h3>
+<p>Il fonometro misura la pressione dell'aria che oscilla davanti al microfono. Da questa si ricava l'intensità \(I\), cioè la potenza sonora che attraversa un metro quadrato, in watt al metro quadrato. Il livello in decibel confronta \(I\) con un'intensità di riferimento \(I_0\).</p>
+\[ L=10\log_{10}\frac{I}{I_0}\ \text{dB}. \]
+<p>Per chi non ha ancora incontrato il logaritmo basta la sua definizione come esponente. Il numero \(\log_{10} x\) è l'esponente a cui va elevato 10 per ottenere \(x\). Quindi un rapporto di intensità 10 vale 10 dB, un rapporto 100 vale 20 dB, un rapporto 1000 vale 30 dB. Un rapporto 2 è meno immediato. Poiché \(2^{10}=1024\approx 10^3\), dieci raddoppi fanno circa 30 dB, e un raddoppio fa circa 3 dB. Il valore preciso è \(10\log_{10}2\approx 3{,}01\) dB.</p>
+<p>La proprietà che rende utile la scala è che un prodotto di rapporti diventa una somma di livelli. Se l'intensità passa da \(I_1\) a \(I_2\) il livello cambia di</p>
+\[ L_2-L_1=10\log_{10}\frac{I_2}{I_1}, \]
+<p>e il riferimento \(I_0\) è sparito. Da qui viene la regola d'uso inversa, che gli studenti useranno di continuo. Una differenza di \(\Delta L\) decibel corrisponde a un rapporto di intensità \(10^{\Delta L/10}\).</p>
+
+<div class="teor"><b>Proposizione.</b> Se un fonometro legge \(L+c\) al posto del livello vero \(L\), con una costante \(c\) sconosciuta ma fissa, le differenze fra due letture sono esatte.</div>
+<div class="dim"><i>Dimostrazione.</i> \((L_2+c)-(L_1+c)=L_2-L_1\).</div>
+<p>È tutto quello che serve sapere sul microfono del telefono. Non è tarato, quindi il numero che mostra può essere spostato di qualche decibel rispetto a uno strumento professionale, e due telefoni diversi danno letture diverse dello stesso suono. Se si usa sempre lo stesso telefono, fermo, con il volume lontano dalla saturazione, le differenze sono affidabili. Per questo nel modulo si lavora solo con differenze di livello, e le letture assolute non si confrontano fra telefoni.</p>
+
+<h3>Potenza e ampiezza</h3>
+<p>L'intensità di un'onda sonora è proporzionale al quadrato dell'ampiezza di pressione \(p\). Se si scrive il livello con le ampiezze, il quadrato diventa un fattore 2 davanti al logaritmo.</p>
+\[ L=10\log_{10}\frac{p^2}{p_0^2}=20\log_{10}\frac{p}{p_0},\qquad p_0=2\cdot10^{-5}\ \text{Pa}. \]
+<p>Raddoppiare la potenza della sorgente raddoppia l'intensità, quindi aggiunge \(10\log_{10}2\approx3{,}01\) dB. Raddoppiare l'ampiezza quadruplica l'intensità e aggiunge \(20\log_{10}2\approx6{,}02\) dB. I due numeri dell'esperienza, 3 e 6, vengono da qui.</p>
+
+<h3>Due sorgenti</h3>
+<p>Se due casse emettono rumori indipendenti, le loro onde non hanno una relazione di fase stabile. In ogni punto le pressioni si sommano, ma i prodotti misti si compensano nella media sul tempo e restano solo le intensità. Il livello complessivo è</p>
+\[ L=10\log_{10}\left(10^{L_1/10}+10^{L_2/10}\right). \]
+<p>Con \(L_1=L_2\) l'intensità raddoppia e il livello sale di 3,01 dB. Con \(L_1=60\) e \(L_2=50\) dB si ottiene 60,4 dB. Una sorgente 10 dB più debole aggiunge meno di mezzo decibel, e in pratica si sente appena.</p>
+<p>Con lo stesso segnale nelle due casse le cose cambiano. In un punto dato le due onde arrivano con ampiezze circa uguali \(A\) e con uno sfasamento \(\varphi\) che dipende dalla differenza dei percorsi. Si sommano come due vettori di lunghezza \(A\) che formano l'angolo \(\varphi\), e la somma è la diagonale di un rombo.</p>
+\[ A_{\text{tot}}=2A\left|\cos\tfrac{\varphi}{2}\right|,\qquad \frac{I_{\text{tot}}}{I_1}=4\cos^2\tfrac{\varphi}{2}=2(1+\cos\varphi). \]
+<p>Dove le onde arrivano in fase (\(\varphi=0\)) l'intensità quadruplica e il livello sale di 6,02 dB. Dove arrivano in opposizione (\(\varphi=\pi\)) si cancellano. Con \(\varphi=\pi/2\) si ottengono di nuovo 3,01 dB, con \(\varphi=2\pi/3\) esattamente il livello di una cassa sola. Facendo la media di \(2(1+\cos\varphi)\) su tutti gli sfasamenti si ottiene 2, perché il coseno ha media nulla su un periodo. In media quindi anche lo stesso segnale dà +3 dB, ma distribuiti in modo molto irregolare nello spazio. Con un tono di 500 Hz la lunghezza d'onda è circa 69 cm, e massimi e minimi si alternano lungo la fila a distanze dell'ordine di qualche decina di centimetri.</p>
+
+<h3>La distanza</h3>
+<p>Una sorgente piccola, all'aperto e lontana da superfici riflettenti, distribuisce la sua potenza \(W\) su sfere sempre più grandi. A distanza \(r\) la superficie è \(4\pi r^2\) e l'intensità è</p>
+\[ I(r)=\frac{W}{4\pi r^2},\qquad L(r)=L(r_0)-20\log_{10}\frac{r}{r_0}. \]
+<p>Il livello è una funzione affine di \(\log_{10} r\), con pendenza \(-20\) dB per ogni fattore 10 di distanza. Raddoppiando la distanza si perdono \(20\log_{10}2\approx6{,}02\) dB. Con i valori calcolati per \(r=1, 2, 4, 8\) m si ha un calo di 0, 6,0, 12,0 e 18,1 dB rispetto al primo punto. Sono numeri di esempio, prodotti dal modello. Le misure in cortile se ne discosteranno un poco, per il vento, il terreno e i muri vicini.</p>
+<p>In un ambiente chiuso alla parte diretta del suono si somma quella riflessa dalle pareti, che riempie la stanza in modo quasi uniforme. Vicino alla cassa domina la parte diretta e il calo di 6 dB per raddoppio si vede. Lontano domina la parte riflessa, e il livello resta quasi costante. Il confine fra le due zone dipende da quanto la stanza assorbe, che è proprio la grandezza studiata negli incontri 2 e 3.</p>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Misurare l'intensità</span>
+<ol>
+<li>Prima di misurare. Due casse uguali suonano insieme. Quanti decibel in più segnerà il telefono rispetto a una cassa sola? <span class="spazio"></span></li>
+<li>Completate. Un'intensità 10 volte più grande vale … dB in più; 100 volte, … dB; 1000 volte, … dB. Poiché \(2^{10}=1024\), un raddoppio dell'intensità vale circa … dB. <span class="spazio"></span></li>
+<li>Una cassa o due, con rumori diversi. Ogni lettura è la media su cinque secondi.
+<div class="tabella"><table class="dati">
+<tr><th>posizione del telefono</th><th>solo A (dB)</th><th>solo B (dB)</th><th>A e B (dB)</th><th>differenza con A sola</th></tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>Lo stesso tono nelle due casse. Annotate la lettura più alta e la più bassa trovate lungo la fila, e la lettura con una cassa sola. Di quanto si sale al massimo? Perché ci sono punti in cui il suono quasi sparisce? <span class="spazio"></span><span class="spazio"></span></li>
+<li>Lontano e vicino. Completate la tabella e disegnate il livello in funzione di \(\log_{10} r\).
+<div class="tabella"><table class="dati">
+<tr><th>distanza \(r\) (m)</th><th>1</th><th>2</th><th>4</th><th>8</th></tr>
+<tr><th>\(\log_{10} r\)</th><td>0</td><td></td><td></td><td></td></tr>
+<tr><th>livello (dB)</th><td></td><td></td><td></td><td></td></tr>
+<tr><th>calo dal primo punto (dB)</th><td>0</td><td></td><td></td><td></td></tr>
+</table></div>
+Quanto vale, circa, la pendenza della retta? Quanti decibel si perdono a ogni raddoppio della distanza? <span class="spazio"></span></li>
+<li>Una differenza di \(\Delta L\) decibel corrisponde a un rapporto di intensità \(10^{\Delta L/10}\). Che rapporto corrisponde a 3 dB? E a 6 dB? E a 20 dB? <span class="spazio"></span></li>
+<li>Il microfono del telefono non è tarato, quindi il numero che leggete può essere spostato di qualche decibel. Perché le differenze che avete calcolato restano affidabili? <span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>«Due casse, il doppio dei decibel».</b> È la previsione più comune, e l'esperienza la smentisce da sola. Si torna alla definizione. Il doppio dell'intensità aggiunge 3 dB, e per raddoppiare il numero letto, da 60 a 120 dB, l'intensità dovrebbe moltiplicarsi per un milione, con un milione di casse.</li>
+<li><b>Confondere potenza e ampiezza.</b> Lo studente sa che raddoppiare dà 3 dB e lo applica anche all'ampiezza. Si scrive accanto alle due formule, con 10 e con 20 davanti al logaritmo, il motivo del 20, cioè l'intensità proporzionale al quadrato dell'ampiezza.</li>
+<li><b>Sommare i decibel.</b> Due sorgenti da 60 dB «fanno 120». Si chiede di tornare alle intensità, sommarle e ripassare ai decibel. La somma di livelli corrisponde a un prodotto di rapporti, che qui non c'entra.</li>
+<li><b>Fidarsi del numero assoluto.</b> Due gruppi con telefoni diversi leggono 64 e 71 dB nello stesso punto e pensano che uno abbia sbagliato. Si mostra che le loro differenze coincidono, ed è la proposizione della matematica.</li>
+<li><b>Il +3 dB dato come legge universale.</b> Con lo stesso segnale le letture vanno da molto sotto a 6 dB sopra. Conviene far dire alla classe sotto quale condizione vale il +3, cioè segnali indipendenti, e farla scrivere sul quaderno.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Raddoppiando l'ampiezza di un suono, di quanti decibel sale il livello? E raddoppiando la potenza?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Raddoppiare la potenza raddoppia l'intensità, quindi \(\Delta L=10\log_{10}2\approx3{,}01\) dB. Raddoppiare l'ampiezza moltiplica l'intensità per \(2^2=4\), quindi \(\Delta L=10\log_{10}4=20\log_{10}2\approx6{,}02\) dB.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Due casse con rumori indipendenti danno, ciascuna da sola, 60 dB nello stesso punto. Che cosa si legge accendendole insieme? E se una delle due desse 50 dB?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si sommano le intensità. Nel primo caso \(10\log_{10}(10^{6}+10^{6})=60+10\log_{10}2\approx63{,}0\) dB. Nel secondo \(10\log_{10}(10^{6}+10^{5})=60+10\log_{10}1{,}1\approx60{,}4\) dB. La cassa più debole porta meno di mezzo decibel.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">modello</span>
+<p>All'aperto, a 2 m da una cassa, il telefono legge 72 dB. Che cosa prevede la legge dell'inverso del quadrato a 10 m? A quale distanza il telefono leggerà 60 dB?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Da 2 a 10 m la distanza si moltiplica per 5, quindi il livello cala di \(20\log_{10}5\approx13{,}98\) dB. A 10 m si prevedono circa 58,0 dB. Per perdere 12 dB serve \(20\log_{10}(r/2)=12\), cioè \(r=2\cdot10^{0{,}6}\approx7{,}96\) m, circa 8 m. Il risultato è coerente con la regola dei 6 dB per raddoppio, perché da 2 a 8 m la distanza raddoppia due volte. Il microfono non tarato non disturba, dato che si usano solo differenze.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">dimostrazione</span>
+<p>Due sorgenti indipendenti hanno, da sole, livelli \(L_1\ge L_2\). Dimostrate che il livello complessivo \(L\) soddisfa \(L_1\le L\le L_1+10\log_{10}2\). Quando vale l'uguaglianza a destra?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Siano \(I_1\ge I_2>0\) le intensità. L'intensità complessiva è \(I_1+I_2\), e \(I_1\le I_1+I_2\le 2I_1\). Il logaritmo è crescente, quindi \(10\log_{10}\frac{I_1}{I_0}\le 10\log_{10}\frac{I_1+I_2}{I_0}\le 10\log_{10}\frac{2I_1}{I_0}=L_1+10\log_{10}2\). L'uguaglianza a destra vale solo se \(I_2=I_1\), cioè se le due sorgenti hanno lo stesso livello. Due sorgenti indipendenti non aggiungono mai più di 3,01 dB a quella più forte.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Due casse ricevono lo stesso tono e, in un punto, le loro onde arrivano con la stessa ampiezza e sfasate di un quarto di periodo. Quanti decibel in più rispetto a una cassa sola? E con uno sfasamento di un terzo di periodo?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il rapporto delle intensità è \(2(1+\cos\varphi)\). Un quarto di periodo è \(\varphi=\pi/2\), \(\cos\varphi=0\), rapporto 2, quindi +3,01 dB. Un terzo di periodo è \(\varphi=2\pi/3\), \(\cos\varphi=-\tfrac12\), rapporto 1, quindi 0 dB. In quel punto due casse suonano quanto una.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">problema aperto</span>
+<p>Quante casse uguali, con rumori indipendenti, servono per passare da 60 a 70 dB? E per arrivare a 80 dB? Che cosa suggerisce il risultato sul rumore di una mensa affollata?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(n\) sorgenti uguali e indipendenti l'intensità si moltiplica per \(n\) e il livello sale di \(10\log_{10} n\). Per +10 dB servono 10 casse, per +20 dB ne servono 100. Ogni volta che si aggiungono 10 dB il numero di sorgenti si moltiplica per dieci. In una mensa quindi il livello cresce lentamente con il numero di persone, ma cresce anche perché ognuno alza la voce per farsi sentire sopra gli altri, e questo secondo effetto non è nel modello. La discussione è aperta, e può partire da una misura fatta all'inizio e a metà dell'intervallo.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Un libro afferma che un aumento di 10 dB corrisponde a un'intensità doppia. Il libro sbaglia: dimostratelo, e dite quale aumento corrisponde davvero a un'intensità doppia.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se l'intensità passa da \(I\) a \(2I\) il livello cambia di \(10\log_{10}2\approx3{,}01\) dB, non di 10. Un aumento di 10 dB corrisponde a \(10^{10/10}=10\), cioè a un'intensità dieci volte più grande. L'errore si trova in Tsuji e Müller (2025, p. 72), e l'esercizio si può dare così com'è.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di fisica può aggiungere la misura dell'intensità con il fonometro tarato del laboratorio, se c'è, e mostrare che la differenza fra due letture coincide con quella del telefono. Con scienze motorie o con chi segue l'educazione alla salute si può misurare il livello nella palestra durante una partita, e discutere con i dati quanto conti il numero delle persone e quanto il riverbero.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<p>Due casse uguali (vanno bene due casse Bluetooth), due telefoni o un computer per i segnali, un telefono con il fonometro di <em>phyphox</em> o di Openoise, un metro a nastro, due file di rumore generati separatamente (per esempio con Audacity) e un tono di 500 Hz.</p>
+<div class="materiali">
+<a href="#/lab/decibel"><span class="ico">♪</span><span>Laboratorio «Decibel»<small>livelli, somma di sorgenti, distanza</small></span></a>
+<a href="#/p/esperimenti"><span class="ico">↗</span><span>Esperimenti<small>il fonometro dello smartphone e le casse</small></span></a>
+</div>
+</section>

@@ -1,0 +1,186 @@
+<!--
+id: a3-4
+anno: 3
+ordine: 4
+tipo: incontro
+etichetta: Incontro 4
+titolo: Il temperamento equabile e i cent
+corto: Equabile e cent
+breve: Dividere l'ottava in dodici passi uguali vuol dire moltiplicare ogni volta per lo stesso numero, e le frequenze formano una progressione geometrica. I tasti della chitarra la rendono visibile, e i cent, cioè i logaritmi, permettono di confrontare tre accordature con dei numeri.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: potenze con esponente razionale, progressioni geometriche, scala pitagorica (Anno I), decibel (incontro 1)
+lab: temperamenti
+parole: temperamento equabile, radice dodicesima di due, progressione geometrica, tasti della chitarra, cent, logaritmo in base 2, scala pitagorica, scala naturale, comma pitagorico, comma sintonico, ben temperato, Nepero
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Da un Do al Do successivo la frequenza raddoppia, da 261,6 a 523,3 Hz. Se dividiamo la salita in dodici passi uguali di 21,8 Hz, otteniamo dodici semitoni uguali?<span class="mini">Chiedete un sì o un no scritto, prima di qualunque conto. La maggior parte risponde sì, e la risposta corretta arriva confrontando il primo passo con l'ultimo.</span></p>
+<p>La domanda chiude un filo aperto due anni prima. Nell'Anno I la classe ha visto che le quinte non si chiudono, nell'Anno II ha visto che \(\sqrt[12]{2}\) non è una frazione. Qui si costruisce il sistema che il pianoforte usa davvero, quello in cui dodici semitoni uguali fanno esattamente un'ottava, e si impara a misurare quanto si allontana dalle quinte e dalle terze pure.</p>
+<p>Per misurarlo serve un logaritmo. Il cent è il logaritmo in base 2 moltiplicato per 1200, e in questo incontro la classe lo usa prima ancora di conoscerne il nome. Chi non ha ancora studiato i logaritmi li incontra qui per la seconda volta, dopo i decibel o dopo i grafici log-log della strada alternativa, con un'altra base e lo stesso scopo, trasformare rapporti in differenze.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">10'</span><div><b>Passi uguali in hertz.</b> Si raccolgono le risposte alla domanda. Poi si calcolano il primo e l'ultimo rapporto, \(283{,}4/261{,}6=\frac{13}{12}\approx1{,}083\) e \(523{,}3/501{,}5=\frac{24}{23}\approx1{,}043\). Sono intervalli diversi. Se avete un generatore di toni si possono ascoltare le due scale, quella a passi uguali in hertz e quella a rapporti uguali. Nella prima i passi si restringono salendo.</div></li>
+<li><span class="min">20'</span><div><b>Rapporti uguali.</b> Se ogni passo moltiplica per \(r\) e dodici passi fanno un'ottava, deve essere \(r^{12}=2\), quindi \(r=\sqrt[12]{2}\approx1{,}0595\). Ogni semitono alza la frequenza di circa il 5,9%, qualunque sia la nota di partenza. Partendo dal La a 440 Hz si calcolano le frequenze di una scala di Do con \(f(n)=440\cdot2^{n/12}\). Le frequenze formano una progressione geometrica.</div></li>
+<li><span class="min">20'</span><div><b>I tasti della chitarra.</b> Se c'è una chitarra in aula, si misurano la corda intera, dal capotasto al ponticello, e le distanze dei primi tasti. Si calcola la parte che vibra per ogni tasto e il rapporto fra due tasti consecutivi. I rapporti sono tutti circa 0,944, cioè \(2^{-1/12}\), e il dodicesimo tasto è a metà corda. Senza chitarra si usano i valori calcolati per una corda di 650 mm (vedi la matematica).</div></li>
+<li><span class="min">25'</span><div><b>I cent.</b> Si sistemano gli intervalli su una retta in cui l'ottava è lunga 1200. Un semitono equabile è lungo 100. Per un rapporto qualunque \(r\) la lunghezza è \(1200\log_2 r\), dove \(\log_2 r\) è l'esponente a cui va elevato 2 per ottenere \(r\). Con la calcolatrice si usa \(\log_2 r=\log r/\log 2\). Si calcolano i cent della quinta pura e della terza pura e si confrontano con 700 e 400.</div></li>
+<li><span class="min">25'</span><div><b>Tre accordature.</b> Con la scheda si completa la tabella delle sette note in tre accordature, pitagorica, naturale ed equabile, in cent. Si leggono le differenze. Con il laboratorio <a href="#/lab/temperamenti">Temperamenti</a> si ascoltano l'accordo Do-Mi-Sol nelle tre accordature e la terza equabile accanto a quella pura. Si chiude chiarendo che «ben temperato» non vuol dire «equabile».</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora contiene i passi in hertz, i rapporti uguali e i tasti della chitarra, e finisce con la formula \(L_n=L\cdot2^{-n/12}\) scritta alla lavagna. Per casa ognuno calcola le frequenze di una scala di Do da 440 Hz. La seconda ora comincia dai cent, e i conti fatti a casa servono per riempire la colonna equabile della tabella delle tre accordature.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Dividere l'ottava in parti uguali</h3>
+<p>Gli intervalli si compongono moltiplicando i rapporti di frequenza. Dividere l'ottava in \(N\) passi uguali vuol dire allora trovare un numero \(r>1\) tale che \(N\) moltiplicazioni per \(r\) diano un'ottava, cioè \(r^N=2\). L'unica soluzione positiva è \(r=2^{1/N}\), e le note sono</p>
+\[ f_k=f_0\,2^{k/N},\qquad k\in\Z . \]
+<div class="teor"><b>Proposizione.</b> Nel sistema \(f_k=f_0\,2^{k/N}\) il rapporto fra due note distanti \(h\) passi vale \(2^{h/N}\), qualunque sia la nota di partenza. Viceversa, se i rapporti fra note consecutive sono tutti uguali e \(N\) passi formano un'ottava esatta, le frequenze sono quelle del sistema.</div>
+<div class="dim"><i>Dimostrazione.</i> \(f_{k+h}/f_k=f_0\,2^{(k+h)/N}/\bigl(f_0\,2^{k/N}\bigr)=2^{h/N}\). Viceversa, se il rapporto comune è \(r\), per induzione \(f_k=f_0\,r^k\), e la condizione sull'ottava dà \(r^N=2\), quindi \(r=2^{1/N}\).</div>
+<p>Per \(N=12\) si ha \(r=2^{1/12}\approx1{,}059463\). Le frequenze formano una progressione geometrica di ragione \(r\), e la trasposizione di una melodia, cioè il suo spostamento di un numero fisso di semitoni, moltiplica tutte le frequenze per lo stesso fattore. È la proprietà che serve a un musicista che suona in tutte le tonalità.</p>
+<p>Dividere invece l'intervallo di frequenze da \(f_0\) a \(2f_0\) in dodici incrementi uguali dà \(g_k=f_0(1+k/12)\), con rapporti consecutivi \(\frac{13+k}{12+k}\). Il primo passo è \(\frac{13}{12}\), l'ultimo \(\frac{24}{23}\), e in cent valgono circa 139 e 74. Un passo è quasi il doppio dell'altro.</p>
+<p>Il numero \(2^{1/12}\) è irrazionale. Se fosse \(a/b\) con \(a,b\) interi positivi primi fra loro, si avrebbe \(a^{12}=2b^{12}\). Allora \(a\) sarebbe pari, \(a=2c\), e \(b^{12}=2^{11}c^{12}\) renderebbe pari anche \(b\), contro l'ipotesi. La catena delle quinte pure non si chiude mai, la catena dei semitoni equabili si chiude esattamente dopo dodici passi. Non c'è contraddizione, perché i due sistemi usano generatori diversi.</p>
+
+<h3>I tasti della chitarra</h3>
+<p>A tensione e densità fissate la frequenza di una corda è inversamente proporzionale alla parte che vibra. Per salire di \(n\) semitoni la corda deve vibrare per una lunghezza</p>
+\[ L_n=L\,2^{-n/12},\qquad d_n=L-L_n=L\bigl(1-2^{-n/12}\bigr), \]
+<p>dove \(L\) è la corda a vuoto e \(d_n\) la distanza del tasto \(n\) dal capotasto. Per una corda di 650 mm i valori calcolati, arrotondati al decimo di millimetro, sono questi.</p>
+<div class="tabella"><table class="dati">
+<tr><th>tasto \(n\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>7</td><td>12</td></tr>
+<tr><th>parte che vibra \(L_n\) (mm)</th><td>613,5</td><td>579,1</td><td>546,6</td><td>515,9</td><td>486,9</td><td>433,8</td><td>325,0</td></tr>
+<tr><th>distanza dal capotasto \(d_n\) (mm)</th><td>36,5</td><td>70,9</td><td>103,4</td><td>134,1</td><td>163,1</td><td>216,2</td><td>325,0</td></tr>
+</table></div>
+<p>La distanza fra due tasti consecutivi è \(d_{n+1}-d_n=L\,2^{-n/12}\bigl(1-2^{-1/12}\bigr)\). Diminuisce salendo, e anche queste distanze formano una progressione geometrica di ragione \(2^{-1/12}\approx0{,}9439\). Fra il capotasto e il primo tasto ci sono 36,5 mm, fra l'undicesimo e il dodicesimo 19,3 mm. Sono numeri calcolati. Su una chitarra vera le misure se ne discostano di poco, anche perché il dito che preme la corda ne aumenta un poco la tensione, un effetto che il modello trascura.</p>
+
+<h3>Il logaritmo in base 2 e i cent</h3>
+<p>Per \(x>0\) il numero \(\log_2 x\) è l'esponente a cui va elevato 2 per ottenere \(x\), cioè \(y=\log_2 x\) se e solo se \(2^y=x\). Così \(\log_2 8=3\), \(\log_2\tfrac12=-1\), \(\log_2\sqrt2=\tfrac12\). Dalle proprietà delle potenze discendono quelle del logaritmo.</p>
+\[ \log_2(xy)=\log_2x+\log_2y,\qquad \log_2\frac xy=\log_2x-\log_2y,\qquad \log_2 x^a=a\log_2x . \]
+<p>La prima si dimostra in una riga. Se \(2^u=x\) e \(2^v=y\), allora \(2^{u+v}=xy\), quindi \(\log_2(xy)=u+v\). Il cent di un rapporto \(r>0\) è</p>
+\[ C(r)=1200\log_2 r . \]
+<p>L'ottava vale 1200 cent, il semitono equabile 100, e \(C(rs)=C(r)+C(s)\). Intervalli in fila, che si moltiplicano, diventano lunghezze che si sommano. Un cent corrisponde al rapporto \(2^{1/1200}\approx1{,}000578\), cioè a circa lo 0,058% di frequenza. Non è un centesimo di hertz né un aumento dell'uno per cento, e il malinteso è frequente.</p>
+<p>Il confronto fra due intervalli \(r_a\) e \(r_p\) si fa con lo scarto con segno \(E=C(r_a)-C(r_p)=C(r_a/r_p)\). Uno scarto positivo indica un intervallo più largo.</p>
+
+<h3>Tre accordature a confronto</h3>
+<p>La tabella dà le note della scala di Do in tre accordature, in cent sopra il Do. La scala naturale è quella che usa anche il numero 5, con la terza \(5/4\) incontrata nell'Anno II.</p>
+<div class="tabella"><table class="dati">
+<tr><th>nota</th><th>pitagorica (rapporto · cent)</th><th>naturale (rapporto · cent)</th><th>equabile (cent)</th></tr>
+<tr><td>Do</td><td>1 · 0</td><td>1 · 0</td><td>0</td></tr>
+<tr><td>Re</td><td>9/8 · 203,9</td><td>9/8 · 203,9</td><td>200</td></tr>
+<tr><td>Mi</td><td>81/64 · 407,8</td><td>5/4 · 386,3</td><td>400</td></tr>
+<tr><td>Fa</td><td>4/3 · 498,0</td><td>4/3 · 498,0</td><td>500</td></tr>
+<tr><td>Sol</td><td>3/2 · 702,0</td><td>3/2 · 702,0</td><td>700</td></tr>
+<tr><td>La</td><td>27/16 · 905,9</td><td>5/3 · 884,4</td><td>900</td></tr>
+<tr><td>Si</td><td>243/128 · 1109,8</td><td>15/8 · 1088,3</td><td>1100</td></tr>
+<tr><td>Do</td><td>2 · 1200</td><td>2 · 1200</td><td>1200</td></tr>
+</table></div>
+<p>Si leggono tre cose. La quinta equabile è più stretta di quella pura di 1,955 cent, una differenza che pochi sentono. La terza equabile, 400 cent, è più larga di quella naturale di 13,7 cent, e la differenza si sente bene in un accordo tenuto. La terza pitagorica supera quella naturale di 21,5 cent, il comma sintonico \(81/80\).</p>
+<div class="teor"><b>Proposizione.</b> Ogni quinta equabile è più stretta della quinta pura esattamente di un dodicesimo del comma pitagorico \(P=3^{12}/2^{19}\), misurato in cent.</div>
+<div class="dim"><i>Dimostrazione.</i> Dodici quinte equabili fanno sette ottave, quindi \(12\cdot700=8400\) cent. Dodici quinte pure fanno \(12\,C(3/2)=C\bigl((3/2)^{12}\bigr)=C(2^7)+C(P)=8400+C(P)\). La differenza totale è \(C(P)\approx23{,}46\) cent, distribuita in parti uguali su dodici quinte, cioè \(23{,}46/12\approx1{,}955\) cent per quinta.</div>
+<p>Nella moltiplicazione dei rapporti la stessa cosa si scrive \(2^{7/12}=\frac32\,P^{-1/12}\), meno trasparente. Il logaritmo trasforma la distribuzione del comma in una divisione ordinaria per dodici.</p>
+
+<div class="storia"><span class="tit">Nepero, Ellis e un titolo di Bach</span>
+John Napier, Nepero (1550-1617), pubblicò nel 1614 la <em>Mirifici logarithmorum canonis descriptio</em>, con le tavole dei logaritmi, nate per trasformare in addizioni le moltiplicazioni dei calcoli astronomici. Il cent fu introdotto da Alexander J. Ellis nel 1885. Il titolo del <em>Clavicembalo ben temperato</em> di Bach non identifica da solo un'accordatura precisa, e «ben temperato» non vuol dire «equabile». Conviene dirlo in classe, perché la confusione è diffusa anche nei libri.</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Il temperamento equabile e i cent</span>
+<ol>
+<li>Da 261,6 Hz a 523,3 Hz in dodici passi di 21,8 Hz. Calcolate il rapporto del primo passo e quello dell'ultimo. Sono lo stesso intervallo? <span class="spazio"></span></li>
+<li>Ogni semitono moltiplica la frequenza per \(r\), e dodici semitoni fanno un'ottava. Scrivete l'equazione per \(r\) e risolvetela. <span class="spazio"></span></li>
+<li>Con \(f(n)=440\cdot2^{n/12}\) completate (il Do è 9 semitoni sotto il La).
+<div class="tabella"><table class="dati">
+<tr><th>nota</th><td>Do</td><td>Re</td><td>Mi</td><td>Fa</td><td>Sol</td><td>La</td><td>Si</td><td>Do</td></tr>
+<tr><th>\(n\)</th><td>−9</td><td>−7</td><td></td><td></td><td></td><td>0</td><td></td><td></td></tr>
+<tr><th>\(f\) (Hz)</th><td></td><td></td><td></td><td></td><td></td><td>440</td><td></td><td></td></tr>
+</table></div></li>
+<li>Una corda di chitarra è lunga 650 mm. Calcolate la parte che vibra premendo il primo, il secondo e il dodicesimo tasto, e il rapporto fra due lunghezze consecutive. I tasti si avvicinano salendo: che cosa resta uguale? <span class="spazio"></span><span class="spazio"></span></li>
+<li>Completate: \(\log_2 8=\) … \(\log_2\tfrac12=\) … \(\log_2\sqrt2=\) … \(\log_2\tfrac32\approx\) … \(\log_2\tfrac54\approx\) … <span class="spazio"></span></li>
+<li>Calcolate in cent la quinta pura \(3/2\), la terza pura \(5/4\) e la quarta pura \(4/3\), e confrontatele con 700, 400 e 500. Quale accordatura si allontana di più dalla terza pura? <span class="spazio"></span><span class="spazio"></span></li>
+<li>Completate la tabella in cent sopra il Do.
+<div class="tabella"><table class="dati">
+<tr><th>nota</th><th>pitagorica</th><th>naturale</th><th>equabile</th></tr>
+<tr><td>Mi</td><td>81/64 · </td><td>5/4 · </td><td></td></tr>
+<tr><td>Sol</td><td>3/2 · </td><td>3/2 · </td><td></td></tr>
+<tr><td>La</td><td>27/16 · </td><td>5/3 · </td><td></td></tr>
+</table></div></li>
+<li>Dodici quinte pure superano sette ottave di un comma pitagorico, circa 23,46 cent. Di quanto è più stretta ogni quinta equabile rispetto a quella pura? <span class="spazio"></span></li>
+</ol></div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Passi uguali in hertz.</b> È l'idea naturale, e va lasciata esprimere. Si scioglie confrontando il primo e l'ultimo rapporto, e ricordando dall'Anno I che gli intervalli si moltiplicano.</li>
+<li><b>Il cent come centesimo di hertz.</b> Oppure come un per cento della frequenza. Si fa calcolare \(2^{1/1200}\) e si vede che un cent è lo 0,058%, e che un semitono è 26 Hz vicino al La 440 e 6,5 Hz vicino al La 110.</li>
+<li><b>I tasti a distanze uguali.</b> Chi guarda una chitarra nota che i tasti si avvicinano, ma non sa dire di quanto. Il rapporto costante fra lunghezze consecutive è la scoperta da fare con il righello, prima della formula.</li>
+<li><b>Il logaritmo della somma.</b> Qualcuno scrive \(\log_2(x+y)=\log_2x+\log_2y\). Si torna alla definizione con un esempio numerico. \(\log_2(4+4)=3\), mentre \(\log_2 4+\log_2 4=4\). La regola giusta riguarda il prodotto, \(\log_2(4\cdot4)=4\).</li>
+<li><b>«Ben temperato» come sinonimo di «equabile».</b> Lo si trova in molti testi. Si dice una volta, chiaramente, che sono due cose diverse.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Con il La a 440 Hz, calcolate nel temperamento equabile il Do nove semitoni sotto e il Sol sette semitoni sopra quel Do. Quanto vale la quinta pura sopra lo stesso Do? Di quanti cent differiscono i due Sol?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Do \(=440\cdot2^{-9/12}\approx261{,}63\) Hz, Sol \(=440\cdot2^{-2/12}\approx392{,}00\) Hz. La quinta pura dà \(261{,}63\cdot\frac32\approx392{,}44\) Hz. Lo scarto è \(1200\log_2(392{,}00/392{,}44)\approx-1{,}96\) cent, cioè \(700-701{,}96\). Per confrontare due sistemi va tenuta fissa la stessa nota di riferimento.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Quanti hertz misura un semitono equabile sopra il La a 110 Hz, sopra il La a 440 Hz e sopra il La a 1760 Hz? Quanti cent?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il semitono sopra \(f\) misura \(f(2^{1/12}-1)\approx0{,}0595\,f\) hertz, cioè circa 6,54 Hz, 26,16 Hz e 104,66 Hz. In cent misura sempre 100. La differenza in hertz quadruplica a ogni due ottave, quella in cent resta la stessa.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(2^{1/12}\) è irrazionale. Dimostrate poi che \(2^{k/12}\) è razionale solo per \(k\) multiplo di 12.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(2^{1/12}=a/b\) con \(a,b\) primi fra loro, \(a^{12}=2b^{12}\), quindi \(a\) è pari, \(a=2c\), e \(2^{12}c^{12}=2b^{12}\) dà \(b^{12}=2^{11}c^{12}\), quindi anche \(b\) è pari: assurdo. Per la seconda parte sia \(k\ge0\) e \(2^{k/12}=a/b\) con \(a,b\) interi positivi. Allora \(a^{12}=2^k b^{12}\). Se \(2^s\) e \(2^t\) sono le massime potenze di 2 che dividono \(a\) e \(b\), per la fattorizzazione unica l'esponente di 2 è \(12s\) a sinistra e \(k+12t\) a destra, quindi \(k=12(s-t)\) è multiplo di 12. Per \(k&lt;0\) basta osservare che \(2^{k/12}\) è il reciproco di \(2^{-k/12}\), e il reciproco di un razionale non nullo è razionale.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">calcolo</span>
+<p>Per salire di un semitono equabile agendo solo sulla tensione di una corda, per quale fattore va moltiplicata la tensione? Ricordate che la frequenza è proporzionale alla radice quadrata della tensione.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Serve \(\sqrt{\tau'/\tau}=2^{1/12}\), quindi \(\tau'/\tau=2^{2/12}=2^{1/6}\approx1{,}1225\). La tensione va aumentata di circa il 12%, mentre per lo stesso semitono la lunghezza va ridotta solo del 5,6%, del fattore \(2^{-1/12}\approx0{,}944\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">modello</span>
+<p>Su una chitarra con corda di 650 mm, quanto distano il primo e il secondo tasto? E l'undicesimo e il dodicesimo? Spiegate perché il rapporto fra le due distanze è \(2^{-10/12}\).</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Da \(d_{n+1}-d_n=L\,2^{-n/12}(1-2^{-1/12})\) si ha, per \(n=1\), circa 34,4 mm e, per \(n=11\), circa 19,3 mm. Il rapporto è \(\frac{2^{-11/12}}{2^{-1/12}}=2^{-10/12}\approx0{,}561\), perché il fattore \(L(1-2^{-1/12})\) si semplifica. In generale le distanze fra tasti consecutivi formano una progressione geometrica di ragione \(2^{-1/12}\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che ogni quinta equabile è più stretta della quinta pura di un dodicesimo del comma pitagorico, misurato in cent. Fate lo stesso per la terza maggiore: tre terze equabili fanno un'ottava, tre terze pure \(5/4\) no. Di quanto è più larga ogni terza equabile?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La prima parte è la proposizione della pagina. Per la terza, \((5/4)^3=125/64\), e all'ottava mancano \(\frac{2}{125/64}=\frac{128}{125}\), cioè \(C(128/125)\approx41{,}06\) cent. Tre terze equabili fanno esattamente 1200 cent, quindi ognuna è più larga della terza pura di \(41{,}06/3\approx13{,}69\) cent, il valore della tabella.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">calcolo</span>
+<p>Il settimo armonico di un Do è un Si♭ con rapporto \(7/4\) rispetto al Do. Di quanti cent si allontana dal Si♭ equabile, 1000 cent sopra il Do?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(C(7/4)=1200\log_2 1{,}75\approx968{,}83\) cent, quindi circa 31,17 cent sotto il Si♭ equabile. Per questo il settimo armonico suona «calante» a chi lo confronta con il pianoforte.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 8</span><span class="liv">argomentazione</span>
+<p>Un libro scrive che la quarta equabile ha rapporto \(2^{5/7}\). Il libro sbaglia: dimostratelo e correggete.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La quarta equabile è fatta di cinque semitoni su dodici, quindi il rapporto è \(2^{5/12}\approx1{,}3348\), cioè 500 cent, vicino a \(4/3\approx1{,}3333\). Invece \(2^{5/7}\approx1{,}6407\) vale circa 857 cent, un intervallo fra la sesta minore e la sesta maggiore. L'errore, che scambia il 12 con il 7, si trova in Ferrante.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Un collega di musica, dove c'è, o uno studente che suona può accordare una chitarra a orecchio e poi con l'accordatore, e la classe confronta le due accordature in cent. Il collega di storia può raccontare Nepero e il problema dei calcoli astronomici che le sue tavole volevano risolvere.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<p>Una chitarra e un righello o un metro a nastro, calcolatrici scientifiche, casse per il laboratorio.</p>
+<div class="materiali">
+<a href="#/lab/temperamenti"><span class="ico">♪</span><span>Laboratorio «Temperamenti»<small>quinte e terze in cent, ascolto</small></span></a>
+<a href="#/p/glossario"><span class="ico">↗</span><span>Glossario<small>cent, comma, temperamento</small></span></a>
+</div>
+</section>

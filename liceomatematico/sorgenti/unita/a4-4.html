@@ -1,0 +1,175 @@
+<!--
+id: a4-4
+anno: 4
+ordine: 4
+tipo: incontro
+etichetta: Incontro 4
+titolo: Una corda fatta di numeri
+corto: Karplus-Strong
+breve: Dieci righe di Python generano una successione di numeri che, ascoltata, suona come una corda pizzicata. La classe spiega con la prostaferesi perché ha quell'altezza e perché le armoniche acute si spengono prima.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: successioni definite per ricorrenza, prostaferesi (incontro 1), armoniche (incontro 2), cent (Anno III)
+lab: karplus
+parole: Karplus-Strong, successione ricorsiva, media, ritardo, Python, file WAV, campioni, altezza, smorzamento, armoniche, prostaferesi, cent
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Una lista di numeri a caso, a cui si applica sempre la stessa media, può suonare come una chitarra?<span class="mini">Conviene far ascoltare il suono prima di mostrare il programma, e porre la domanda subito dopo: «Che cosa c'è dentro, secondo voi?».</span></p>
+<p>Le corde degli incontri precedenti erano oggetti fisici descritti da funzioni. Qui la corda è una successione definita per ricorrenza, \(g_n=\frac12(g_{n-p}+g_{n-p-1})\), che il computer calcola 44 100 volte al secondo e che l'altoparlante trasforma in suono. Il risultato somiglia molto a una corda pizzicata, e la ragione si trova con la stessa formula di prostaferesi che ha spiegato i battimenti. Per gli studenti è il primo incontro con l'idea di un suono digitale, che l'incontro 5 svilupperà, e con un algoritmo di cui si può dimostrare il comportamento.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>Ascoltare prima di capire.</b> Si fa sentire il file prodotto dal programma (o il <a href="#/lab/karplus">laboratorio Karplus-Strong</a>) e se ne misura l'altezza con phyphox, leggendo il primo picco dello spettro: circa 439 Hz, quasi un La. Si chiede da dove venga. Poi si mostra il programma. Sono dieci righe, e la riga che conta è una sola.</div></li>
+<li><span class="min">25'</span><div><b>La successione a mano.</b> Con \(p=3\) e i valori iniziali 1, 0, \(-1\), 0 i gruppi calcolano a mano i termini successivi (scheda, attività 1) e li riportano su un grafico. Si vedono due cose. Lo schema si ripete circa ogni tre campioni e mezzo, e diventa sempre più liscio e più piccolo. Sono l'altezza e lo smorzamento, che il resto dell'incontro spiega.</div></li>
+<li><span class="min">30'</span><div><b>L'altezza.</b> Si dimostra con la prostaferesi l'identità \(\frac12[\sin\omega k+\sin\omega(k-1)]=\cos\frac\omega2\sin\omega(k-\frac12)\) (attività 2). La media di due campioni consecutivi ritarda la sinusoide di mezzo campione e la riduce. Ogni giro del ritardo dura quindi \(p+\frac12\) campioni, e l'altezza è \(\frac{N}{p+\frac12}\). Con \(N=44\,100\) e \(p=100\) vengono 438,8 Hz, come misurato. La tabella dell'attività 3 mostra quali altezze si possono ottenere, e che il La a 440 Hz non è fra queste.</div></li>
+<li><span class="min">20'</span><div><b>Lo smorzamento.</b> A ogni giro l'armonica \(m\) viene moltiplicata per \(\cos\frac{\pi m}{p+\frac12}\), un numero tanto più piccolo quanto più \(m\) è grande. Con la calcolatrice (attività 4) si trova che dopo un secondo la fondamentale ha perso circa il 19% dell'ampiezza e la quinta armonica più del 99%. È quello che fa una corda vera, che parte brillante e si spegne cupa.</div></li>
+<li><span class="min">10'</span><div><b>Una variante.</b> Si cambia il segno, \(g_n=-\frac12(g_{n-p}+g_{n-p-1})\), e si ascolta. Il suono scende di un'ottava e diventa più vuoto. Si chiede di prevederlo con lo stesso ragionamento (attività 5), e si lascia la spiegazione completa come esercizio.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora comprende l'ascolto, il programma e la successione a mano (40 minuti); negli ultimi dieci minuti la classe confronta i grafici dei gruppi e scrive le due osservazioni, il periodo di circa tre campioni e mezzo e il segnale che si smorza. La seconda ora spiega le due osservazioni, altezza e smorzamento, e termina con la variante del segno. Se in aula non ci sono computer, preparate prima il file e usate il laboratorio per le varianti.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Il programma</h3>
+<p>Un suono digitale è una successione di numeri, i campioni, che l'altoparlante riproduce a ritmo fisso, \(N\) al secondo. Il programma riempie i primi \(p+1\) campioni con numeri a caso fra \(-1\) e 1, il «pizzico», e calcola ogni campione successivo come media di due campioni precedenti, quello di \(p\) posti prima e quello di \(p+1\) posti prima. Poi scrive i numeri in un file audio. Serve Python con la libreria <code>numpy</code>; il modulo <code>wave</code> è già incluso.</p>
+<pre><code>import numpy as np, wave
+N = 44100      # campioni al secondo
+p = 100        # ritardo
+g = list(np.random.uniform(-1, 1, p + 1))   # il pizzico
+for n in range(p + 1, 2 * N):               # due secondi
+    g.append(0.5 * (g[n - p] + g[n - p - 1]))
+dati = np.int16(np.array(g) * 30000)
+with wave.open('corda.wav', 'wb') as f:
+    f.setnchannels(1); f.setsampwidth(2); f.setframerate(N)
+    f.writeframes(dati.tobytes())</code></pre>
+<p>Le ultime tre righe convertono i numeri in interi a 16 bit e scrivono il file <code>corda.wav</code>, un canale, 44 100 campioni al secondo. Il programma è stato provato, e lo spettro del file ha la fondamentale a 438,8 Hz e i picchi ai suoi multipli. Il pizzico è rumore, diverso a ogni esecuzione, e le armoniche partono con ampiezze diverse. Può capitare che la seconda armonica, a circa 877 Hz, sia il picco più alto per tutto il primo secondo; in una prova su 40 esecuzioni è successo circa una volta su tre. La nota che si sente resta la fondamentale, e nello spettro si legge il primo picco, non il più alto.</p>
+
+<h3>La media di due campioni</h3>
+<p>Si misura la frequenza in radianti per campione. Una sinusoide di \(f\) hertz, campionata \(N\) volte al secondo, è la successione \(\sin(\omega k)\) con \(\omega=\frac{2\pi f}{N}\).</p>
+<div class="teor"><b>Proposizione.</b> Per ogni \(\omega\) e ogni \(k\), \[ \tfrac12\bigl[\sin\omega k+\sin\omega(k-1)\bigr]=\cos\frac\omega2\,\sin\omega\Bigl(k-\frac12\Bigr). \] La media di due campioni consecutivi di una sinusoide è la stessa sinusoide, ritardata di mezzo campione e moltiplicata per \(\cos\frac\omega2\).</div>
+<div class="dim"><i>Dimostrazione.</i> È la prostaferesi \(\sin a+\sin b=2\sin\frac{a+b}2\cos\frac{a-b}2\) con \(a=\omega k\) e \(b=\omega(k-1)\), per cui \(\frac{a+b}2=\omega(k-\frac12)\) e \(\frac{a-b}2=\frac\omega2\).</div>
+<p>Il fattore \(\cos\frac\omega2\) è vicino a 1 per le frequenze basse e diminuisce al crescere di \(\omega\), fino a 0 per \(\omega=\pi\), cioè per \(f=\frac N2\). La media lascia quasi intatte le frequenze basse e attenua quelle alte. In linguaggio tecnico è un filtro passa-basso.</p>
+
+<h3>L'altezza</h3>
+<p>La ricorrenza dice che il nuovo campione è la media di due campioni presi \(p\) e \(p+1\) posti prima. Una componente \(\sin\omega n\) del segnale, dopo un giro, ritorna ritardata di \(p\) campioni più il mezzo campione della media, cioè di \(p+\frac12\) campioni, e ridotta del fattore \(\cos\frac\omega2\). Perché la componente si ripeta in fase, il ritardo deve corrispondere a un numero intero di oscillazioni.</p>
+\[ \omega\Bigl(p+\frac12\Bigr)=2\pi m,\qquad\text{cioè}\qquad f=m\,\frac{N}{p+\frac12},\quad m=1,2,3,\dots \]
+<p>Le frequenze che sopravvivono sono i multipli di \(f_1=\frac N{p+\frac12}\), una serie armonica, come quella di una corda. Con \(N=44\,100\) e \(p=100\) si ha \(f_1=\frac{44\,100}{100{,}5}\approx438{,}8\) Hz. Il ragionamento è approssimato, perché la riduzione di ampiezza sposta di pochissimo le frequenze. Il controllo numerico lo conferma. L'equazione \(z^{p+1}=\frac{1+z}{2}\), che si ottiene cercando soluzioni \(g_n=z^n\), ha per \(p=100\) una radice di modulo 0,999995 il cui argomento corrisponde a 438,806 Hz.</p>
+<p>Poiché \(p\) è intero, le altezze possibili formano un insieme discreto. Con \(p=100\) si ha 438,8 Hz, con \(p=99\) 443,2 Hz: il La a 440 Hz cade in mezzo, a 4,7 cent dal primo e a 12,6 cent dal secondo. La distanza fra le altezze date da \(p\) e da \(p+1\) vale \(1200\log_2\frac{p+1{,}5}{p+0{,}5}\) cent. Sono circa 17 cent fra \(p=100\) e \(p=101\), e circa 173 cent fra \(p=9\) e \(p=10\), dove si passa da 4642 a 4200 Hz. Per le note acute il passo è più largo di un semitono.</p>
+
+<h3>Lo smorzamento delle armoniche alte</h3>
+<p>A ogni giro l'armonica \(m\), con \(\omega=\frac{2\pi m}{p+1/2}\), viene moltiplicata per</p>
+\[ c_m=\cos\frac{\pi m}{p+\frac12}. \]
+<p>In un secondo i giri sono circa \(f_1\), quindi dopo un secondo l'ampiezza è moltiplicata per \(c_m^{\,f_1}\). Per \(p=100\) si ottengono questi valori.</p>
+<div class="tabella"><table class="dati">
+<tr><th>armonica \(m\)</th><th class="n">fattore per giro</th><th class="n">dopo 1 s</th><th class="n">in decibel</th><th class="n">tempo per dimezzarsi</th></tr>
+<tr><td>1</td><td class="n">0,99951</td><td class="n">0,807</td><td class="n">−1,9 dB</td><td class="n">3,2 s</td></tr>
+<tr><td>2</td><td class="n">0,99805</td><td class="n">0,424</td><td class="n">−7,5 dB</td><td class="n">0,81 s</td></tr>
+<tr><td>3</td><td class="n">0,99561</td><td class="n">0,145</td><td class="n">−16,8 dB</td><td class="n">0,36 s</td></tr>
+<tr><td>5</td><td class="n">0,98781</td><td class="n">0,0046</td><td class="n">−46,7 dB</td><td class="n">0,13 s</td></tr>
+</table></div>
+<p>Il tempo di dimezzamento scala circa come \(\frac1{m^2}\), perché \(-\ln\cos x\approx\frac{x^2}2\) per \(x\) piccolo. Raddoppiando l'ordine dell'armonica, il suo decadimento diventa circa quattro volte più rapido. Il suono parte con tutte le armoniche del rumore iniziale e si riduce in fretta a poche armoniche gravi, come nella corda pizzicata.</p>
+
+<h3>Il segno meno</h3>
+<p>Con \(g_n=-\frac12(g_{n-p}+g_{n-p-1})\) ogni giro cambia anche il segno. Una componente torna in fase dopo due giri, oppure dopo un giro se il ritardo vale un numero dispari di mezze oscillazioni, \(\omega(p+\frac12)=\pi(2m+1)\). Le frequenze sono \((2m+1)\frac{N}{2p+1}\). Con \(p=100\) la fondamentale scende a \(\frac{44\,100}{201}\approx219{,}4\) Hz, un'ottava sotto, e restano solo le armoniche dispari. Nella simulazione la seconda e la quarta armonica sono di centinaia di volte più deboli della prima e della terza.</p>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Una corda fatta di numeri</span>
+<ol>
+<li>Con \(p=3\) la regola è \(g_n=\frac12(g_{n-3}+g_{n-4})\). Partite da \(g_0=1\), \(g_1=0\), \(g_2=-1\), \(g_3=0\) e completate la tabella. Poi disegnate i punti \((n,g_n)\).
+<div class="tabella"><table class="dati">
+<tr><th>\(n\)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th></tr>
+<tr><td>\(g_n\)</td><td>1</td><td>0</td><td>−1</td><td>0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Ogni quanti campioni, circa, si ripete lo schema? Che cosa succede ai valori?<span class="spazio"></span><span class="spazio"></span></li>
+<li>Dimostrate che \(\frac12\bigl[\sin\omega k+\sin\omega(k-1)\bigr]=\cos\frac\omega2\sin\omega\bigl(k-\frac12\bigr)\). Spiegate a parole che cosa fa la media di due campioni a una sinusoide.<span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Con \(N=44\,100\) campioni al secondo l'altezza è circa \(\frac{N}{p+1/2}\). Completate.
+<div class="tabella"><table class="dati">
+<tr><th>\(p\)</th><th>200</th><th>100</th><th>99</th><th>50</th><th>10</th><th>9</th></tr>
+<tr><td>altezza (Hz)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+Quale \(p\) dà la nota più vicina a 440 Hz? Di quanti cent si sbaglia?<span class="spazio"></span><span class="spazio"></span></li>
+<li>Con \(p=100\), a ogni giro l'armonica \(m\) viene moltiplicata per \(\cos\frac{\pi m}{100{,}5}\), e in un secondo i giri sono circa 439. Calcolate quanto resta, dopo un secondo, della prima, della seconda e della quinta armonica.<span class="spazio"></span><span class="spazio"></span></li>
+<li>Se nella regola si mette un segno meno, \(g_n=-\frac12(g_{n-p}+g_{n-p-1})\), dopo quanti giri una componente torna uguale? Che altezza prevedete con \(p=100\)?<span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+<details class="sol"><summary>Soluzioni della scheda</summary><div>
+<p>1. Da \(n=4\) a \(n=13\): 0,5; −0,5; −0,5; 0,25; 0; −0,5; −0,125; 0,125; −0,25; −0,3125. Lo schema si ripete circa ogni tre campioni e mezzo, e i valori si appiattiscono e si riducono.</p>
+<p>2. Si applica \(\sin a+\sin b=2\sin\frac{a+b}2\cos\frac{a-b}2\) con \(a=\omega k\), \(b=\omega(k-1)\). La media restituisce la stessa sinusoide, spostata indietro di mezzo campione e moltiplicata per \(\cos\frac\omega2\), che è minore di 1.</p>
+<p>3. Circa 220,0; 438,8; 443,2; 873,3; 4200; 4642 Hz. Il più vicino a 440 Hz è \(p=100\), circa 4,7 cent sotto.</p>
+<p>4. Circa 0,81 per la prima, 0,42 per la seconda, 0,005 per la quinta.</p>
+<p>5. Dopo due giri, perché ogni giro cambia il segno. Il periodo raddoppia e l'altezza scende di un'ottava, a circa \(\frac{44\,100}{201}\approx219{,}4\) Hz.</p>
+</div></details>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>«Il periodo è \(p\)».</b> Dopo il primo giro molti si aspettano un periodo di \(p\) campioni. La tabella fatta a mano con \(p=3\) mostra che lo schema si ripete dopo un po' più di 3 campioni, e il mezzo campione va spiegato con l'identità.</li>
+<li><b>Hertz e radianti per campione.</b> Nella proposizione \(\omega\) si misura in radianti per campione, non per secondo. Conviene tenere sempre scritto \(\omega=\frac{2\pi f}{N}\) alla lavagna.</li>
+<li><b>Il rumore iniziale.</b> Gli studenti si stupiscono che numeri a caso diano una nota. Si fa notare che i numeri a caso contengono tutte le frequenze, e la ricorrenza conserva solo i multipli di \(f_1\).</li>
+<li><b>Indici del programma.</b> In Python la lista parte da 0 e <code>range(p + 1, 2 * N)</code> si ferma prima di \(2N\). Chi modifica il programma sbaglia spesso di un posto, e il suono cambia di poco. Si fa controllare il primo termine calcolato, \(g_{p+1}=\frac12(g_1+g_0)\).</li>
+<li><b>Il volume.</b> Moltiplicando per un numero troppo grande prima di convertire in interi a 16 bit, i valori escono dall'intervallo e il suono gracchia. Il fattore 30 000 resta sotto il limite di 32 767.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Con \(N=44\,100\), quale valore di \(p\) dà l'altezza più vicina al La a 440 Hz? Di quanti cent si sbaglia, e in quale verso?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Servirebbe \(p+\frac12=\frac{44\,100}{440}\approx100{,}23\), che non è della forma intero più mezzo. Con \(p=100\) si ha \(\frac{44\,100}{100{,}5}\approx438{,}81\) Hz, cioè \(1200\log_2\frac{440}{438{,}81}\approx4{,}7\) cent sotto. Con \(p=99\) si ha circa 443,22 Hz, 12,6 cent sopra. La scelta migliore è \(p=100\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Calcolate le altezze per \(p=10\) e \(p=9\) e la distanza fra le due in cent. Perché con Karplus-Strong le note acute sono difficili da intonare?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(\frac{44\,100}{10{,}5}=4200\) Hz e \(\frac{44\,100}{9{,}5}\approx4642{,}1\) Hz. La distanza è \(1200\log_2\frac{10{,}5}{9{,}5}\approx173\) cent, più di un semitono. In generale fra \(p\) e \(p+1\) ci sono \(1200\log_2\frac{p+1{,}5}{p+0{,}5}\) cent, una quantità che cresce quando \(p\) diminuisce: per le note acute \(p\) è piccolo e i passi sono larghi.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che la media di tre campioni consecutivi verifica \(\frac13\bigl[\sin\omega(k+1)+\sin\omega k+\sin\omega(k-1)\bigr]=\frac{1+2\cos\omega}{3}\sin\omega k\). Che altezza ha la ricorrenza \(g_n=\frac13(g_{n-p}+g_{n-p-1}+g_{n-p-2})\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Per la prostaferesi \(\sin\omega(k+1)+\sin\omega(k-1)=2\sin\omega k\cos\omega\); aggiungendo \(\sin\omega k\) e dividendo per 3 si ha la formula. Nella ricorrenza il nuovo campione è la media dei campioni di \(p\), \(p+1\) e \(p+2\) posti prima, centrata su quello di \(p+1\) posti prima. Il ritardo di un giro è \(p+1\) campioni, e l'altezza è circa \(\frac{N}{p+1}\), per \(p=100\) circa 436,6 Hz. Il fattore \(\frac{1+2\cos\omega}3\) è più piccolo di \(\cos\frac\omega2\) per le frequenze basse, quindi il suono si spegne prima.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">modello</span>
+<p>Spiegate perché l'altezza è circa \(\frac N{p+1/2}\) e non \(\frac Np\). Che cosa cambierebbe se il programma usasse \(N=22\,050\) campioni al secondo con lo stesso \(p\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Il nuovo campione dipende da due campioni distanti \(p\) e \(p+1\). Per la proposizione, la loro media è la stessa sinusoide ritardata di mezzo campione, quindi un giro equivale a un ritardo di \(p+\frac12\) campioni. Una componente sopravvive in fase se in quel ritardo compie un numero intero di oscillazioni, e la più grave fa un'oscillazione in \(p+\frac12\) campioni, cioè in \(\frac{p+1/2}{N}\) secondi. Con \(N=22\,050\) lo stesso numero di campioni dura il doppio, e l'altezza si dimezza: con \(p=100\) circa 219,4 Hz.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">calcolo</span>
+<p>Con \(p=100\) calcolate dopo quanto tempo la prima e la seconda armonica si sono ridotte a metà. Verificate che il rapporto fra i due tempi è circa 4.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>A ogni giro l'armonica \(m\) è moltiplicata per \(c_m=\cos\frac{\pi m}{100{,}5}\), e i giri al secondo sono \(f_1\approx438{,}8\). Si dimezza dopo \(t\) secondi con \(c_m^{\,f_1t}=\frac12\), cioè \(t=\frac{\ln2}{-f_1\ln c_m}\). Si ottiene circa 3,23 s per \(m=1\) e 0,81 s per \(m=2\), con rapporto circa 4,0. Il motivo è che \(-\ln\cos x\approx\frac{x^2}2\), e raddoppiare \(m\) quadruplica \(x^2\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">modello</span>
+<p>Con il segno meno, \(g_n=-\frac12(g_{n-p}+g_{n-p-1})\), dimostrate che le frequenze che sopravvivono sono i multipli dispari di \(\frac{N}{2p+1}\). Quanto vale la fondamentale per \(p=100\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Dopo un giro una componente \(\sin\omega n\) ritorna ritardata di \(p+\frac12\) campioni, moltiplicata per \(\cos\frac\omega2\) e cambiata di segno. Cambiare segno equivale a sfasare di \(\pi\). Torna in fase se \(\omega(p+\frac12)+\pi\) è multiplo di \(2\pi\), cioè \(\omega(p+\frac12)=\pi(2m+1)\). In hertz \(f=\frac{\omega N}{2\pi}=(2m+1)\frac{N}{2p+1}\), i multipli dispari di \(\frac N{2p+1}\). Per \(p=100\) la fondamentale è circa 219,4 Hz, un'ottava sotto 438,8 Hz.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">problema aperto</span>
+<p>Il suono di Karplus-Strong si spegne in fretta per le note acute. Proponete una modifica della ricorrenza che lo faccia durare di più, e verificatela con il programma.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Una possibilità è usare una media pesata, \(g_n=(1-s)g_{n-p}+s\,g_{n-p-1}\) con \(s\) piccolo. Per \(s=\frac12\) si ritrova l'algoritmo. Per \(s\) vicino a 0 il nuovo campione copia quasi esattamente il vecchio, il fattore per giro si avvicina a 1 e il suono dura di più, mentre il ritardo diventa circa \(p+s\) campioni e l'altezza sale un poco. Con \(s=0\) la successione è periodica e il suono non si spegne mai. La verifica al computer consiste nel misurare con phyphox l'altezza e ascoltare la durata per alcuni valori di \(s\).</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di informatica può riscrivere il programma con la classe, aggiungere una melodia di più note e discutere perché la lista cresce in memoria. Con un musicista si confronta il suono sintetico con quello di una chitarra vera, all'ascolto e nello spettro.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/karplus"><span class="ico">♪</span><span>Laboratorio Karplus-Strong<small>la corda di numeri, ritardo, segno, frequenza di campionamento</small></span></a>
+<a href="#/lab/pizzico"><span class="ico">♪</span><span>Laboratorio della corda pizzicata<small>per il confronto con la corda vera</small></span></a>
+</div>
+</section>

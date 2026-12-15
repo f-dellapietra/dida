@@ -1,0 +1,166 @@
+<!--
+id: a4-2
+anno: 4
+ordine: 2
+tipo: incontro
+etichetta: Incontro 2
+titolo: Armoniche e timbro
+corto: Armoniche e timbro
+breve: Lo smartphone mostra che una nota contiene molte frequenze, multiple di una sola. Si costruiscono suoni sommando sinusoidi, si approssimano l'onda quadra e il dente di sega, e si dimostra quando una somma di sinusoidi è periodica.
+durata: 100 minuti
+percorso: percorso consigliato
+prerequisiti: funzioni goniometriche, prostaferesi (incontro 1), minimo comune multiplo, numeri irrazionali
+lab: timbro
+parole: armoniche, spettro, timbro, sintesi additiva, phyphox, periodo di una somma, minimo comune multiplo, irrazionale, onda quadra, dente di sega, Fourier, fenomeno di Gibbs, fondamentale mancante, vocali
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Un flauto e un violino suonano lo stesso La. Perché li distinguiamo a occhi chiusi?<span class="mini">È la domanda con cui si era chiuso l'Anno III. Conviene lasciare che la classe proponga risposte («il materiale», «la forma») e scriverle, per riprenderle dopo aver visto gli spettri.</span></p>
+<p>Nell'incontro 1 il suono era una sola sinusoide. I suoni veri ne contengono molte, e lo smartphone le fa vedere come picchi di uno spettro. Per una corda o un fiato quei picchi cadono su multipli interi di una frequenza, le armoniche, e le loro ampiezze cambiano da uno strumento all'altro. Con la sintesi additiva la classe costruisce un suono sommando armoniche e sente il timbro cambiare mentre l'altezza resta ferma.</p>
+<p>La matematica dell'incontro risponde a una domanda che sembra tecnica, cioè quando una somma di sinusoidi si ripete. La risposta passa per il minimo comune multiplo se il rapporto delle frequenze è razionale, e per una dimostrazione di impossibilità se non lo è. Gli studenti l'hanno già vista nell'Anno I, quando le quinte non tornavano al Do.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">15'</span><div><b>Lo spettro con lo smartphone.</b> Si apre l'app gratuita <em>phyphox</em>, funzione «Spettro audio», e si registrano tre suoni tenuti: un diapason o un fischio, un flauto dolce, una vocale cantata. Il diapason dà quasi un picco solo; gli altri ne danno molti. Con la scheda (attività 1) i gruppi leggono le frequenze dei primi picchi e le dividono per la più bassa. Vengono numeri vicini a 1, 2, 3, 4.</div></li>
+<li><span class="min">25'</span><div><b>Costruire un suono.</b> Con il <a href="#/lab/timbro">laboratorio del timbro</a> si parte dalla sola fondamentale a 220 Hz e si aggiungono armoniche. La forma d'onda cambia, l'altezza resta la stessa. Si provano le ricette dell'onda quadra (solo armoniche dispari, ampiezze \(\frac1n\)) e del dente di sega (tutte le armoniche, ampiezze \(\frac1n\)), con un numero crescente di armoniche, fino alle dieci del laboratorio. Si fa notare la piccola «orecchia» vicino ai salti dell'onda quadra, che si stringe ma non si abbassa. Nell'attività 2 la classe calcola a mano le somme parziali dell'onda quadra in un punto e vede comparire una serie già nota.</div></li>
+<li><span class="min">35'</span><div><b>Quando una somma si ripete.</b> Si chiede il periodo di \(\sin(2\pi t)+\sin(3\pi t)\) (attività 3). Molti rispondono con il periodo più lungo, 1 secondo; il grafico mostra che serve aspettare 2 secondi. Si costruisce la regola. Un periodo comune deve essere multiplo di entrambi i periodi, quindi si cerca il minimo comune multiplo di 1 e \(\frac23\). Poi la sfida, \(\cos t+\cos(\sqrt2\,t)\), che sul grafico sembra quasi ripetersi. L'attività 4 guida la dimostrazione che non è periodica, cercando dove vale 2. Il caso con i seni si lascia al docente o ai più svelti (esercizio 3).</div></li>
+<li><span class="min">15'</span><div><b>La nota che non c'è.</b> Si fanno suonare insieme 600, 800 e 1000 Hz con il laboratorio. Si sente un'altezza di 200 Hz, che nessuno suona. È il massimo comune divisore delle tre frequenze, e la somma si ripete ogni 5 millesimi di secondo. Si collega all'altoparlante del telefono, che non riproduce i suoni gravi di una voce maschile, e la voce si riconosce lo stesso alla giusta altezza.</div></li>
+<li><span class="min">10'</span><div><b>Le vocali.</b> Uno studente canta la stessa nota sulle vocali u, o, a, e, i davanti allo spettrogramma (Chrome Music Lab, Spectrogram, oppure lo spettro di phyphox). Le armoniche restano alla stessa altezza, cambia quali sono forti. Si torna alla domanda iniziale e alle risposte scritte all'inizio.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+La prima ora comprende lo spettro con lo smartphone, la sintesi additiva e il calcolo delle somme parziali (40 minuti), più dieci minuti per le vocali, che si spostano qui. La seconda ora è dedicata al periodo di una somma e alla fondamentale mancante (50 minuti). Fra le due ore chiedete agli studenti di registrare con phyphox lo spettro di uno strumento di casa e di portare le frequenze dei primi quattro picchi: si apre la seconda ora dividendole per la più bassa.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Armoniche e spettro</h3>
+<p>Una corda o una colonna d'aria vibrano, in prima approssimazione, con le frequenze \(f_1, 2f_1, 3f_1,\dots\). Il suono si descrive allora con una somma</p>
+\[ s(t)=\sum_{n=1}^{M}A_n\sin(2\pi n f_1 t+\varphi_n). \]
+<p>La componente \(n\)-esima è l'armonica \(n\); la prima, \(f_1\), è la fondamentale e dà l'altezza. Ogni addendo si ripete dopo \(\frac1{f_1}\), perché il suo argomento cresce di \(2\pi n\), quindi anche la somma si ripete dopo \(\frac1{f_1}\). L'insieme delle ampiezze \(A_n\) si chiama spettro, e phyphox lo disegna come una fila di picchi. Due strumenti che suonano la stessa nota hanno la stessa fondamentale e spettri diversi.</p>
+<p>Lo spettro descrive una parte del timbro. Il resto dipende da come il suono evolve nel tempo, con l'attacco, il decadimento, i rumori del fiato o dell'arco. È utile dirlo alla classe prima che lo spettro diventi la risposta a tutto. Nelle vocali si vede bene la differenza fra le due cose. L'altezza viene dalle corde vocali, mentre la bocca e la gola rinforzano alcune zone fisse di frequenza, le formanti, e da queste dipende quale vocale si sente.</p>
+
+<h3>Il periodo di una somma</h3>
+<p>Il primo esempio si fa a mano. In \(\sin(2\pi t)+\sin(3\pi t)\) i periodi sono 1 e \(\frac23\). Un numero \(T\gt 0\) è periodo comune se è multiplo intero di 1 e di \(\frac23\), cioè se \(T=m=\frac{2n}{3}\) con \(m,n\) interi positivi. Il più piccolo è \(T=2\), che corrisponde a due oscillazioni della prima e tre della seconda. Resta un dubbio, che va dichiarato. La somma potrebbe avere un periodo che non è periodo comune dei due addendi. La proposizione seguente lo esclude, e serve un lemma.</p>
+<div class="teor"><b>Lemma.</b> Siano \(0\lt a\lt b\) e \(u(t)=\alpha\cos(at)+\beta\sin(at)\), \(v(t)=\gamma\cos(bt)+\delta\sin(bt)\). Se \(u(t)+v(t)=0\) per ogni \(t\), allora \(u\) e \(v\) sono identicamente nulle.</div>
+<div class="dim"><i>Dimostrazione.</i> Dalla prostaferesi, \(\cos(a(t+\tau))+\cos(a(t-\tau))=2\cos(a\tau)\cos(at)\), e lo stesso vale per il seno. Quindi \(u(t+\tau)+u(t-\tau)=2\cos(a\tau)\,u(t)\) e \(v(t+\tau)+v(t-\tau)=2\cos(b\tau)\,v(t)\) per ogni \(t\) e \(\tau\). Sommando e usando \(u+v=0\) si ottiene \(2\cos(a\tau)u(t)+2\cos(b\tau)v(t)=0\), cioè \(2\bigl(\cos(a\tau)-\cos(b\tau)\bigr)u(t)=0\). Si sceglie \(\tau=\frac\pi b\), per cui \(\cos(b\tau)=-1\). Se fosse \(\cos(a\tau)=-1\), il numero \(\frac ab\) sarebbe un intero dispari, mentre \(0\lt\frac ab\lt 1\). Allora \(\cos(a\tau)-\cos(b\tau)\ne0\) e \(u(t)=0\) per ogni \(t\); di conseguenza anche \(v=-u\) è nulla.</div>
+<div class="teor"><b>Proposizione.</b> Siano \(0\lt a\lt b\). La funzione \(h(t)=\sin(at)+\sin(bt)\) è periodica se e solo se \(\frac ab\) è razionale. In questo caso, se \(\frac ab=\frac pq\) con \(p,q\) interi positivi primi fra loro, il periodo minimo è \(T=\frac{2\pi q}{b}=\frac{2\pi p}{a}\).</div>
+<div class="dim"><i>Dimostrazione.</i> Sia \(T\gt0\) un periodo di \(h\). Allora \(\bigl[\sin(a(t+T))-\sin(at)\bigr]+\bigl[\sin(b(t+T))-\sin(bt)\bigr]=0\) per ogni \(t\). Sviluppando con le formule di addizione, la prima parentesi è della forma \(\alpha\cos(at)+\beta\sin(at)\) e la seconda della forma \(\gamma\cos(bt)+\delta\sin(bt)\). Per il lemma sono nulle tutte e due. In particolare \(\sin(a(t+T))=\sin(at)\) per ogni \(t\), cioè \(T\) è un periodo di \(\sin(at)\), e \(aT=2\pi m\) con \(m\) intero positivo. Allo stesso modo \(bT=2\pi n\). Dividendo, \(\frac ab=\frac mn\) è razionale. Viceversa, se \(\frac ab=\frac pq\), il numero \(T=\frac{2\pi q}b\) soddisfa \(bT=2\pi q\) e \(aT=2\pi q\frac ab=2\pi p\), quindi è un periodo di entrambi gli addendi e di \(h\). È il minimo perché ogni periodo verifica \(\frac mn=\frac pq\), dunque \(n\) è multiplo di \(q\), e \(T=\frac{2\pi n}b\ge\frac{2\pi q}b\).</div>
+<p>Per \(\sin t+\sin(\sqrt2\,t)\) il rapporto \(\frac{1}{\sqrt2}\) è irrazionale, e la funzione non è periodica. In classe si arriva allo stesso risultato per \(\cos t+\cos(\sqrt2\,t)\) senza lemma. Questa funzione vale 2 in \(t=0\). Vale 2 solo se entrambi i coseni valgono 1, cioè \(t=2\pi m\) e \(\sqrt2\,t=2\pi n\). Se \(t\ne0\), dividendo si avrebbe \(\sqrt2=\frac nm\), che è impossibile. Quindi il valore 2 è raggiunto una sola volta, e una funzione periodica che raggiunge un valore lo raggiunge infinite volte. Il grafico, sullo schermo, sembra ripetersi, perché ci sono istanti in cui la funzione arriva molto vicino a 2. Il ragionamento è lo stesso della catena delle quinte dell'Anno I, che arriva vicinissima al Do senza toccarlo.</p>
+<p>Con le frequenze in hertz la proposizione si legge così. Se \(\frac{f_1}{f_2}=\frac pq\), la somma si ripete dopo \(\frac{q}{f_2}=\frac{p}{f_1}\) secondi, cioè con frequenza \(\frac{f_1}{p}=\frac{f_2}{q}\). Per frequenze intere, e per qualunque numero di addendi, la somma si ripete con frequenza uguale al massimo comune divisore delle frequenze. Per 600, 800 e 1000 Hz è 200 Hz, il periodo è di 5 millesimi di secondo, ed è l'altezza che si sente.</p>
+
+<h3>Onda quadra e dente di sega</h3>
+<p>L'onda quadra che vale 1 per mezzo periodo e \(-1\) per l'altra metà, e il dente di sega che sale in linea retta e poi ricade di colpo, hanno questi sviluppi, con \(\omega=\frac{2\pi}{T}\).</p>
+\[ q(t)=\frac4\pi\Bigl(\sin\omega t+\frac{\sin3\omega t}{3}+\frac{\sin5\omega t}{5}+\cdots\Bigr),\qquad d(t)=\frac2\pi\Bigl(\sin\omega t-\frac{\sin2\omega t}{2}+\frac{\sin3\omega t}{3}-\cdots\Bigr). \]
+<p>Qui \(d(t)=\frac{\omega t}{\pi}\) per \(-\pi\lt\omega t\lt\pi\). I coefficienti si calcolano con l'integrale di Fourier, \(b_n=\frac1\pi\int_{-\pi}^{\pi}g(x)\sin(nx)\,dx\), che a scuola si racconta come «quanto la forma somiglia all'onda \(n\)». Per l'onda quadra \(b_n=\frac2\pi\int_0^\pi\sin(nx)\,dx=\frac{2(1-\cos n\pi)}{n\pi}\), che vale \(\frac4{n\pi}\) per \(n\) dispari e 0 per \(n\) pari. Che le somme convergano alla funzione nei punti in cui è continua è il teorema di convergenza di Fourier per funzioni regolari a tratti; non si dimostra in classe.</p>
+<p>Un caso si controlla a mano. In \(t=\frac T4\) si ha \(\sin\bigl((2k+1)\frac\pi2\bigr)=(-1)^k\), e le somme parziali dell'onda quadra diventano</p>
+\[ \frac4\pi\Bigl(1-\frac13+\frac15-\frac17+\cdots\Bigr). \]
+<p>Valgono 1,273, poi 0,849, 1,104, 0,922, 1,063, e oscillano attorno a 1 avvicinandosi lentamente (con 100 termini 0,997). Il valore limite 1 equivale alla serie di Leibniz, \(1-\frac13+\frac15-\cdots=\frac\pi4\). Vicino ai salti succede altro. Il massimo delle somme parziali resta vicino a 1,18 con 5, 10 o 40 armoniche dispari, e il picco si stringe verso il salto senza abbassarsi. È il fenomeno di Gibbs, e nel laboratorio si vede come una piccola orecchia.</p>
+<p>Le armoniche dispari hanno una proprietà che la classe può dimostrare. Se \(n\) è dispari, \(\sin\bigl(n\omega(t+\frac T2)\bigr)=\sin(n\omega t+n\pi)=-\sin(n\omega t)\). Una somma di sole armoniche dispari verifica quindi \(s(t+\frac T2)=-s(t)\): mezzo periodo dopo, il segnale è capovolto. L'onda quadra ha questa simmetria, e il suono del clarinetto le somiglia perché anch'esso è fatto quasi solo di armoniche dispari.</p>
+
+<h3>La fondamentale mancante</h3>
+<p>L'orecchio cerca la frequenza di cui le componenti sono armoniche. Con 600, 800 e 1000 Hz sono la terza, la quarta e la quinta armonica di 200 Hz, e si sente 200 Hz. L'esperimento di Schouten complica il quadro. Con 640, 840 e 1040 Hz la differenza fra le componenti è ancora 200 Hz, ma il massimo comune divisore è 40 Hz, e la somma si ripete solo ogni 25 millesimi di secondo. L'altezza percepita è circa 210 Hz, la frequenza di cui 640, 840 e 1040 sono quasi la terza, la quarta e la quinta armonica (\(\frac{840}{4}=210\)). La matematica dice quando il segnale si ripete; l'altezza che si sente la sceglie l'orecchio, e qui non coincide con la frequenza di ripetizione.</p>
+<div class="storia"><span class="tit">Fourier e la corda</span>
+Fra il 1747 e il 1759 d'Alembert, Eulero, Daniel Bernoulli e Lagrange discussero se ogni forma di una corda vibrante si potesse scrivere come somma di seni. Joseph Fourier (1768-1830), studiando il calore, sostenne di sì per una classe molto ampia di funzioni, anche con salti. La sua memoria del 1807 incontrò le obiezioni di Lagrange e Laplace; le condizioni precise di convergenza arrivarono con Dirichlet (1829), e la <em>Théorie analytique de la chaleur</em> uscì nel 1822.</div>
+</section>
+
+<section>
+<h2>Per la classe</h2>
+<div class="scheda"><span class="tit">Scheda · Armoniche e timbro</span>
+<ol>
+<li>Con phyphox («Spettro audio») registrate tre suoni tenuti. Per ciascuno scrivete le frequenze dei primi quattro picchi e dividetele per la più bassa.
+<div class="tabella"><table class="dati">
+<tr><th>suono</th><th>picco 1 (Hz)</th><th>picco 2</th><th>picco 3</th><th>picco 4</th><th>rapporti</th></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div></li>
+<li>L'onda quadra si approssima con \(\frac4\pi\bigl(\sin\omega t+\frac13\sin3\omega t+\frac15\sin5\omega t+\cdots\bigr)\). Calcolate le prime cinque somme parziali nel punto \(t=\frac T4\), dove l'onda quadra vale 1. Che cosa notate? Quale serie compare?<span class="spazio"></span><span class="spazio"></span></li>
+<li>Trovate il periodo di \(\sin(2\pi t)+\sin(3\pi t)\), di \(\sin(3t)+\sin(2t)\) e di \(\sin(2\pi\cdot 600\,t)+\sin(2\pi\cdot 800\,t)+\sin(2\pi\cdot 1000\,t)\). Controllate il primo con un grafico.<span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Sia \(h(t)=\cos t+\cos(\sqrt2\,t)\).
+<ol>
+<li>Quanto vale \(h(0)\)? Qual è il valore massimo che \(h\) può assumere?</li>
+<li>Per quali \(t\) si ha \(\cos t=1\)? Per quali \(\cos(\sqrt2\,t)=1\)?</li>
+<li>Dimostrate che \(h(t)=2\) solo per \(t=0\).</li>
+<li>Deducete che \(h\) non è periodica.</li>
+</ol><span class="spazio"></span><span class="spazio"></span><span class="spazio"></span></li>
+<li>Si suonano insieme 640, 840 e 1040 Hz. Ogni quanto si ripete la somma? Di quale frequenza 640, 840 e 1040 sono quasi la terza, la quarta e la quinta armonica?<span class="spazio"></span><span class="spazio"></span></li>
+</ol></div>
+<details class="sol"><summary>Soluzioni della scheda</summary><div>
+<p>1. I rapporti dei suoni di uno strumento a fiato o della voce sono vicini a 1, 2, 3, 4; per un diapason il primo picco domina gli altri.</p>
+<p>2. Le somme valgono circa 1,273, 0,849, 1,104, 0,922, 1,063. Oscillano attorno a 1 e si avvicinano lentamente. Compare la serie \(1-\frac13+\frac15-\frac17+\cdots\), che vale \(\frac\pi4\).</p>
+<p>3. Nell'ordine 2 s, \(2\pi\) s, \(\frac1{200}\) s.</p>
+<p>4. \(h(0)=2\), ed è il massimo. \(\cos t=1\) per \(t=2\pi m\), \(\cos(\sqrt2\,t)=1\) per \(t=\frac{2\pi n}{\sqrt2}\). Se \(h(t)=2\) servono entrambe, e con \(t\ne0\) si avrebbe \(\sqrt2=\frac nm\), impossibile. Se \(h\) avesse un periodo \(T\gt0\), varrebbe \(h(T)=h(0)=2\), ancora impossibile.</p>
+<p>5. Il massimo comune divisore è 40 Hz, quindi la somma si ripete ogni \(\frac1{40}\) s, 25 millesimi di secondo. Le tre frequenze sono quasi multiple di 210 Hz: \(3\cdot210=630\), \(4\cdot210=840\), \(5\cdot210=1050\).</p>
+</div></details>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Il periodo della somma è il più lungo dei due.</b> Per \(\sin(2\pi t)+\sin(3\pi t)\) molti rispondono 1 s. Si fa disegnare il grafico fino a 3 s e si chiede quando ritorna la stessa forma.</li>
+<li><b>Il periodo della somma è il prodotto dei periodi.</b> Funziona per caso con periodi 2 e 3, non con 4 e 6, dove il prodotto è 24 e il periodo comune 12. Si torna al minimo comune multiplo, che la classe usa dal primo anno.</li>
+<li><b>Il minimo comune multiplo di due frazioni.</b> Con periodi \(\frac23\) e \(\frac12\) la classe si ferma. Conviene passare alle frequenze, \(\frac32\) e 2 Hz, e cercare la frequenza più alta di cui entrambe sono multiple, \(\frac12\) Hz: il periodo è 2 s.</li>
+<li><b>«Sembra periodica, quindi lo è».</b> Il grafico di \(\cos t+\cos(\sqrt2\,t)\) su una finestra breve sembra ripetersi. Si mostra quanto vicino a 2 arriva, e quanto spesso, e si ricorda che una figura non dimostra niente.</li>
+<li><b>Più armoniche, suono più acuto.</b> Aggiungere armoniche rende il suono più brillante, e qualcuno lo descrive come più alto. Si fa cantare la nota sopra il suono sintetizzato, che resta la stessa.</li>
+<li><b>Lo spettro dello smartphone come verità.</b> I picchi di phyphox hanno una larghezza e qualche picco spurio. Si chiede di leggere i rapporti con due cifre e di non pretendere interi esatti.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Qual è il periodo di \(\sin(2\pi t)+\sin(3\pi t)\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I periodi degli addendi sono 1 e \(\frac23\). Per la proposizione, il periodo della somma è il più piccolo \(T\gt0\) multiplo di entrambi, \(T=m=\frac{2n}3\). Con \(n=3\) e \(m=2\) si ha \(T=2\) s; il controllo \(\sin(2\pi(t+2))=\sin(2\pi t)\) e \(\sin(3\pi(t+2))=\sin(3\pi t+6\pi)=\sin(3\pi t)\) conferma.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Qual è il periodo di \(\sin 3t+\sin 2t\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(a=2\), \(b=3\) si ha \(\frac ab=\frac23\), quindi \(p=2\), \(q=3\) e \(T=\frac{2\pi q}{b}=2\pi\). Infatti \(\sin2t\) compie due oscillazioni e \(\sin3t\) tre. Un periodo più corto, per esempio \(\pi\), va bene per \(\sin2t\) ma cambia segno a \(\sin3t\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(\sin t+\sin(\sqrt2\,t)\) non è periodica.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Supponiamo che \(T\gt0\) sia un periodo. Allora \(\bigl[\sin(t+T)-\sin t\bigr]+\bigl[\sin(\sqrt2(t+T))-\sin(\sqrt2\,t)\bigr]=0\) per ogni \(t\). La prima parentesi vale \((\cos T-1)\sin t+\sin T\cos t\), la seconda \((\cos\sqrt2T-1)\sin\sqrt2t+\sin\sqrt2T\cos\sqrt2t\). Per il lemma, con \(a=1\) e \(b=\sqrt2\), entrambe sono nulle per ogni \(t\). Dalla prima, in \(t=0\) e in \(t=\frac\pi2\), si ottiene \(\sin T=0\) e \(\cos T=1\), cioè \(T=2\pi m\). Dalla seconda, allo stesso modo, \(\sqrt2\,T=2\pi n\). Con \(m\ge1\), dividendo si avrebbe \(\sqrt2=\frac nm\), che è falso.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">calcolo</span>
+<p>Ogni quanto si ripete la somma di tre suoni puri a 600, 800 e 1000 Hz? E a 640, 840 e 1040 Hz? Quali altezze si sentono nei due casi?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>La somma si ripete con frequenza uguale al massimo comune divisore. Nel primo caso è 200 Hz, quindi ogni 5 millesimi di secondo, e si sente un'altezza di 200 Hz. Nel secondo è 40 Hz, quindi ogni 25 millesimi di secondo. Si sente però circa 210 Hz, perché le tre componenti sono vicine alla terza, alla quarta e alla quinta armonica di 210 Hz (630, 840, 1050).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che se un suono di periodo \(T\) contiene solo armoniche dispari, allora \(s(t+\frac T2)=-s(t)\). Vale anche per una somma che contiene la seconda armonica?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con \(\omega T=2\pi\), l'armonica \(n\) diventa \(A_n\sin\bigl(n\omega t+n\pi+\varphi_n\bigr)\) dopo mezzo periodo. Se \(n\) è dispari, \(\sin(x+n\pi)=-\sin x\), quindi ogni addendo cambia segno e la somma pure. Se c'è la seconda armonica, quell'addendo resta uguale, perché \(\sin(x+2\pi)=\sin x\). Per esempio \(\sin\omega t+\sin2\omega t\) vale \(\sin1+\sin2\approx1{,}75\) in \(\omega t=1\) e \(-\sin1+\sin2\approx0{,}07\) mezzo periodo dopo, che non è l'opposto.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">modello</span>
+<p>Il Do (262 Hz), il Mi e il Sol puri hanno frequenze nei rapporti \(1,\frac54,\frac32\). Ogni quanto si ripete l'accordo Do-Mi-Sol, se ogni nota è un suono puro? E l'accordo minore Do-Mi♭-Sol, con rapporti \(1,\frac65,\frac32\)?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si cerca il più piccolo \(T\) in cui ogni componente compie un numero intero di oscillazioni. Con il Do a \(f_0\), serve \(Tf_0=k\) intero e \(k\cdot\frac54\), \(k\cdot\frac32\) interi, cioè \(k\) multiplo di 4 e di 2. Il minimo è \(k=4\), \(T=\frac4{262}\) s, circa 15,3 millesimi di secondo. Per l'accordo minore serve \(k\) multiplo di 5 e di 2, quindi \(k=10\), \(T=\frac{10}{262}\) s, circa 38,2 millesimi di secondo. Il numero \(k\) è il minimo comune multiplo dei denominatori.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">argomentazione</span>
+<p>Una nota di pianoforte e la stessa nota sintetizzata con le stesse ampiezze delle armoniche, ma tutte costanti nel tempo, suonano uguali? Che cosa manca alla descrizione con lo spettro?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Di solito no. Lo spettro descrive le ampiezze in una porzione di suono, ma il timbro dipende anche da come il suono nasce e si spegne. Nella nota vera l'attacco contiene rumori e le armoniche acute si spengono prima delle gravi; nella sintesi con ampiezze costanti tutto questo manca.</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Un collega di musica, o uno studente che suona, porta due strumenti diversi sulla stessa nota, e la classe ne confronta gli spettri con phyphox. Il collega di filosofia può partire dalla fondamentale mancante per una discussione su che cosa sentiamo e che cosa c'è nel segnale.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="#/lab/timbro"><span class="ico">♪</span><span>Laboratorio del timbro<small>sintesi additiva, onda quadra, dente di sega</small></span></a>
+<a href="pdf/catalogo-esperimenti.pdf"><span class="ico">PDF</span><span>Catalogo degli esperimenti<small>voce 26, la fondamentale mancante; voce 30, le vocali</small></span></a>
+</div>
+</section>

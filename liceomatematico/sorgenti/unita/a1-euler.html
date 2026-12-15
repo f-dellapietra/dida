@@ -1,0 +1,144 @@
+<!--
+id: a1-euler
+anno: 1
+ordine: 6
+tipo: opzione
+dopo: a1-6
+etichetta: Opzione dell'incontro 6
+titolo: Il gradus di Euler
+corto: Il gradus di Euler
+breve: Prima si ascoltano sette intervalli in ordine casuale e ognuno li mette in classifica. Poi si calcola il grado di dolcezza che Euler assegna a ogni intervallo con i fattori primi, si confrontano le due classifiche e si discute che cosa il modello coglie e che cosa gli sfugge.
+durata: 100 minuti
+percorso: al posto del consolidamento dell'incontro 6, per l'incontro intero
+prerequisiti: fattorizzazione in primi, mcm
+lab:
+parole: Euler, gradus suavitatis, grado di dolcezza, Tentamen, consonanza, dissonanza, test d'ascolto, classifica, fattori primi, mcm, accordo maggiore, accordo minore, triade, modello, Helmholtz, Leibniz, generi, divisori, 675
+-->
+
+<section>
+<h2>La domanda</h2>
+<p class="domanda">Si può misurare con un numero quanto un intervallo è gradevole?<span class="mini">La si pone dopo il test d'ascolto, quando la classe ha appena messo in fila sette intervalli e ha visto che su alcuni è d'accordo e su altri no.</span></p>
+<p>Leonhard Euler ci provò nel 1739. L'ipotesi è che l'orecchio colga con facilità i rapporti fra piccoli numeri interi, e che un intervallo sia tanto più dolce quanto più semplice è il suo rapporto. Euler misura questa semplicità con i fattori primi e la riassume in un numero intero, il <em>gradus suavitatis</em>, grado di dolcezza. Più il grado è piccolo, più l'intervallo è consonante.</p>
+<p>L'opzione ha una struttura diversa dalle altre. I dati vengono prima della teoria, perché la classe ascolta e mette in classifica prima di conoscere la formula. Poi si costruisce il modello e lo si confronta con i dati. Il confronto va bene sugli estremi e meno bene in mezzo, e il caso più chiaro è quello dell'accordo maggiore e dell'accordo minore, che hanno lo stesso grado e suonano in modo molto diverso. La proprietà \(\Gamma(mn)=\Gamma(m)+\Gamma(n)-1\) chiude l'incontro con una dimostrazione breve.</p>
+</section>
+
+<section>
+<h2>Come si svolge</h2>
+<ol class="tempi">
+<li><span class="min">25'</span><div><b>Il test d'ascolto.</b> Con la sezione 8 della <a href="anno1/suoni-anno1.html#s8" target="_blank" rel="noopener">pagina dei suoni</a> si fanno ascoltare sette intervalli, nascosti dietro le lettere da A a G in ordine casuale. Sono ottava, quinta, quarta, terza maggiore, terza minore, tono e semitono, e ogni lettera suona le due note insieme. Si riascoltano quante volte serve. Ognuno, da solo e in silenzio, li ordina dal più gradevole (posto 1) al meno gradevole (posto 7) nell'attività 1 della scheda E. Poi si sommano i posti dati da tutti; la somma più piccola indica l'intervallo preferito dalla classe. Le somme si raccolgono alla lavagna o in un foglio di calcolo. I nomi degli intervalli si rivelano solo alla fine.</div></li>
+<li><span class="min">35'</span><div><b>Il grado di Euler.</b> Si presenta la regola, \(\Gamma(n)=1+\sum e_i(p_i-1)\), con l'esempio \(\Gamma(12)=1+2\cdot1+1\cdot2=5\). I gruppi calcolano \(\Gamma\) di alcuni interi e poi il grado degli intervalli, che per \(p:q\) ridotto è \(\Gamma(pq)\) (attività 2). Si osservano i casi semplici, \(\Gamma(p)=p\) per \(p\) primo e \(\Gamma(2^k)=k+1\).</div></li>
+<li><span class="min">25'</span><div><b>La classe contro Euler.</b> Si rivelano i nomi delle lettere e si mettono a fianco le due classifiche (attività 3). Di solito ottava e quinta stanno in cima e il semitono in fondo in tutte e due; terze, quarta e tono si scambiano di posto. Euler dà lo stesso grado, 8, alla terza minore e al tono, e quasi nessuno è d'accordo. Poi si calcola il grado degli accordi con l'mcm e si ascoltano i due accordi della sezione 8, maggiore \(4:5:6\) e minore \(10:12:15\), entrambi di grado 9 (attività 4). Si discute che cosa manca al modello.</div></li>
+<li><span class="min">15'</span><div><b>La regola del prodotto.</b> Si controlla \(\Gamma(mn)=\Gamma(m)+\Gamma(n)-1\) sui numeri già calcolati e la si dimostra (attività 5). L'ottava aggiunta alla quinta fa scendere il grado da 4 a 3, e si chiede alla classe perché qui la regola sembra non funzionare.</div></li>
+</ol>
+<div class="nota"><span class="tit">Se avete ore da 50 minuti</span>
+Si spezza a metà del calcolo dei gradi, dopo \(\Gamma\) sugli interi (attività 2a). Le somme dei posti della classe vanno conservate per la seconda ora, che comincia con i gradi degli intervalli e arriva al confronto.</div>
+</section>
+
+<section>
+<h2>La matematica</h2>
+<h3>Il grado di un numero</h3>
+<p>Se \(n=p_1^{e_1}p_2^{e_2}\cdots p_k^{e_k}\) è la scomposizione in fattori primi dell'intero positivo \(n\), il grado di \(n\) è</p>
+\[ \Gamma(n)=1+\sum_{i=1}^{k}e_i\,(p_i-1),\qquad \Gamma(1)=1 . \]
+<p>Per ogni fattore primo \(p\) si aggiunge \(p-1\), tante volte quante \(p\) compare. Così \(\Gamma(12)=\Gamma(2^2\cdot3)=1+2+2=5\) e \(\Gamma(240)=\Gamma(2^4\cdot3\cdot5)=1+4+2+4=11\). Per un primo \(p\) si ha \(\Gamma(p)=p\), e per una potenza di 2 si ha \(\Gamma(2^k)=k+1\).</p>
+<p>Il grado di un intervallo \(p:q\), con \(p\) e \(q\) primi fra loro, è \(\Gamma(pq)\). Il grado di un accordo \(a:b:c:\dots\), con interi senza fattori comuni a tutti, è \(\Gamma\) del loro mcm. Le due regole sono coerenti, perché per \(p\) e \(q\) primi fra loro \(\operatorname{mcm}(p,q)=pq\). L'mcm ha un significato preciso. Se tre note hanno frequenze \(af\), \(bf\), \(cf\), il primo armonico che hanno in comune è quello di frequenza \(\operatorname{mcm}(a,b,c)\cdot f\).</p>
+
+<div class="tabella"><table class="dati">
+<tr><th>intervallo</th><th>rapporto</th><th>\(pq\)</th><th>\(\Gamma\)</th><th>accordo</th><th>rapporti</th><th>mcm</th><th>\(\Gamma\)</th></tr>
+<tr><td>unisono</td><td>\(1:1\)</td><td>1</td><td>1</td><td>maggiore</td><td>\(4:5:6\)</td><td>60</td><td>9</td></tr>
+<tr><td>ottava</td><td>\(2:1\)</td><td>2</td><td>2</td><td>minore</td><td>\(10:12:15\)</td><td>60</td><td>9</td></tr>
+<tr><td>quinta</td><td>\(3:2\)</td><td>6</td><td>4</td><td>maggiore con l'ottava</td><td>\(4:5:6:8\)</td><td>120</td><td>10</td></tr>
+<tr><td>quarta</td><td>\(4:3\)</td><td>12</td><td>5</td><td>settima maggiore</td><td>\(8:10:12:15\)</td><td>120</td><td>10</td></tr>
+<tr><td>terza maggiore</td><td>\(5:4\)</td><td>20</td><td>7</td><td>settima di dominante</td><td>\(4:5:6:7\)</td><td>420</td><td>15</td></tr>
+<tr><td>sesta maggiore</td><td>\(5:3\)</td><td>15</td><td>7</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>terza minore</td><td>\(6:5\)</td><td>30</td><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>sesta minore</td><td>\(8:5\)</td><td>40</td><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>tono</td><td>\(9:8\)</td><td>72</td><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>semitono</td><td>\(16:15\)</td><td>240</td><td>11</td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Nella colonna dei gradi si riconosce la classifica tradizionale delle consonanze. In testa ottava, quinta e quarta, poi terze e seste, in fondo tono e semitono. Per Euler la classifica dei sette intervalli del test è ottava, quinta, quarta, terza maggiore, poi terza minore e tono a pari merito, infine il semitono.</p>
+
+<h3>La regola del prodotto</h3>
+<div class="teor"><b>Proposizione.</b> Per ogni coppia di interi positivi \(m\), \(n\) si ha \(\Gamma(mn)=\Gamma(m)+\Gamma(n)-1\).</div>
+<div class="dim"><i>Dimostrazione.</i> Poniamo \(\gamma(n)=\Gamma(n)-1=\sum e_i(p_i-1)\). Nella scomposizione di \(mn\) ogni primo compare con esponente uguale alla somma dei suoi esponenti in \(m\) e in \(n\). Il contributo \(e\,(p-1)\) di ogni primo si somma quindi, e \(\gamma(mn)=\gamma(m)+\gamma(n)\). Sostituendo \(\gamma=\Gamma-1\) si ottiene \(\Gamma(mn)-1=\Gamma(m)-1+\Gamma(n)-1\), cioè la tesi.</div>
+<p>Non serve che \(m\) e \(n\) siano primi fra loro. Come un logaritmo, \(\gamma\) trasforma prodotti in somme, ma vive solo sugli interi e cresce a scatti. Il caso più utile è \(\gamma(2)=1\), da cui \(\Gamma(2n)=\Gamma(n)+1\).</p>
+<p>Con gli intervalli serve attenzione. Aggiungere un'ottava a \(p:q\) dà \(2p:q\). Se \(q\) è dispari la frazione resta ridotta e il grado sale di 1, perché \(\Gamma(2pq)=\Gamma(pq)+1\); la quarta \(4:3\) diventa \(8:3\), e il grado passa da 5 a 6. Se \(q\) è pari, allora \(p\) è dispari e \(2p:q\) si semplifica in \(p:\frac q2\). Il prodotto passa da \(pq\) a \(\frac{pq}2\), e da \(\Gamma(pq)=\Gamma(2)+\Gamma\left(\frac{pq}2\right)-1=\Gamma\left(\frac{pq}2\right)+1\) segue che il grado scende di 1. La quinta \(3:2\) più un'ottava è \(3:1\), di grado \(\Gamma(3)=3\), mentre la quinta ha grado 4.</p>
+
+<h3>Che cosa misura il modello, e che cosa no</h3>
+<p>Il merito del gradus è di mettere in ordine con un solo numero le consonanze della musica occidentale, cioè i rapporti fra piccoli interi con i soli fattori 2, 3 e 5. I limiti si vedono presto, e la classe li trova da sola. Terza minore e tono hanno lo stesso grado, ma all'ascolto la terza minore è molto più dolce. Accordo maggiore e accordo minore hanno lo stesso grado, 9, e suonano diversi. Una quinta temperata ha un rapporto irrazionale, quindi per il modello non ha nessun grado, eppure all'orecchio suona quasi come una quinta pura. Di un intervallo appena stonato il gradus non sa dire nulla. Il giudizio dipende poi dal timbro, dal registro, dal contesto e dall'abitudine. Una spiegazione di tipo diverso, basata sui battimenti fra le armoniche, la diede Hermann von Helmholtz nel 1863.</p>
+
+<h3>Le scale come insiemi di divisori</h3>
+<p>Nel <em>Tentamen</em> la stessa aritmetica serve a costruire le scale. Euler sceglie un numero, che chiama esponente del genere, e prende come note tutti i suoi divisori, riportati poi nell'ottava. Per il genere diatonico-cromatico usa \(3^3\cdot5^2=675\). I divisori sono della forma \(3^i5^j\) con \(0\le i\le3\) e \(0\le j\le2\), quindi sono \((3+1)(2+1)=12\), come le note dell'ottava sul pianoforte. Con \(3^3\cdot5^3\) diventerebbero 16. Le dodici note qui escono dal conteggio dei divisori.</p>
+
+<div class="storia"><span class="tit">Euler e il calcolo inconscio</span>
+Leonhard Euler (1707-1783) pubblicò il <em>Tentamen novae theoriae musicae</em>, «Saggio di una nuova teoria della musica», nel 1739. Gottfried Wilhelm Leibniz aveva scritto che la musica è un esercizio nascosto di aritmetica, in cui la mente conta senza sapere di contare. Euler prese sul serio quella frase e provò a farne una teoria quantitativa. Fra i musicisti il libro ebbe poco successo; si disse che era troppo musicale per i matematici e troppo matematico per i musicisti. L'idea di misurare la consonanza con un numero è arrivata fino alle teorie di oggi.</div>
+</section>
+
+<section>
+<h2>Dove si bloccano gli studenti</h2>
+<div class="attenzione"><span class="tit">Attenzione a</span>
+<ul>
+<li><b>Applicare \(\Gamma\) a \(p\) e a \(q\) separatamente.</b> Per la quinta alcuni calcolano \(\Gamma(3)\) e \(\Gamma(2)\) e poi non sanno come combinarli. La regola usa il prodotto \(pq\). Chi parte da \(\Gamma(p)\) e \(\Gamma(q)\) arriva allo stesso risultato con la regola del prodotto, \(\Gamma(pq)=\Gamma(p)+\Gamma(q)-1\), purché non dimentichi il \(-1\).</li>
+<li><b>Dimenticare la molteplicità dei fattori.</b> In \(72=2^3\cdot3^2\) il 2 conta tre volte e il 3 due volte, e \(\Gamma(72)=1+3+4=8\). Chi conta ogni primo una volta sola trova 4.</li>
+<li><b>Il prodotto al posto dell'mcm negli accordi.</b> Per \(4:5:6\) il prodotto è 120 e dà grado 10, l'mcm è 60 e dà 9. La regola è con l'mcm, che ha il significato del primo armonico comune.</li>
+<li><b>Le frazioni non ridotte.</b> Il grado di \(6:4\) va calcolato su \(3:2\). Con \(6\cdot4=24\) si otterrebbe 6 invece di 4.</li>
+<li><b>Prendere la classifica di Euler come la risposta giusta.</b> Il test non ha una soluzione corretta. La classifica della classe è un dato, quella di Euler è un modello, e lo scopo è confrontarli.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Esercizi</h2>
+<div class="esercizi">
+
+<div class="es"><span class="num">Esercizio 1</span><span class="liv">calcolo</span>
+<p>Calcolate il grado di Euler del tritono \(45:32\) e della dodicesima \(3:1\). Quale dei due è più dolce, per Euler?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(45\cdot32=1440=2^5\cdot3^2\cdot5\), quindi \(\Gamma(1440)=1+5\cdot1+2\cdot2+1\cdot4=14\). La dodicesima ha grado \(\Gamma(3)=3\). La dodicesima, un'ottava più una quinta, è molto più semplice; il suo grado è perfino più basso di quello della quinta.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 2</span><span class="liv">calcolo</span>
+<p>Calcolate il grado dell'accordo di settima maggiore \(8:10:12:15\) e dell'accordo di settima di dominante \(4:5:6:7\).</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>\(\operatorname{mcm}(8,10,12,15)=120=2^3\cdot3\cdot5\), e \(\Gamma(120)=1+3+2+4=10\). \(\operatorname{mcm}(4,5,6,7)=420=2^2\cdot3\cdot5\cdot7\), e \(\Gamma(420)=1+2+2+4+6=15\). Il fattore 7 pesa molto, perché aggiunge 6.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 3</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che aggiungere un'ottava a un intervallo ridotto \(p:q\) alza il grado di 1 se \(q\) è dispari e lo abbassa di 1 se \(q\) è pari.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Se \(q\) è dispari, \(2p:q\) resta ridotto e il suo grado è \(\Gamma(2pq)=\Gamma(2)+\Gamma(pq)-1=\Gamma(pq)+1\). Se \(q\) è pari, \(p\) è dispari perché la frazione è ridotta, e \(2p:q\) si riduce a \(p:\frac q2\), ancora ridotta. Il suo grado è \(\Gamma\left(\frac{pq}2\right)\), e dalla regola del prodotto \(\Gamma(pq)=\Gamma(2)+\Gamma\left(\frac{pq}2\right)-1=\Gamma\left(\frac{pq}2\right)+1\). Quindi il grado scende di 1. Esempi: la quarta \(4:3\) passa da 5 a 6, la quinta \(3:2\) da 4 a 3.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 4</span><span class="liv">problema aperto</span>
+<p>Trovate tutti gli intervalli \(p:q\) con \(p>q\), ridotti ai minimi termini, di grado al massimo 5.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Serve \(\gamma(pq)=\Gamma(pq)-1\le4\), cioè una somma di termini \(p_i-1\) che non superi 4. I primi utili sono 2 (contributo 1), 3 (contributo 2) e 5 (contributo 4), quindi \(pq\in\{2,3,4,5,6,8,9,12,16\}\). Scrivendo ogni prodotto come \(p\cdot q\) con \(p>q\) primi fra loro si ottengono \(2:1\) (grado 2); \(3:1\), \(4:1\) (grado 3); \(3:2\), \(6:1\), \(8:1\) (grado 4); \(4:3\), \(5:1\), \(9:1\), \(12:1\), \(16:1\) (grado 5). Sono undici, e il computer lo conferma.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 5</span><span class="liv">dimostrazione</span>
+<p>Dimostrate che \(\Gamma(n)\le n\) per ogni intero positivo \(n\), con l'uguaglianza solo se \(n=1\) o \(n\) è primo.</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Si ragiona per induzione su \(n\). Per \(n=1\) e per \(n\) primo vale l'uguaglianza. Se \(n>1\) non è primo, si scrive \(n=mk\) con \(1\lt m,k\lt n\). Per l'ipotesi induttiva \(\Gamma(m)\le m\) e \(\Gamma(k)\le k\), e dalla regola del prodotto \(\Gamma(n)=\Gamma(m)+\Gamma(k)-1\le m+k-1\). Poiché \(mk-(m+k-1)=(m-1)(k-1)>0\), si ha \(\Gamma(n)\lt mk=n\). Il grado cresce molto più lentamente dei numeri, e per esempio il semitono, con \(pq=240\), ha grado soltanto 11.</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 6</span><span class="liv">argomentazione</span>
+<p>Un compagno calcola il grado degli accordi con il prodotto dei numeri invece che con l'mcm. Che gradi ottiene per \(4:5:6\) e per \(10:12:15\)? Perché la regola con l'mcm è più sensata?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>Con il prodotto ottiene \(\Gamma(120)=10\) per l'accordo maggiore e \(\Gamma(1800)=\Gamma(2^3\cdot3^2\cdot5^2)=1+3+4+8=16\) per il minore, mentre con l'mcm entrambi hanno grado 9. Il prodotto conta più volte i fattori che le note hanno in comune, per esempio il 2 di 4 e di 6. L'mcm invece individua il primo armonico comune alle note, che è la grandezza a cui Euler lega la semplicità dell'accordo. Per due sole note ridotte i due metodi coincidono, perché \(\operatorname{mcm}(p,q)=pq\).</p></div></details></div>
+
+<div class="es"><span class="num">Esercizio 7</span><span class="liv">calcolo</span>
+<p>Elencate i dodici divisori di 675 e riportateli nell'ottava \([1,2)\) dividendo per potenze di 2. C'è fra queste note la quarta \(\frac43\) sopra la prima? Perché? Quale nota le è più vicina, e di quanto ne differisce?</p>
+<details class="sol"><summary>Soluzione</summary><div>
+<p>I divisori sono 1, 3, 5, 9, 15, 25, 27, 45, 75, 135, 225, 675. Riportati nell'ottava e ordinati danno \(1\), \(\frac{135}{128}\), \(\frac98\), \(\frac{75}{64}\), \(\frac54\), \(\frac{675}{512}\), \(\frac{45}{32}\), \(\frac32\), \(\frac{25}{16}\), \(\frac{27}{16}\), \(\frac{225}{128}\), \(\frac{15}8\). La quarta \(\frac43\) manca, perché servirebbe un 3 al denominatore e i divisori stanno tutti al numeratore. La nota più vicina è \(\frac{675}{512}\approx1{,}318\), più bassa di \(\frac43:\frac{675}{512}=\frac{2048}{2025}\).</p></div></details></div>
+
+</div>
+</section>
+
+<section>
+<h2>Con i colleghi</h2>
+<p>Il collega di filosofia può partire dalla frase di Leibniz sulla mente che conta senza saperlo e discutere che cosa vuol dire mettere alla prova un modello con dei dati. Il collega di musica, dove c'è, può suonare gli stessi intervalli e gli accordi su uno strumento vero, e la classe può verificare se la classifica cambia con il timbro.</p>
+</section>
+
+<section>
+<h2>Materiali</h2>
+<div class="materiali">
+<a href="pdf/scheda-euler.pdf"><span class="ico">PDF</span><span>Scheda E, Quanto è consonante un intervallo?<small>una copia per studente</small></span></a>
+<a href="pdf/scheda-euler-soluzioni.pdf"><span class="ico">PDF</span><span>Scheda E con le soluzioni<small>per il docente</small></span></a>
+<a href="anno1/suoni-anno1.html#s8" target="_blank" rel="noopener"><span class="ico">♪</span><span>Suoni, sezione 8, test d'ascolto e gradus<small>sette intervalli in ordine casuale, con la soluzione nascosta; accordo maggiore e minore</small></span></a>
+<a href="pdf/fascicolo-docente-anno1.pdf"><span class="ico">PDF</span><span>Fascicolo del docente<small>sequenza e prerequisiti</small></span></a>
+</div>
+<p class="mini muted">Con casse piccole le note gravi si sentono male, e terze e toni risultano ruvidi. Il selettore d'ottava in testa alla pagina dei suoni sposta il test in un registro più acuto.</p>
+</section>

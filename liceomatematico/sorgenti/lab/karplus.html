@@ -1,0 +1,30 @@
+<!-- -->
+<p>Una successione di numeri, definita per ricorrenza e partita da numeri a caso, suona come una corda pizzicata. Il laboratorio calcola due secondi di suono a 44 100 campioni al secondo con la regola</p>
+\[ g_n = \tfrac12\,(g_{n-p} + g_{n-p-1}), \]
+<p>a partire da \(p + 1\) numeri iniziali \(g_0, \dots, g_p\). Ogni nuovo campione è la media di due campioni di circa un ciclo prima. Si sceglie la nota, oppure direttamente il ritardo \(p\), e si confronta l'altezza prevista con quella misurata sul suono.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Ascoltare prima di capire.</b> Si mostra il primo grafico, rumore puro, e si chiede che suono ci si aspetta. Poi si ascolta, e si sente una corda pizzicata.</li>
+<li><b>L'altezza.</b> Si sceglie La4. La classe calcola \(f_s/p\) con \(p = 100\) e trova 441 Hz. La lettura dà invece 438,8 Hz, e anche la misura sul suono dice 438,8 Hz. Il mezzo campione in più è il tema della discussione.</li>
+<li><b>Il rumore che si liscia.</b> Il secondo grafico mostra un ciclo all'inizio, dopo 0,05 s, dopo 0,25 s e dopo 1 s. Le punte sparite per prime sono le oscillazioni più rapide.</li>
+<li><b>Le varianti.</b> Un rumore diverso cambia di poco il suono. Il triangolo, che ha poche armoniche acute fin dall'inizio, dà un attacco senza fruscio. Il fattore \(\rho\) poco sotto 1 accorcia il suono. Con il segno meno la nota scende di un'ottava e restano solo le armoniche dispari.</li>
+<li><b>Accordare la corda di numeri.</b> Si chiede quale \(p\) dà un Mi4 o un La2, e si scopre che non si può accordare esattamente: vicino a 440 Hz si passa da 438,8 Hz (\(p = 100\)) a 443,2 Hz (\(p = 99\)).</li>
+</ol>
+<p>Lo stesso algoritmo si scrive in dieci righe di Python, e gli studenti possono misurare l'altezza del loro suono con phyphox.</p>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Si guarda che cosa fa la media a una sinusoide campionata \(\sin(\omega k)\), con \(\omega\) in radianti per campione. Per la prostaferesi</p>
+\[ \tfrac12\bigl[\sin(\omega k) + \sin(\omega(k-1))\bigr] = \cos\tfrac{\omega}{2}\,\sin\bigl(\omega(k - \tfrac12)\bigr). \]
+<p>La media ritarda la sinusoide di mezzo campione e ne moltiplica l'ampiezza per \(\cos(\omega/2)\). Il giro completo della ricorrenza ritarda quindi di \(p + \frac12\) campioni, e il suono si ripete con periodo \(p + \frac12\). L'altezza è</p>
+\[ f \approx \frac{f_s}{p + \frac12}, \qquad \frac{44\,100}{100{,}5} \approx 438{,}8 \text{ Hz}. \]
+<p>A ogni giro l'armonica \(n\), che ha \(\omega = 2\pi n/(p + \frac12)\), perde il fattore \(\cos\bigl(\pi n/(p+\frac12)\bigr)\). Con \(p = 100\) i giri in un secondo sono circa 439. Dopo un secondo la prima armonica conserva circa l'81% dell'ampiezza, la seconda il 42%, la terza il 14%, la quinta mezzo per cento. È il comportamento di una corda vera, dove le armoniche acute si spengono prima.</p>
+<p>Con il segno meno ogni giro cambia anche il segno. Il suono si ripete solo dopo due giri, cioè \(2p + 1\) campioni, e dato che \(x(t + T/2) = -x(t)\) restano solo le armoniche dispari. Il fattore \(\rho\) moltiplica ogni giro per un numero minore di 1 e fa calare tutte le armoniche, anche la prima.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Il suono è calcolato a 44 100 campioni al secondo qualunque sia la scheda audio, e il browser lo converte. I numeri del laboratorio sono quindi quelli dell'esempio con \(N = 44\,100\).</li>
+<li>L'altezza misurata viene dal ritardo che rende più simile il suono a sé stesso, cercato fra 0,3 e 0,5 s. Con \(\rho\) piccolo e note gravi può scostarsi di qualche decimo di hertz dalla previsione.</li>
+<li>Il segno \(\approx\) nella formula ricorda che il suono non è esattamente periodico, perché cala a ogni giro. Il ritardo di mezzo campione è lo stesso per tutte le armoniche, e per questo le armoniche restano multiple esatte della fondamentale.</li>
+<li>I nomi delle note seguono la convenzione La4 = 440 Hz.</li>
+</ul>

@@ -1,0 +1,27 @@
+<!-- -->
+<p>Il laboratorio ha tre parti, che si scelgono con i pulsanti in alto. La prima fa suonare insieme due sinusoidi di frequenze vicine e ne disegna la somma. La seconda è un esercizio di accordatura a orecchio. La terza mostra da dove viene la sinusoide, cioè dall'ombra di un punto che gira su un cerchio a velocità costante.</p>
+
+<h2>Come usarlo in classe</h2>
+<ol>
+<li><b>Il moto circolare.</b> Nell'incontro conviene cominciare dalla terza parte. Si avvia con mezzo giro al secondo e si chiede che cosa fa l'ombra sullo schermo verticale. Poi si cambia un comando alla volta. Il raggio è l'ampiezza; i giri al secondo sono la frequenza, e la lettura dà il periodo \(T = 1/f\); l'angolo di partenza è la fase. La traccia a destra è il grafico dell'ombra nel tempo, e la classe riconosce la sinusoide.</li>
+<li><b>Due toni.</b> Si parte da 440 e 444 Hz, i due diapason dell'esercizio 1 dell'incontro 1. Prima dell'ascolto si preme «Nascondi i numeri» e si chiede quante pulsazioni al secondo si sentiranno. Si ascolta «Insieme», si contano a voce, poi si mostrano i numeri. Con i pulsanti della differenza si prova 1, 2 e 8 Hz, finché qualcuno enuncia la regola. Per la «frequenza misteriosa» della scheda si porta la seconda nota a 437 Hz a schermo spento: i cursori mostrano il valore anche con i numeri nascosti.</li>
+<li><b>Il disegno.</b> Il cursore «Istante t», o il pulsante «Scorri nel tempo», fa vedere le due onde che passano dall'essere in fase all'essere opposte. La somma in basso è grande nel primo caso e quasi nulla nel secondo. Il grafico lungo mostra lo stesso fatto su due secondi, con l'inviluppo tratteggiato.</li>
+<li><b>Oltre il battito.</b> Con 15, 30 e 60 Hz di differenza il battito non si conta più. Si sente un suono ruvido e poi, allontanando ancora le note, due note distinte.</li>
+<li><b>Accordare a orecchio.</b> Uno studente muove il cursore, la classe ascolta e dice «più lento» o «più veloce». Quando il battito sparisce si preme «Ho finito: mostra lo scarto». Si ripete con altri studenti e si confrontano gli scarti, in hertz e in cent.</li>
+</ol>
+
+<h2>Che cosa c'è sotto</h2>
+<p>Un punto che gira su un cerchio di raggio \(A\), con \(f\) giri al secondo e angolo iniziale \(\varphi\), ha ordinata \(y(t) = A\sin(2\pi f t + \varphi)\). È il moto armonico, e la parte 3 lo mostra senza formule prima di scriverle.</p>
+<p>Per due toni della stessa ampiezza la formula di prostaferesi \(\sin a + \sin b = 2\cos\frac{a-b}{2}\,\sin\frac{a+b}{2}\) dà</p>
+\[ \sin(2\pi f_1 t) + \sin(2\pi f_2 t) = 2\cos\bigl(\pi (f_1 - f_2) t\bigr)\,\sin\bigl(\pi (f_1 + f_2) t\bigr). \]
+<p>Il secondo fattore oscilla alla frequenza media, 442 Hz nell'esempio. Il primo cambia lentamente e fa da ampiezza variabile. L'orecchio sente il volume, cioè \(\bigl|2\cos(\pi(f_1-f_2)t)\bigr|\), che si ripete ogni \(1/|f_1 - f_2|\) secondi. Con 440 e 444 Hz i battimenti sono 4 al secondo, uno ogni 0,25 s.</p>
+<p>Nell'accordatura il numero di battimenti al secondo è proprio lo scarto in hertz. Un battito al secondo attorno a 440 Hz vale circa 3,9 cent, mezzo battito circa 2 cent. Chi aspetta che il battito sparisca del tutto arriva molto vicino all'unisono.</p>
+
+<h2>Attenzione</h2>
+<ul>
+<li>Il valore assoluto del coseno ha periodo metà di quello del coseno. Per questo i battimenti al secondo sono \(|f_1 - f_2|\) e non la metà, che è invece la frequenza del fattore \(\cos(\pi(f_1-f_2)t)\). È il punto in cui gli studenti sbagliano più spesso.</li>
+<li>Il disegno da vicino mostra tre oscillazioni vere della prima nota, circa 6,8 ms a 440 Hz, senza rallentare nulla. La finestra comincia sempre all'inizio di un'oscillazione della prima nota, come farebbe uno stroboscopio, e per questo la prima onda resta ferma e la seconda scorre.</li>
+<li>Nel disegno lungo le oscillazioni sono troppo fitte per essere tracciate una per una. Per ogni colonna di pixel si disegna il tratto fra il minimo e il massimo della somma, come fanno i programmi di montaggio audio. La fascia colorata è quindi il segnale vero.</li>
+<li>Le due note dell'accordatura suonano finché non si preme «Spegni le note» o «Ferma il suono».</li>
+</ul>
+<p>Il legame con l'<a href="#/lab/pendoli">onda di pendoli</a> è diretto: anche lì due pendoli vicini hanno frequenze che differiscono di poco, e lo sfasamento cresce piano e in modo uniforme.</p>
