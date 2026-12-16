@@ -1,18 +1,17 @@
 % !TEX root =esercizi.tex
 % ---------------------------------------------------------------------
-% Scheda 12: Lezioni 34--35 (variabili continue, distribuzione normale,
-% teorema del limite centrale; statistica descrittiva) e ripasso della
-% probabilita' (L32--L33). Gli esercizi di probabilita' e di statistica
-% vengono dalle raccolte di esercizi del docente; quelli sulla normale
-% sono nuovi. Tutti i risultati sono verificati con sympy.
+% Scheda 12: Lezioni 34--35 (esercizi di probabilita' e statistica
+% descrittiva). Gli esercizi vengono dalle raccolte del docente, senza
+% le variabili continue e la statistica inferenziale.
+% Tutti i risultati sono verificati con sympy.
 % ---------------------------------------------------------------------
 \chapter{Lezioni 34--35 (14--16 dicembre 2026)}
 
 \begin{vuoto}[Argomenti]{}
 \begin{itemize}
 \item[\bul] \textbf{Lezione 34 --- Esercizi di probabilità, variabili continue, inizio della statistica}. Esercizi di probabilità; cenni sulle variabili aleatorie continue: densità di probabilità $\rho$ e probabilità come integrale, distribuzione uniforme, distribuzione normale $N_{m,\sigma}$ e limite centrale; popolazione e campione, frequenze, classi e istogrammi, classe modale e moda.
-\item[\bul] \textbf{Lezione 35 --- Statistica ed esercizi di probabilità}. Media campionaria, mediana, quartili; varianza e deviazione standard campionarie; media e varianza di una popolazione.
-\item[\bul] \textbf{Ripasso della probabilità (L32--L33)}. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata.
+\item[\bul] \textbf{Lezione 35 --- Statistica ed esercizi}. Media, moda, mediana, quartili e percentili; varianza e deviazione standard campionarie; media e varianza di una popolazione; esercizi di probabilità e di statistica.
+\item[\bul] \textbf{Esercizi di probabilità (L32--L35)}. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata; l'ultima è di statistica descrittiva. Non ci sono esercizi sulle variabili continue né sulla statistica inferenziale.
 \end{itemize}
 \end{vuoto}
 
@@ -20,12 +19,10 @@ Il livello di difficoltà è indicato con \liv{1} (esercizio di base), \liv{2} (
 
 \begin{vuoto}[Promemoria]{}
 \textbf{Probabilità}: $P(E^c)=1-P(E)$; $P(E_1\cup E_2)=P(E_1)+P(E_2)-P(E_1\cap E_2)$; indipendenti: $P(E_1\cap E_2)=P(E_1)\,P(E_2)$; condizionata: $P(E_B\mid E_A)=\dfrac{P(E_A\cap E_B)}{P(E_A)}$. Binomiale: $P(X=k)=\dbinom nkp^k(1-p)^{n-k}$, $\langle X\rangle=np$, $\sigma^2=np(1-p)$.\\[2pt]
-\textbf{Variabili continue}: $P\bigl(X\in[x_1,x_2]\bigr)=\displaystyle\int_{x_1}^{x_2}\rho(x)\,dx$, con $\rho\ge0$ e $\displaystyle\int_a^b\rho(x)\,dx=1$; $\langle X\rangle=\displaystyle\int_a^bx\,\rho(x)\,dx$, $\sigma^2=\displaystyle\int_a^b\bigl(x-\langle X\rangle\bigr)^2\rho(x)\,dx$. Uniforme su $[a,b]$: $\rho(x)=\frac1{b-a}$.\\[2pt]
-\textbf{Normale} $N_{m,\sigma}(x)=\frac1{\sqrt{2\pi\sigma^2}}e^{-(x-m)^2/(2\sigma^2)}$: $P(|X-m|\le\sigma)\simeq0{,}6826$, $P(|X-m|\le2\sigma)\simeq0{,}9544$, $P(|X-m|\le3\sigma)\simeq0{,}9973$. \textbf{Limite centrale}: per $N$ grande $m_N$ è approssimativamente normale con media $\langle X\rangle$ e deviazione standard $\frac\sigma{\sqrt N}$.\\[2pt]
 \textbf{Statistica}: $m_X=\frac1N\sum_kX_k=\sum_ix_if_i$; mediana: il dato centrale (la media dei due centrali se $N$ è pari); moda: il valore (o la classe) di frequenza massima; $s_X^2=\frac1{N-1}\sum_k(X_k-m_X)^2$, $s_X=\sqrt{s_X^2}$. Popolazione: $\mu=\frac1M\sum_iy_i$, $\sigma^2=\frac1M\sum_i(y_i-\mu)^2$.
 \end{vuoto}
 
-\boxr{\emergencystretch=1.5em \textbf{Errore da evitare.} Confondere la densità con una probabilità: $\rho(x)$ può essere maggiore di $1$, e per una variabile continua $P(X=x_0)=0$. Le probabilità sono le aree sotto il grafico di $\rho$.}
+\boxr{\emergencystretch=1.5em \textbf{Errore da evitare.} Calcolare la mediana sui dati nell'ordine in cui sono scritti: prima vanno ordinati. E la varianza campionaria si divide per $N-1$, non per $N$ (che si usa solo per una popolazione intera).}
 
 %-------------------------------------------------------------------
 \section{Eventi e valore atteso (ripasso)}
@@ -209,6 +206,11 @@ Si lanciano contemporaneamente $3$ dadi. Calcolare la probabilità che: (a) le t
 \end{esercizio}
 \risp{(a) $\frac6{216}=\frac1{36}$. (b) L'opposto di (a): $\frac{35}{36}$. (d) $\bigl(\frac12\bigr)^3=\frac18$. (c) L'opposto di (d): $\frac78$. (e) $\frac18$.}
 
+\begin{esercizio}[\liv{1}]
+Calcolare la probabilità che, lanciando tre monete, si presenti almeno una testa.
+\end{esercizio}
+\risp{Con l'evento opposto (nessuna testa): $1-\bigl(\frac12\bigr)^3=\frac78$. Con la binomiale: $1-P(X=0)$, con $n=3$ e $p=\frac12$.}
+
 %-------------------------------------------------------------------
 \section{Probabilità condizionata (ripasso)}
 
@@ -251,67 +253,6 @@ Un'urna contiene palline, ciascuna di colore rosso o nero e contrassegnata dal n
 (Approfondimento 33.1) In un esperimento l'evento $A$ ha probabilità $\frac13$. (a) Calcolare il valore atteso $m$ e la varianza $\sigma^2$ della variabile aleatoria $X$ = ``numero di volte in cui $A$ si verifica in $12$ prove indipendenti''. (b) Si lanciano due dadi e si fanno $n$ prove indipendenti dell'esperimento, dove $n$ è la somma dei due dadi. Calcolare la probabilità che $A$ si verifichi $10$ volte.
 \end{esercizio}
 \risp{(a) Binomiale: $m=12\cdot\frac13=4$, $\sigma^2=12\cdot\frac13\cdot\frac23=\frac83$. (b) Servono $n\ge10$, con $P(n=10)=\frac3{36}$, $P(n=11)=\frac2{36}$, $P(n=12)=\frac1{36}$: $P=\bigl(\frac13\bigr)^{10}\frac3{36}+11\bigl(\frac13\bigr)^{10}\frac23\cdot\frac2{36}+66\bigl(\frac13\bigr)^{10}\bigl(\frac23\bigr)^2\frac1{36}\simeq2{,}2\cdot10^{-5}$.}
-
-%-------------------------------------------------------------------
-\section{Variabili continue (L34)}
-
-\begin{esercizio}[\liv{1}]
-Una variabile aleatoria continua $X$ è distribuita in modo uniforme sull'intervallo $[4,8]$. Trovare la densità di probabilità e calcolare il valore atteso, la varianza e la deviazione standard di $X$.
-\end{esercizio}
-\risp{$\rho(x)=\frac14$ su $[4,8]$; $\langle X\rangle=\int_4^8\frac x4\,dx=6$; $\sigma^2=\int_4^8\frac{(x-6)^2}4\,dx=\frac43\simeq1{,}33$; $\sigma\simeq1{,}15$.}
-
-\begin{esercizio}[\liv{2}]
-Una variabile aleatoria continua $X$ è distribuita sull'intervallo $[0,1]$ con densità $\rho(x)=C(x-1)^2$, dove $C$ è una costante. (a) Determinare $C$. (b) Calcolare il valore atteso $m$, la varianza $\sigma^2$ e la deviazione standard di $X$. (c) Calcolare la probabilità che $|X-m|$ sia maggiore o uguale a $2\sigma$.
-\end{esercizio}
-\risp{(a) $\int_0^1C(x-1)^2\,dx=\frac C3=1$: $C=3$. (b) $m=\int_0^13x(x-1)^2\,dx=\frac14$; $\sigma^2=\int_0^13\bigl(x-\frac14\bigr)^2(x-1)^2\,dx=\frac3{80}$; $\sigma\simeq0{,}194$. (c) $m-2\sigma<0$, quindi $P=P(X\ge m+2\sigma)=\int_{m+2\sigma}^13(x-1)^2\,dx=(1-m-2\sigma)^3\simeq0{,}048$.}
-
-\begin{esercizio}[\liv{3}]
-Una variabile aleatoria continua $X$ assume valori in $[b,+\infty)$ con densità $\rho(x)=\dfrac3{x^4}$. (a) Calcolare $b$. (b) Calcolare il valore atteso, la varianza e la deviazione standard. (c) Calcolare $P\bigl(|X-\langle X\rangle|\ge\frac32\sigma\bigr)$. (d) Calcolare $P(X^2-4<0)$.
-\end{esercizio}
-\risp{(a) $\int_b^{+\infty}\frac3{x^4}\,dx=\lim_{c\to+\infty}\bigl(\frac1{b^3}-\frac1{c^3}\bigr)=\frac1{b^3}=1$: $b=1$. (b) $\langle X\rangle=\int_1^{+\infty}\frac3{x^3}\,dx=\frac32$; $\langle X^2\rangle=\int_1^{+\infty}\frac3{x^2}\,dx=3$, $\sigma^2=3-\frac94=\frac34$, $\sigma=\frac{\sqrt3}2\simeq0{,}87$. (c) $\langle X\rangle-\frac32\sigma\simeq0{,}2<1$, quindi $P=P\bigl(X\ge\frac32+\frac32\sigma\bigr)=\frac1{(3/2+3\sqrt3/4)^3}\simeq0{,}046$. (d) $P(1\le X<2)=\int_1^2\frac3{x^4}\,dx=\frac78$.}
-
-\begin{esercizio}[\liv{2}]
-Una variabile aleatoria continua $X$ assume valori in $[-1,1]$ con densità $\rho(x)=\frac34(1-x^2)$. (a) Calcolare il valore atteso, la varianza e la deviazione standard. (b) Calcolare $P\bigl(|X-\langle X\rangle|\ge2\sigma\bigr)$.
-\end{esercizio}
-\risp{(a) $\langle X\rangle=0$ (integrale di una funzione dispari su un intervallo simmetrico); $\sigma^2=\frac34\int_{-1}^1x^2(1-x^2)\,dx=\frac15$, $\sigma=\frac1{\sqrt5}\simeq0{,}447$. (b) $2\sigma\simeq0{,}894$; per la simmetria $P=2\cdot\frac34\int_{2\sigma}^1(1-x^2)\,dx\simeq0{,}016$.}
-
-\begin{esercizio}[\liv{3}]
-Una variabile aleatoria continua $X$ assume valori in $[0,+\infty)$ con densità $\rho(x)=\dfrac{\log2}{2^x}$. (a) Calcolare la probabilità che $X\in[0,1]$. (b) Calcolare il valore atteso di $X$.
-\end{esercizio}
-\risp{$\rho(x)=\log2\,e^{-x\log2}$. (a) $\int_0^1\log2\,e^{-x\log2}\,dx=1-e^{-\log2}=\frac12$. (b) Per parti, $\int_0^cx\,\rho(x)\,dx=-c\,e^{-c\log2}+\frac{1-e^{-c\log2}}{\log2}\to\frac1{\log2}\simeq1{,}44$ per $c\to+\infty$.}
-
-\begin{esercizio}[\liv{2}]
-Una variabile aleatoria continua $X$ a valori in $\R$ ha densità $\rho(x)$, media $m$ e deviazione standard $\sigma$. Quanto valgono il valore atteso e la deviazione standard della variabile aleatoria $X+a$, dove $a$ è un numero reale assegnato?
-\end{esercizio}
-\risp{$\langle X+a\rangle=\int(x+a)\rho(x)\,dx=m+a\int\rho(x)\,dx=m+a$; $\sigma^2_{X+a}=\bigl\langle(X+a-m-a)^2\bigr\rangle=\sigma^2$, quindi la deviazione standard resta $\sigma$.}
-
-%-------------------------------------------------------------------
-\section{Distribuzione normale e limite centrale (L34)}
-
-\begin{esercizio}[\liv{1}]
-Enunciare il teorema del limite centrale (per la media).
-\end{esercizio}
-\risp{Se $X_1,\dots,X_N$ sono risultati di prove indipendenti di una variabile $X$ con valore atteso $\langle X\rangle$ e deviazione standard $\sigma$, per $N$ grande la media empirica $m_N=\frac{X_1+\dots+X_N}N$ è approssimativamente una variabile normale con media $\langle X\rangle$ e deviazione standard $\frac\sigma{\sqrt N}$.}
-
-\begin{esercizio}[\liv{1}]
-Il peso delle uova di un allevamento è distribuito normalmente con $m=60$ g e $\sigma=4$ g. Quale percentuale delle uova pesa: (a) fra $56$ e $64$ g; (b) fra $52$ e $68$ g; (c) più di $68$ g?
-\end{esercizio}
-\risp{(a) $[m-\sigma,m+\sigma]$: $68{,}26\%$. (b) $[m-2\sigma,m+2\sigma]$: $95{,}44\%$. (c) Fuori da $[52,68]$ sta il $4{,}56\%$, metà sopra: $2{,}28\%$.}
-
-\begin{esercizio}[\liv{1}]
-La densità di una variabile normale è $\rho(x)=\frac1{\sqrt{18\pi}}\,e^{-(x-5)^2/18}$. Quanto valgono $m$ e $\sigma$? In quali punti il grafico di $\rho$ ha i flessi?
-\end{esercizio}
-\risp{$2\sigma^2=18$, quindi $\sigma=3$ (e $\sqrt{2\pi\sigma^2}=\sqrt{18\pi}$); $m=5$. I flessi sono in $m\pm\sigma$: $x=2$ e $x=8$.}
-
-\begin{esercizio}[\liv{2}]
-La temperatura minima di dicembre in una località è distribuita normalmente con $m=4\,^\circ$C e $\sigma=2{,}5\,^\circ$C. Calcolare la probabilità che la minima di un giorno sia: (a) inferiore a $-1\,^\circ$C; (b) compresa fra $1{,}5$ e $9\,^\circ$C; (c) superiore a $6{,}5\,^\circ$C.
-\end{esercizio}
-\risp{(a) $-1=m-2\sigma$: $\frac{1-0{,}9544}2=0{,}0228$. (b) Da $m-\sigma$ a $m+2\sigma$: $\frac{0{,}6826}2+\frac{0{,}9544}2=0{,}8185$. (c) $6{,}5=m+\sigma$: $\frac{1-0{,}6826}2=0{,}1587$.}
-
-\begin{esercizio}[\liv{3}]
-Si lancia $400$ volte una moneta; sia $X$ il numero di teste. (a) Calcolare il valore atteso e la deviazione standard di $X$. (b) Approssimando la binomiale con una normale con la stessa media e la stessa deviazione standard, stimare la probabilità che il numero di teste sia fra $180$ e $220$, e quella che sia maggiore di $230$.
-\end{esercizio}
-\risp{(a) $\langle X\rangle=400\cdot\frac12=200$, $\sigma=\sqrt{400\cdot\frac12\cdot\frac12}=10$. (b) $[180,220]=[m-2\sigma,m+2\sigma]$: circa $0{,}9544$. $230=m+3\sigma$: circa $\frac{1-0{,}9973}2\simeq0{,}0014$.}
 
 %-------------------------------------------------------------------
 \section{Statistica (L35)}

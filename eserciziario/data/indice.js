@@ -2484,28 +2484,28 @@ window.INDICE = {
 "title": "Lezioni 34–35 (14–16 dicembre 2026)",
 "topics": [],
 "file": "scheda12",
-"count": 56,
+"count": 46,
 "levels": [
-16,
-28,
-12
+13,
+24,
+9
 ],
-"auto": 56,
-"mc": 28,
+"auto": 46,
+"mc": 23,
 "intro": [
 {
 "k": "box",
 "title": "Argomenti",
-"html": "<ul><li><b>Lezione 34 — Esercizi di probabilità, variabili continue, inizio della statistica</b>. Esercizi di probabilità; cenni sulle variabili aleatorie continue: densità di probabilità $\\rho$ e probabilità come integrale, distribuzione uniforme, distribuzione normale $N_{m,\\sigma}$ e limite centrale; popolazione e campione, frequenze, classi e istogrammi, classe modale e moda. </li><li><b>Lezione 35 — Statistica ed esercizi di probabilità</b>. Media campionaria, mediana, quartili; varianza e deviazione standard campionarie; media e varianza di una popolazione. </li><li><b>Ripasso della probabilità (L32–L33)</b>. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata. </li></ul>"
+"html": "<ul><li><b>Lezione 34 — Esercizi di probabilità, variabili continue, inizio della statistica</b>. Esercizi di probabilità; cenni sulle variabili aleatorie continue: densità di probabilità $\\rho$ e probabilità come integrale, distribuzione uniforme, distribuzione normale $N_{m,\\sigma}$ e limite centrale; popolazione e campione, frequenze, classi e istogrammi, classe modale e moda. </li><li><b>Lezione 35 — Statistica ed esercizi</b>. Media, moda, mediana, quartili e percentili; varianza e deviazione standard campionarie; media e varianza di una popolazione; esercizi di probabilità e di statistica. </li><li><b>Esercizi di probabilità (L32–L35)</b>. Le prime quattro sezioni raccolgono esercizi su eventi, valore atteso, calcolo combinatorio, distribuzione binomiale e probabilità condizionata; l'ultima è di statistica descrittiva. Non ci sono esercizi sulle variabili continue né sulla statistica inferenziale. </li></ul>"
 },
 {
 "k": "box",
 "title": "Promemoria",
-"html": "<p><b>Probabilità</b>: $P(E^c)=1-P(E)$; $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$; indipendenti: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$; condizionata: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$. Binomiale: $P(X=k)=\\dbinom nkp^k(1-p)^{n-k}$, $\\langle X\\rangle=np$, $\\sigma^2=np(1-p)$.<br><b>Variabili continue</b>: $P\\bigl(X\\in[x_1,x_2]\\bigr)=\\displaystyle\\int_{x_1}^{x_2}\\rho(x)\\,dx$, con $\\rho\\ge0$ e $\\displaystyle\\int_a^b\\rho(x)\\,dx=1$; $\\langle X\\rangle=\\displaystyle\\int_a^bx\\,\\rho(x)\\,dx$, $\\sigma^2=\\displaystyle\\int_a^b\\bigl(x-\\langle X\\rangle\\bigr)^2\\rho(x)\\,dx$. Uniforme su $[a,b]$: $\\rho(x)=\\frac1{b-a}$.<br><b>Normale</b> $N_{m,\\sigma}(x)=\\frac1{\\sqrt{2\\pi\\sigma^2}}e^{-(x-m)^2/(2\\sigma^2)}$: $P(|X-m|\\le\\sigma)\\simeq0{,}6826$, $P(|X-m|\\le2\\sigma)\\simeq0{,}9544$, $P(|X-m|\\le3\\sigma)\\simeq0{,}9973$. <b>Limite centrale</b>: per $N$ grande $m_N$ è approssimativamente normale con media $\\langle X\\rangle$ e deviazione standard $\\frac\\sigma{\\sqrt N}$.<br><b>Statistica</b>: $m_X=\\frac1N\\sum_kX_k=\\sum_ix_if_i$; mediana: il dato centrale (la media dei due centrali se $N$ è pari); moda: il valore (o la classe) di frequenza massima; $s_X^2=\\frac1{N-1}\\sum_k(X_k-m_X)^2$, $s_X=\\sqrt{s_X^2}$. Popolazione: $\\mu=\\frac1M\\sum_iy_i$, $\\sigma^2=\\frac1M\\sum_i(y_i-\\mu)^2$.</p>"
+"html": "<p><b>Probabilità</b>: $P(E^c)=1-P(E)$; $P(E_1\\cup E_2)=P(E_1)+P(E_2)-P(E_1\\cap E_2)$; indipendenti: $P(E_1\\cap E_2)=P(E_1)\\,P(E_2)$; condizionata: $P(E_B\\mid E_A)=\\dfrac{P(E_A\\cap E_B)}{P(E_A)}$. Binomiale: $P(X=k)=\\dbinom nkp^k(1-p)^{n-k}$, $\\langle X\\rangle=np$, $\\sigma^2=np(1-p)$.<br><b>Statistica</b>: $m_X=\\frac1N\\sum_kX_k=\\sum_ix_if_i$; mediana: il dato centrale (la media dei due centrali se $N$ è pari); moda: il valore (o la classe) di frequenza massima; $s_X^2=\\frac1{N-1}\\sum_k(X_k-m_X)^2$, $s_X=\\sqrt{s_X^2}$. Popolazione: $\\mu=\\frac1M\\sum_iy_i$, $\\sigma^2=\\frac1M\\sum_i(y_i-\\mu)^2$.</p>"
 },
 {
 "k": "attenzione",
-"html": "<p><b>Errore da evitare.</b> Confondere la densità con una probabilità: $\\rho(x)$ può essere maggiore di $1$, e per una variabile continua $P(X=x_0)=0$. Le probabilità sono le aree sotto il grafico di $\\rho$.</p>"
+"html": "<p><b>Errore da evitare.</b> Calcolare la mediana sui dati nell'ordine in cui sono scritti: prima vanno ordinati. E la varianza campionaria si divide per $N-1$, non per $N$ (che si usa solo per una popolazione intera).</p>"
 }
 ],
 "sections": [
@@ -2637,16 +2637,16 @@ window.INDICE = {
 {
 "k": "es",
 "n": 29
+},
+{
+"k": "es",
+"n": 30
 }
 ]
 },
 {
 "title": "Probabilità condizionata (ripasso)",
 "items": [
-{
-"k": "es",
-"n": 30
-},
 {
 "k": "es",
 "n": 31
@@ -2674,16 +2674,16 @@ window.INDICE = {
 {
 "k": "es",
 "n": 37
+},
+{
+"k": "es",
+"n": 38
 }
 ]
 },
 {
-"title": "Variabili continue (L34)",
+"title": "Statistica (L35)",
 "items": [
-{
-"k": "es",
-"n": 38
-},
 {
 "k": "es",
 "n": 39
@@ -2703,12 +2703,7 @@ window.INDICE = {
 {
 "k": "es",
 "n": 43
-}
-]
 },
-{
-"title": "Distribuzione normale e limite centrale (L34)",
-"items": [
 {
 "k": "es",
 "n": 44
@@ -2720,51 +2715,6 @@ window.INDICE = {
 {
 "k": "es",
 "n": 46
-},
-{
-"k": "es",
-"n": 47
-},
-{
-"k": "es",
-"n": 48
-}
-]
-},
-{
-"title": "Statistica (L35)",
-"items": [
-{
-"k": "es",
-"n": 49
-},
-{
-"k": "es",
-"n": 50
-},
-{
-"k": "es",
-"n": 51
-},
-{
-"k": "es",
-"n": 52
-},
-{
-"k": "es",
-"n": 53
-},
-{
-"k": "es",
-"n": 54
-},
-{
-"k": "es",
-"n": 55
-},
-{
-"k": "es",
-"n": 56
 }
 ]
 }
@@ -3399,6 +3349,10 @@ window.INDICE = {
 {
 "cap": "11",
 "sec": 1
+},
+{
+"cap": "12",
+"sec": 1
 }
 ]
 },
@@ -3408,6 +3362,10 @@ window.INDICE = {
 {
 "cap": "11",
 "sec": 2
+},
+{
+"cap": "12",
+"sec": 4
 }
 ]
 },
@@ -3416,6 +3374,10 @@ window.INDICE = {
 "pool": [
 {
 "cap": "11",
+"sec": 3
+},
+{
+"cap": "12",
 "sec": 3
 }
 ]
@@ -3430,15 +3392,11 @@ window.INDICE = {
 ]
 },
 {
-"label": "Variabili continue e normale",
+"label": "Contare: urne, lotto e carte",
 "pool": [
 {
 "cap": "12",
-"sec": 5
-},
-{
-"cap": "12",
-"sec": 6
+"sec": 2
 }
 ]
 },
@@ -3447,7 +3405,7 @@ window.INDICE = {
 "pool": [
 {
 "cap": "12",
-"sec": 7
+"sec": 5
 }
 ]
 }
@@ -3553,13 +3511,17 @@ window.INDICE = {
 "key": "probabilita",
 "title": "Probabilità e statistica",
 "minuti": 60,
-"desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, variabili continue e normale, statistica.",
+"desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, calcolo combinatorio, statistica descrittiva.",
 "slots": [
 {
 "label": "Eventi e probabilità",
 "pool": [
 {
 "cap": "11",
+"sec": 1
+},
+{
+"cap": "12",
 "sec": 1
 }
 ]
@@ -3570,6 +3532,10 @@ window.INDICE = {
 {
 "cap": "11",
 "sec": 2
+},
+{
+"cap": "12",
+"sec": 4
 }
 ]
 },
@@ -3578,6 +3544,10 @@ window.INDICE = {
 "pool": [
 {
 "cap": "11",
+"sec": 3
+},
+{
+"cap": "12",
 "sec": 3
 }
 ]
@@ -3592,15 +3562,11 @@ window.INDICE = {
 ]
 },
 {
-"label": "Variabili continue e normale",
+"label": "Contare: urne, lotto e carte",
 "pool": [
 {
 "cap": "12",
-"sec": 5
-},
-{
-"cap": "12",
-"sec": 6
+"sec": 2
 }
 ]
 },
@@ -3609,13 +3575,13 @@ window.INDICE = {
 "pool": [
 {
 "cap": "12",
-"sec": 7
+"sec": 5
 }
 ]
 }
 ]
 }
 ],
-"totale": 509
+"totale": 499
 };
 window.FILE_DATI = ["scheda01", "scheda02", "scheda03", "scheda04", "scheda05", "scheda06", "scheda07", "scheda08", "scheda09", "scheda10", "scheda11", "scheda12", "scheda-recupero-1"];

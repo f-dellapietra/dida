@@ -1,6 +1,6 @@
-# Risposte della Scheda 12 (L34-L35 e ripasso della probabilità). Ogni risposta è verificata con sympy da genera_eserciziario.py.
+# Risposte della Scheda 12 (L34-L35: esercizi di probabilità e statistica descrittiva). Ogni risposta è verificata con sympy da genera_eserciziario.py.
 # Nelle domande a scelta multipla l'opzione giusta è sempre la prima: il sito le mescola.
-# Le probabilità si ricalcolano contando gli eventi elementari (itertools), con la binomiale o con gli integrali.
+# Le probabilità si ricalcolano contando gli eventi elementari (itertools) o con la binomiale.
 
 from itertools import product
 from collections import Counter
@@ -279,15 +279,17 @@ R = {
         num("1/8", P(lambda e: all(q % 2 == 1 for q in e), TRE), p="(d)"),
         num("1/8", P(lambda e: all(q % 2 == 0 for q in e), TRE), p="(e)"),
     ],
+    30: val4("$P=$", 1 - bino(3, 0, D(1, 2)), [D(1, 8), D(3, 8), D(1, 2)],
+              chk=["P(lambda e: 'T' in e, product('TC', repeat=3)) == Rational(7, 8)"]),
     # ---------------------------------------------------------------- probabilità condizionata (ripasso)
-    30: val4("$P=$", D(sum(1 for q in range(1, 91) if q % 4 == 0 and q % 6 == 0), sum(1 for q in range(1, 91) if q % 4 == 0)),
+    31: val4("$P=$", D(sum(1 for q in range(1, 91) if q % 4 == 0 and q % 6 == 0), sum(1 for q in range(1, 91) if q % 4 == 0)),
              [D(7, 90), D(1, 6), D(11, 45)]),
-    31: [
+    32: [
         num("11/36", P(lambda e: 2 in e, DUE), p="$P(E_1)=$"),
         num("1/18", P(lambda e: 2 in e and sum(e) == 6, DUE), p="$P(E_1\\cap E_2)=$"),
         num("2/11", P(lambda e: 2 in e and sum(e) == 6, DUE) / P(lambda e: 2 in e, DUE), p="$P(E_2\\mid E_1)=$"),
     ],
-    32: [
+    33: [
         num("3/4", 1 - D(1, 4), p="(i) $P(N)=$"),
         num("3/5", D(1, 10) + D(1, 2), p="(ii)"),
         num("5/8", (1 - D(1, 4) - D(1, 2)) / (1 - D(1, 10) - D(1, 2)), p="(iii) $P(N\\mid\\mathbf2)=$"),
@@ -295,15 +297,15 @@ R = {
            chk=["(1 - Rational(1, 4) - Rational(1, 2)) != (1 - Rational(1, 4)) * (1 - Rational(1, 10) - Rational(1, 2))",
                 "1 - Rational(1, 4) - Rational(1, 2) != 0"]),
     ],
-    33: ndec("$P(\\text{guarigione})=$", D(8, 10) * D(6, 10) + D(5, 100) * D(4, 10), ["0.5", "0.48", "0.85", "0.425"]),
-    34: num("8/17", D(8, 10) * D(4, 10) / (D(8, 10) * D(4, 10) + D(6, 10) * D(6, 10))),
-    35: val4("$P(\\text{prima}\\mid\\text{nera})=$", (D(1, 2) * D(1, 3)) / (D(1, 2) * D(1, 3) + D(1, 2) * D(3, 7)),
+    34: ndec("$P(\\text{guarigione})=$", D(8, 10) * D(6, 10) + D(5, 100) * D(4, 10), ["0.5", "0.48", "0.85", "0.425"]),
+    35: num("8/17", D(8, 10) * D(4, 10) / (D(8, 10) * D(4, 10) + D(6, 10) * D(6, 10))),
+    36: val4("$P(\\text{prima}\\mid\\text{nera})=$", (D(1, 2) * D(1, 3)) / (D(1, 2) * D(1, 3) + D(1, 2) * D(3, 7)),
              [D(1, 3), D(8, 21), D(1, 2)]),
-    36: [
+    37: [
         num("125/216", D(5, 6)**3, p="(a)"),
         num("0.554", D(1, 6) * sum(D(5, 6)**n for n in range(1, 7)), tol=0.001, p="(b) (tre cifre decimali)"),
     ],
-    37: [
+    38: [
         val4("(a) $m=$", 12 * D(1, 3), [3, 6, D(8, 3)]),
         val4("$\\sigma^2=$", 12 * D(1, 3) * D(2, 3), [4, D(4, 3), D(2, 9)],
              chk=["varianza(list(range(13)), [bino(12, j, Rational(1, 3)) for j in range(13)]) == Rational(8, 3)"]),
@@ -315,93 +317,20 @@ R = {
             ("$\\bigl(\\frac13\\bigr)^{10}\\frac3{36}+\\bigl(\\frac13\\bigr)^{10}\\frac2{36}+\\bigl(\\frac13\\bigr)^{10}\\frac1{36}$", D(6, 36) * D(1, 3**10)),
         ], chk=["all(Rational(6 - abs(n - 7), 36) == P(lambda e, n=n: sum(e) == n, DUE) for n in (10, 11, 12))"]),
     ],
-    # ---------------------------------------------------------------- variabili continue (L34)
-    38: [
-        num("1/4", 1 / integrate(1, (xx, 4, 8)), p="$\\rho(x)=$ (su $[4,8]$)"),
-        num("6", integrate(xx / 4, (xx, 4, 8)), p="$\\langle X\\rangle=$"),
-        num("4/3", integrate((xx - 6)**2 / 4, (xx, 4, 8)), p="$\\sigma^2=$"),
-        num("1.155", sqrt(D(4, 3)), tol=0.005, p="$\\sigma\\simeq$"),
-    ],
-    39: [
-        num("3", 1 / integrate((xx - 1)**2, (xx, 0, 1)), p="(a) $C=$"),
-        num("1/4", integrate(3 * xx * (xx - 1)**2, (xx, 0, 1)), p="(b) $m=$"),
-        num("3/80", integrate(3 * (xx - D(1, 4))**2 * (xx - 1)**2, (xx, 0, 1)), p="$\\sigma^2=$"),
-        num("0.048", integrate(3 * (xx - 1)**2, (xx, D(1, 4) + 2 * sqrt(D(3, 80)), 1)), tol=0.001, p="(c) (tre cifre decimali)",
-            chk=["Rational(1, 4) - 2 * sqrt(Rational(3, 80)) < 0"]),
-    ],
-    40: [
-        val4("(a) $b=$", 1, [3, 0, D(1, 3)], chk=["integrate(3 / xx**4, (xx, 1, oo)) == 1"]),
-        val4("(b) $\\langle X\\rangle=$", integrate(3 / xx**3, (xx, 1, oo)), [3, 1, D(3, 4)]),
-        val4("$\\sigma^2=$", integrate(3 / xx**2, (xx, 1, oo)) - D(9, 4), [3, D(3, 2), D(9, 4)]),
-        ndec("(c)", D(46, 1000), ["0.046", "0.44", "0.5", "0.0027"],
-             chk=["abs(float(integrate(3 / xx**4, (xx, Rational(3, 2) + Rational(3, 2) * sqrt(3) / 2, oo))) - 0.046) < 0.0005",
-                  "Rational(3, 2) - Rational(3, 2) * sqrt(3) / 2 < 1"]),
-        val4("(d)", integrate(3 / xx**4, (xx, 1, 2)), [D(1, 8), D(3, 8), 1]),
-    ],
-    41: [
-        num("0", integrate(xx * D(3, 4) * (1 - xx**2), (xx, -1, 1)), p="(a) $\\langle X\\rangle=$"),
-        num("1/5", integrate(xx**2 * D(3, 4) * (1 - xx**2), (xx, -1, 1)), p="$\\sigma^2=$"),
-        num("0.016", 2 * integrate(D(3, 4) * (1 - xx**2), (xx, 2 / sqrt(5), 1)), tol=0.001, p="(b) (tre cifre decimali)"),
-    ],
-    42: [
-        opzioni("(a)", integrate(log(2) / 2**xx, (xx, 0, 1)),
-                [("$\\frac12$", D(1, 2)), ("$\\log2$", log(2)), ("$\\frac14$", D(1, 4)), ("$1-\\log2$", 1 - log(2))]),
-        opzioni("(b) $\\langle X\\rangle=$", 1 / log(2),
-                [("$\\frac1{\\log2}$", 1 / log(2)), ("$\\log2$", log(2)), ("$2$", S(2)), ("$\\frac12$", D(1, 2))],
-             chk=["simplify(integrate(xx * log(2) / 2**xx, (xx, 0, oo)) - 1 / log(2)) == 0"]),
-    ],
-    43: [
-        vf("valore atteso di $X+a$:", "$m+a$", ["$m$", "$a\\,m$", "$m+a^2$"], chk=["True"]),
-        vf("deviazione standard di $X+a$:", "$\\sigma$", ["$\\sigma+a$", "$a\\,\\sigma$", "$\\sigma+a^2$"], chk=["True"]),
-    ],
-    # ---------------------------------------------------------------- normale e limite centrale (L34)
-    44: vf("Per $N$ grande, la media empirica $m_N$ di $N$ prove indipendenti è approssimativamente",
-           "normale, con media $\\langle X\\rangle$ e deviazione standard $\\frac\\sigma{\\sqrt N}$",
-           ["normale, con media $\\langle X\\rangle$ e deviazione standard $\\sigma$",
-            "uguale a $\\langle X\\rangle$, senza dispersione",
-            "binomiale, con media $N\\langle X\\rangle$ e varianza $N\\sigma^2$"], chk=["True"]),
-    45: [
-        opzioni("(a)", D(6826, 10000), [("$68{,}26\\%$", D(6826, 10000)), ("$95{,}44\\%$", D(9544, 10000)), ("$50\\%$", D(1, 2)), ("$34{,}13\\%$", D(3413, 10000))],
-                chk=["abs(float(NORM(1)) - 0.6826) < 0.0005"]),
-        opzioni("(b)", D(9544, 10000), [("$95{,}44\\%$", D(9544, 10000)), ("$68{,}26\\%$", D(6826, 10000)), ("$99{,}73\\%$", D(9973, 10000)), ("$47{,}72\\%$", D(4772, 10000))],
-                chk=["abs(float(NORM(2)) - 0.9544) < 0.0005"]),
-        opzioni("(c)", D(228, 10000), [("$2{,}28\\%$", D(228, 10000)), ("$4{,}56\\%$", D(456, 10000)), ("$15{,}87\\%$", D(1587, 10000)), ("$0{,}27\\%$", D(27, 10000))],
-                chk=["abs(float((1 - NORM(2)) / 2) - 0.0228) < 0.0005"]),
-    ],
-    46: [
-        num("5", 5, p="$m=$"),
-        num("3", sqrt(D(18, 2)), p="$\\sigma=$", chk=["sqrt(2 * pi * 9) == sqrt(18 * pi)"]),
-        fin("{2,8}", [5 - 3, 5 + 3], p="ascisse dei flessi:",
-            chk=["solve(diff(exp(-(xx - 5)**2 / 18), xx, 2), xx) == [2, 8]"]),
-    ],
-    47: [
-        num("0.0228", (1 - D(9544, 10000)) / 2, tol=0.0002, p="(a)", chk=["abs(float((1 - NORM(2)) / 2) - 0.0228) < 0.0002"]),
-        num("0.8185", D(6826, 20000) + D(9544, 20000), tol=0.0002, p="(b)",
-            chk=["abs(float((NORM(1) + NORM(2)) / 2) - 0.8185) < 0.0002"]),
-        num("0.1587", (1 - D(6826, 10000)) / 2, tol=0.0002, p="(c)", chk=["abs(float((1 - NORM(1)) / 2) - 0.1587) < 0.0002"]),
-    ],
-    48: [
-        val4("(a) $\\langle X\\rangle=$", 400 * D(1, 2), [100, 400, 20]),
-        val4("deviazione standard:", sqrt(400 * D(1, 4)), [100, 20, 5]),
-        opzioni("(b) fra $180$ e $220$:", D(9544, 10000), [("$0{,}9544$", D(9544, 10000)), ("$0{,}6826$", D(6826, 10000)), ("$0{,}9973$", D(9973, 10000)), ("$0{,}4772$", D(4772, 10000))],
-                chk=["abs(float(sum(bino(400, j, Rational(1, 2)) for j in range(180, 221))) - 0.9544) < 0.01"]),
-        opzioni("più di $230$:", D(135, 100000), [("$0{,}0014$", D(135, 100000)), ("$0{,}0027$", D(27, 10000)), ("$0{,}0228$", D(228, 10000)), ("$0{,}1587$", D(1587, 10000))],
-                chk=["abs(float(sum(bino(400, j, Rational(1, 2)) for j in range(231, 401))) - 0.00135) < 0.001"]),
-    ],
     # ---------------------------------------------------------------- statistica (L35)
-    49: [
+    39: [
         vf("(a) $m_X=$", "$\\frac1N\\sum_{k=1}^NX_k$", ["$\\frac1{N-1}\\sum_{k=1}^NX_k$", "$\\sum_{k=1}^NX_k$", "$\\frac{X_1+X_N}2$"], chk=["True"]),
         vf("(b) $s_X^2=$", "$\\frac1{N-1}\\sum_{k=1}^N(X_k-m_X)^2$",
            ["$\\frac1N\\sum_{k=1}^N(X_k-m_X)^2$", "$\\frac1{N-1}\\sum_{k=1}^N(X_k-m_X)$", "$\\frac1{N-1}\\sum_{k=1}^NX_k^2$"], chk=["True"]),
         vf("(c) $s_X=$", "$\\sqrt{s_X^2}$", ["$\\frac{s_X^2}N$", "$\\frac{s_X^2}{\\sqrt N}$", "$(s_X^2)^2$"], chk=["True"]),
     ],
-    50: [
+    40: [
         vf("$\\mu=$", "$\\frac1M\\sum_{i=1}^My_i$", ["$\\frac1{M-1}\\sum_{i=1}^My_i$", "$\\sum_{i=1}^My_i$", "$\\frac{y_1+y_M}2$"], chk=["True"]),
         vf("$\\sigma^2=$", "$\\frac1M\\sum_{i=1}^M(y_i-\\mu)^2$",
            ["$\\frac1{M-1}\\sum_{i=1}^M(y_i-\\mu)^2$", "$\\frac1M\\sum_{i=1}^M(y_i-\\mu)$", "$\\sqrt{\\frac1M\\sum_{i=1}^M(y_i-\\mu)^2}$"], chk=["True"]),
         vf("$\\sigma=$", "$\\sqrt{\\sigma^2}$", ["$\\frac{\\sigma^2}M$", "$\\frac{\\sigma^2}{\\sqrt M}$", "$(\\sigma^2)^2$"], chk=["True"]),
     ],
-    51: [
+    41: [
         num("999.9", media(RISO), tol=0.05, p="(b) media (una cifra decimale)"),
         num("1004", moda(RISO), p="moda"),
         num("999.5", mediana(RISO), p="mediana"),
@@ -409,7 +338,7 @@ R = {
         num("2.8", sqrt(varcamp(RISO)), tol=0.05, p="deviazione standard (una cifra decimale)"),
         num("50", 100 * D(sum(1 for q in RISO if q < 1000), len(RISO)), p="(c) percentuale"),
     ],
-    52: [
+    42: [
         num("500.55", media(CHIODI), p="(b) media"),
         num("503", moda(CHIODI), p="moda"),
         num("500.5", mediana(CHIODI), p="mediana"),
@@ -417,7 +346,7 @@ R = {
         num("2.06", sqrt(varcamp(CHIODI)), tol=0.005, p="deviazione standard (due cifre decimali)"),
         num("30", 100 * D(sum(1 for q in CHIODI if q < 500), len(CHIODI)), p="(c) percentuale"),
     ],
-    53: [
+    43: [
         ndec("media:", media(M25), ["-0.16", "0", "0.16", "-4"]),
         val4("moda:", moda(M25), [-1, 8, 1]),
         val4("mediana:", mediana(M25), [-1, 13, D(1, 2)]),
@@ -425,20 +354,20 @@ R = {
         ndec("deviazione standard $\\simeq$", D(128, 100), ["1.28", "1.64", "2.69", "0.16"],
              chk=["abs(float(sqrt(varcamp(M25))) - 1.28) < 0.005"]),
     ],
-    54: [
+    44: [
         num("9.37", media(M30), tol=0.005, p="(b) media (due cifre decimali)"),
         num("9", moda(M30), p="moda"),
         num("9", mediana(M30), p="mediana"),
         num("5.76", varcamp(M30), tol=0.01, p="varianza (due cifre decimali)"),
         num("2.40", sqrt(varcamp(M30)), tol=0.005, p="deviazione standard (due cifre decimali)"),
     ],
-    55: [
+    45: [
         ndec("media $\\simeq$", D(20), ["20.0", "19.5", "20.5", "25.0"], chk=["abs(float(media(SOL)) - 20) < 0.05"]),
         ndec("moda:", moda(SOL), ["19.5", "20.5", "47", "20.0"]),
         ndec("deviazione standard $\\simeq$", D(11, 10), ["1.1", "1.3", "0.09", "2.0"],
              chk=["abs(float(sqrt(varcamp(SOL))) - 1.1) < 0.05"]),
     ],
-    56: [
+    46: [
         num("90.6", media(BIMBI), tol=0.05, p="(b) media (una cifra decimale)"),
         num("92", moda(BIMBI), p="moda"),
         num("61", varcamp(BIMBI), tol=0.5, p="varianza (arrotondata all'unità)"),

@@ -485,11 +485,11 @@ def simulazioni(capitoli):
         ("Piani, matrici, trasformazioni", S("10", "Piani")),
         ("Determinante e Cramer", S("10", "Determinante")),
         ("Rango e Rouché–Capelli", S("10", "Rango")),
-        ("Eventi e probabilità", S("11", "Eventi e probabilità")),
-        ("Indipendenza e probabilità condizionata", S("11", "indipendenti")),
-        ("Distribuzione e binomiale", S("11", "binomiale")),
+        ("Eventi e probabilità", S("11", "Eventi e probabilità") + S("12", "Eventi e valore atteso")),
+        ("Indipendenza e probabilità condizionata", S("11", "indipendenti") + S("12", "condizionata")),
+        ("Distribuzione e binomiale", S("11", "binomiale") + S("12", "binomiale")),
         ("Media e varianza", S("11", "Media, varianza")),
-        ("Variabili continue e normale", S("12", "Variabili continue") + S("12", "normale")),
+        ("Contare: urne, lotto e carte", S("12", "Contare")),
         ("Statistica", S("12", "Statistica")),
     ]
     return [
@@ -506,7 +506,7 @@ def simulazioni(capitoli):
          "desc": "Vettori e rette, piani e matrici, determinante e Cramer, rango e Rouché–Capelli.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[6:10]]},
         {"key": "probabilita", "title": "Probabilità e statistica", "minuti": 60,
-         "desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, variabili continue e normale, statistica.",
+         "desc": "Eventi, indipendenza e probabilità condizionata, binomiale, media e varianza, calcolo combinatorio, statistica descrittiva.",
          "slots": [{"label": a, "pool": b} for a, b in seconda[10:]]},
     ]
 

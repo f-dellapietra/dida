@@ -25,7 +25,7 @@
 \usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric}
 \usepackage{flowfram}  % colonne vere dalla pagina 3: i riquadri si spezzano a fine colonna
 
-\newcommand{\fatte}{35}   % ultima fermata percorsa: 35 = L34 (14/12)
+\newcommand{\fatte}{36}   % ultima fermata percorsa: 36 = L35 (16/12)
 
 % ---------------------------------------------------------------- caratteri
 \newcommand{\hf}{\fontfamily{Montserrat-LF}\selectfont}          % titoli
@@ -232,7 +232,7 @@
 \item So usare il prodotto scalare e scrivere rette e piani.
 \item So calcolare un determinante e risolvere un sistema con Gauss.
 \item So calcolare una probabilità condizionata e usare la distribuzione binomiale.
-\item \textcolor{inchiostro!70}{So calcolare media e varianza: binomiale e dati.} \textcolor{prob!70}{\clessidra}
+\item So calcolare media, mediana, quartili e varianza: binomiale e dati.
 \end{itemize}
 \end{multicols}
 \end{tcolorbox}
@@ -305,7 +305,7 @@ Per ogni voce: sai dare la \kw{definizione}, un \kw{esempio}, un \kw{controesemp
 \textcolor{alge}{6} & Percentuali, log, retta & \textcolor{deri}{16} & Rolle e Lagrange & \textcolor{line}{25} & Sistemi lineari\\
 \textcolor{funz}{7} & Funzioni & \textcolor{deri}{17} & Studio di funzione & \textcolor{prob}{26} & Probabilità\\
 \textcolor{funz}{8} & Esponenziali, logaritmi & \textcolor{deri}{18} & $o$ piccoli, Taylor & \textcolor{prob}{27} & Variabili aleatorie\\
-\textcolor{trig}{9} & Trigonometria, domini & \textcolor{inte}{19} & L'integrale & \textcolor{prob}{28} & \bp{Statistica \clessidra}\\
+\textcolor{trig}{9} & Trigonometria, domini & \textcolor{inte}{19} & L'integrale & \textcolor{prob}{28} & Statistica\\
 \textcolor{succ}{10} & Successioni & & & &
 \end{tabular}
 \end{tcolorbox}
@@ -998,14 +998,13 @@ binomiale: \ $\langle X\rangle=np$, \ $\sigma^2=np(1-p)$}
 \voce{Continue}{\kw{densità} $\rho$: $P(X\in[x_1,x_2])=\int_{x_1}^{x_2}\rho(x)\,dx$ (blocco 19) \textperiodcentered\ uniforme: $\rho=\frac1{b-a}$ \textperiodcentered\ normale $N_{m,\sigma}$: entro $\sigma$, $2\sigma$, $3\sigma$: $0{,}6826$, $0{,}9544$, $0{,}9973$}
 \occhio{Il caso continuo è un cenno (L34). La densità non è una probabilità: le probabilità sono aree. Limite centrale: $m_N$ è circa gaussiana, con deviazione standard $\frac\sigma{\sqrt N}$.}
 \end{blocco}
-\begin{bloccop}{prob}{28}{Statistica}{L34, L35 \textperiodcentered\ 14--16/12 (iniziata il 14/12)}
+\begin{blocco}{prob}{28}{Statistica}{L34, L35 \textperiodcentered\ 14--16/12}
 \voce{Dati}{popolazione, campione casuale \textperiodcentered\ descrittiva e inferenziale \textperiodcentered\ $k\approx\sqrt N$ classi, classe modale}
 \formula{$m_X=\dfrac1N\sum_kX_k$ \qquad $\sum_k(X_k-m_X)=0$ \dimo\\[2pt]
 $s_X^2=\dfrac1{N-1}\sum_i(X_i-m_X)^2$}
-\voce{Posizione}{mediana $Me$, quartili $Q_1$, $Q_2$, $Q_3$, scarto interquartile, box plot}
-\voce{Campioni}{$\langle m_N\rangle=\mu$ (non distorto); $\langle s_N^2\rangle=\sigma^2$ solo con $N-1$}
-\voce{Lettura}{legge della media e intervalli di confidenza: Approfondimento 35.1}
-\occhio{La media risente dei valori anomali, la mediana no.}
-\end{bloccop}
+\voce{Posizione}{moda, mediana $Me$, quartili $Q_1$, $Q_2$, $Q_3$, percentili, scarto interquartile, box plot}
+\voce{Lettura}{statistica inferenziale: campioni e stimatori, $\langle m_N\rangle=\mu$ (\S35.5); legge della media e intervalli di confidenza (Approfondimento 35.1)}
+\occhio{La mediana si calcola sui dati ordinati. La media risente dei valori anomali, la mediana no. Nella varianza campionaria si divide per $N-1$.}
+\end{blocco}
 
 \end{document}
